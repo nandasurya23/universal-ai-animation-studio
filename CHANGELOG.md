@@ -4,6 +4,21 @@ All notable changes to **Universal AI Animation Studio (UAAS)** are documented i
 
 The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/) and Semantic Versioning.
 
+## [8.0.0] - 2026-12-26
+
+### Added (UAAS v8.0 — 10 Killer Studio Engines, Complete 40-Spec Production Suite)
+- **Multi-Character Blocking & Interaction Engine** (`31-multi-character-blocking-and-interaction-engine.md`): Depth-triangle FG/MG/BG group staging, dynamic Z-index sorting, 3-beat prop hand-offs, 2–4f domino group reactions, smart group eye-line matrix, conversational spotlighting, and zero-overlap silhouette QC.
+- **Character Acting, Micro-Expression & Signature Mannerism Engine** (`32-character-acting-micro-expression-and-mannerism-engine.md`): Locked character signature mannerisms/tics, dual-channel subtext facial contradiction, 0.2s honest micro-expression flashes, temperament-driven idle loops, interpersonal chemistry posture shifts, and silent acting beats.
+- **Viral Retention, Psychology & Audience Hook Engine** (`33-viral-retention-psychology-and-hook-engine.md`): Triple-Lock 3-second hook, Open-Loop curiosity architecture, Boring-Valley pre-render audit, dopamine payoff spacing, relatable share mirrors, screenshot/save-trigger cards, and ethical clickbait-free hooks.
+- **Global Multi-Language Dubbing & Cultural Transcreation Engine** (`34-global-dubbing-and-cultural-transcreation-engine.md`): Cultural transcreation (idioms/humor adapted naturally), ±5% isochronous dubbing syllable lock, auto Audio-First lip-sync & subtitle re-clocking (`<= 50ms`), on-screen sign localization, and Latin/CJK/RTL Arabic layout guard.
+- **Plot-Twist, Foreshadowing & Mystery Architecture Engine** (`35-plot-twist-foreshadowing-and-mystery-engine.md`): Fair-play hidden clues, smart misdirection/red herrings, rewatchability payoff, 5 twist archetypes, `2–4s` climax clue-recall montage, anti-cliché plot scanner, and optional comment-driven multi-ending vote bridge.
+- **Action Choreography, Combat Physics & High-Speed Sakuga Engine** (`36-action-choreography-combat-and-sakuga-engine.md`): 2–4f hit-stop & Sakuga impact frames (`<= 3 flashes/s`), curved strike smear arcs, directional speed-lines, weighted knockback/recoil/dust physics, 180-degree combat geography, fast-slow-fast rhythm, and 3-part combat SFX sync.
+- **Stylized Art-Movement & Hybrid Mixed-Media Engine** (`37-stylized-art-movement-and-mixed-media-engine.md`): Authentic procedural presets for *Spider-Verse* halftone comic, *Arcane* painterly 3D, *Paper Cutout/Collage*, *Handmade Claymation/Stop-Motion (12fps)*, *Retro 16-Bit Pixel/CRT*, *Watercolor/Ukiyo-e*, and intentional mixed-media world blending.
+- **Series Bible, IP Universe & Franchise Continuity Engine** (`38-series-bible-ip-universe-and-franchise-engine.md`): Portable cross-chat Franchise Bible Card, character Relationship & Alliance Matrix, Canonical Lore Ledger, running-gag/callback tracker, earned wardrobe/skill progression, and Season Macro-Arc vs. Episode Micro-Arc balancing.
+- **Original Musicality, Jingle, Rap & Rhythmic Storytelling Engine** (`39-original-musicality-jingle-rap-and-rhythm-engine.md`): Strict BPM & 4/4 syllable-meter lock, catchy earworm jingle/chorus hooks, clean rhyme & multisyllabic rap craft, FFT visual beat-drop choreography, acappella beat-stop punchlines, and `<= 50ms` sing-along karaoke sync.
+- **Accessibility, Silent-Scroll & Multi-Device Clarity Engine** (`40-accessibility-silent-scroll-and-clarity-engine.md`): 100% mute-proof visual storytelling, inclusive `[SFX]` descriptive captions, 5.5" budget-phone readability audit, WCAG photosensitivity flash guard (`<= 3 flashes/s`), high-contrast WCAG ratios, color-blind safe icons, and phone-speaker + headphone audio clarity.
+- **Full Antigravity Edition v8.0 Sync:** Wired specs `31`–`40` across the corresponding `.agents/skills/` specialist skills.
+
 ## [7.2.0] - 2026-12-26
 
 ### Added & Synchronized (UAAS v7.2 — Complete 30-Spec Full-Stack Studio + Full Antigravity Edition Sync)

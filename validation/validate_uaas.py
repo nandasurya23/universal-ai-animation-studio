@@ -81,6 +81,16 @@ EXPECTED_SPECS = [
     "28-senior-film-editor-and-pacing-rhythm-engine.md",
     "29-environment-concept-artist-and-world-building-engine.md",
     "30-dedicated-genre-playbook-engines.md",
+    "31-multi-character-blocking-and-interaction-engine.md",
+    "32-character-acting-micro-expression-and-mannerism-engine.md",
+    "33-viral-retention-psychology-and-hook-engine.md",
+    "34-global-dubbing-and-cultural-transcreation-engine.md",
+    "35-plot-twist-foreshadowing-and-mystery-engine.md",
+    "36-action-choreography-combat-and-sakuga-engine.md",
+    "37-stylized-art-movement-and-mixed-media-engine.md",
+    "38-series-bible-ip-universe-and-franchise-engine.md",
+    "39-original-musicality-jingle-rap-and-rhythm-engine.md",
+    "40-accessibility-silent-scroll-and-clarity-engine.md",
 ]
 
 EXPECTED_DOCS = [
@@ -290,6 +300,16 @@ def main() -> int:
             and "Senior Film Editor & Pacing Rhythm Engine" in g_content
             and "Environment Concept Artist & World-Building Engine" in g_content
             and "Dedicated Genre Playbook Engines" in g_content
+            and "Multi-Character Blocking & Interaction Engine" in g_content
+            and "Character Acting, Micro-Expression & Signature Mannerism Engine" in g_content
+            and "Viral Retention, Psychology & Audience Hook Engine" in g_content
+            and "Global Multi-Language Dubbing & Cultural Transcreation Engine" in g_content
+            and "Plot-Twist, Foreshadowing & Mystery Architecture Engine" in g_content
+            and "Action Choreography, Combat Physics & High-Speed Sakuga Engine" in g_content
+            and "Stylized Art-Movement & Hybrid Mixed-Media Engine" in g_content
+            and "Series Bible, IP Universe & Franchise Continuity Engine" in g_content
+            and "Original Musicality, Jingle, Rap & Rhythmic Storytelling Engine" in g_content
+            and "Accessibility, Silent-Scroll & Multi-Device Clarity Engine" in g_content
             and "NEVER" in g_content
             and (gemini_dir / "references" / "gemini-capability-guide.md").exists()
             and (gemini_dir / "references" / "08-director-animator-craft.md").exists()
@@ -315,12 +335,22 @@ def main() -> int:
             and (gemini_dir / "references" / "28-senior-film-editor-and-pacing-rhythm-engine.md").exists()
             and (gemini_dir / "references" / "29-environment-concept-artist-and-world-building-engine.md").exists()
             and (gemini_dir / "references" / "30-dedicated-genre-playbook-engines.md").exists()
+            and (gemini_dir / "references" / "31-multi-character-blocking-and-interaction-engine.md").exists()
+            and (gemini_dir / "references" / "32-character-acting-micro-expression-and-mannerism-engine.md").exists()
+            and (gemini_dir / "references" / "33-viral-retention-psychology-and-hook-engine.md").exists()
+            and (gemini_dir / "references" / "34-global-dubbing-and-cultural-transcreation-engine.md").exists()
+            and (gemini_dir / "references" / "35-plot-twist-foreshadowing-and-mystery-engine.md").exists()
+            and (gemini_dir / "references" / "36-action-choreography-combat-and-sakuga-engine.md").exists()
+            and (gemini_dir / "references" / "37-stylized-art-movement-and-mixed-media-engine.md").exists()
+            and (gemini_dir / "references" / "38-series-bible-ip-universe-and-franchise-engine.md").exists()
+            and (gemini_dir / "references" / "39-original-musicality-jingle-rap-and-rhythm-engine.md").exists()
+            and (gemini_dir / "references" / "40-accessibility-silent-scroll-and-clarity-engine.md").exists()
             and (gemini_dir / "templates" / "master-task-prompt.md").exists()
         )
         record(
-            "Gemini v7.2 Complete 30-Spec Studio (World-Building, Genre Playbooks, Colorist, Typography, Editor, Video/Camera/Audio)",
+            "Gemini v8.0 Complete 40-Spec Killer Studio (10 New Killer Engines + Full Antigravity Sync)",
             honesty_ok,
-            "Verified v7.2 Complete 30-Spec Studio across Gemini Edition & Antigravity Edition",
+            "Verified v8.0 Complete 40-Spec Studio across Gemini Edition & Antigravity Edition",
         )
 
     # Check zero executable scripts in Gemini Edition

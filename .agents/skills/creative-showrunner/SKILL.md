@@ -71,6 +71,11 @@ Guide the user through **Creative Chat Mode** (Stages 1–3: Creative Discovery,
   - `shared/production-specification/21-commercial-ad-and-education-engine.md`
   - `shared/production-specification/22-short-form-mini-series-and-long-form-engine.md`
   - `shared/production-specification/30-dedicated-genre-playbook-engines.md`
+  - `shared/production-specification/33-viral-retention-psychology-and-hook-engine.md`
+  - `shared/production-specification/34-global-dubbing-and-cultural-transcreation-engine.md`
+  - `shared/production-specification/35-plot-twist-foreshadowing-and-mystery-engine.md`
+  - `shared/production-specification/38-series-bible-ip-universe-and-franchise-engine.md`
+  - `shared/production-specification/39-original-musicality-jingle-rap-and-rhythm-engine.md`
 - Shared Template: `shared/templates/script.md`
 - Upstream: `studio-orchestrator`
 - Downstream: `production-planner`

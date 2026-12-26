@@ -73,6 +73,9 @@ Act as the uncompromising verification gate in Stage 11 across all four quality 
   - `shared/production-specification/25-expressive-voice-acting-and-dolby-audio-engine.md`
   - `shared/production-specification/26-colorist-and-film-look-grading-engine.md`
   - `shared/production-specification/27-typography-motion-graphics-and-thumbnail-engine.md`
+  - `shared/production-specification/31-multi-character-blocking-and-interaction-engine.md`
+  - `shared/production-specification/34-global-dubbing-and-cultural-transcreation-engine.md`
+  - `shared/production-specification/40-accessibility-silent-scroll-and-clarity-engine.md`
 - Shared Template: `shared/templates/quality-control-report.md`
 - Upstream: `video-editor`, `audio-director`, `animation-director`, `asset-production`
 - Downstream: `studio-orchestrator`

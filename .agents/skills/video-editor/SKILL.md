@@ -73,6 +73,9 @@ Assemble all verified visual shots, graphics, audio stems, and subtitles into th
   - `shared/production-specification/26-colorist-and-film-look-grading-engine.md`
   - `shared/production-specification/27-typography-motion-graphics-and-thumbnail-engine.md`
   - `shared/production-specification/28-senior-film-editor-and-pacing-rhythm-engine.md`
+  - `shared/production-specification/33-viral-retention-psychology-and-hook-engine.md`
+  - `shared/production-specification/34-global-dubbing-and-cultural-transcreation-engine.md`
+  - `shared/production-specification/40-accessibility-silent-scroll-and-clarity-engine.md`
 - Upstream: `animation-director`, `audio-director`, `asset-production`
 - Downstream: `quality-controller`, `studio-orchestrator`
 

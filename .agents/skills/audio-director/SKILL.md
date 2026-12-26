@@ -62,6 +62,9 @@ Design, produce, and verify all audio layers and synchronized subtitles in Stage
   - `shared/production-specification/14-cinema-sound-engineer-and-natural-voice.md`
   - `shared/production-specification/25-expressive-voice-acting-and-dolby-audio-engine.md`
   - `shared/production-specification/30-dedicated-genre-playbook-engines.md`
+  - `shared/production-specification/34-global-dubbing-and-cultural-transcreation-engine.md`
+  - `shared/production-specification/39-original-musicality-jingle-rap-and-rhythm-engine.md`
+  - `shared/production-specification/40-accessibility-silent-scroll-and-clarity-engine.md`
 - Shared Template: `shared/templates/audio-plan.md`
 - Upstream: `character-world-designer`, `animation-director`, `production-planner`
 - Downstream: `video-editor`, `quality-controller`
