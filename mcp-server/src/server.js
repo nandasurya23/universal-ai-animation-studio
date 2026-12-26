@@ -168,7 +168,7 @@ async function handleRequest(req) {
               role: "user",
               content: {
                 type: "text",
-                text: `Start a new UAAS animation project. First call uaas_check_capabilities, then guide me 1 short question at a time. Initial idea: ${pArgs.idea || "(ask me)"}. Language/register preference: ${pArgs.language || "(ask me — include Indonesian Gaul Gue-Lu option)"}.`,
+                text: `Start a new UAAS animation project in effortless auto-director mode (just like Gemini Apps @uaas). Mirror my casual vibe, ask ONLY 1 short question at a time with A/B/C/D choices (zero jargon), and once I say "Gas!", automatically run the entire pipeline (uaas_select_engines, uaas_init_project, uaas_gemini_tts, uaas_audio_master_clock, visual assets, uaas_blender_render / FFmpeg, and uaas_qc_inspect_mp4) with 10%->100% progress updates until the verified MP4 is ready. Initial idea: ${pArgs.idea || "(ask me)"}. Language/register preference: ${pArgs.language || "(ask me — include Indonesian Gaul Gue-Lu option)"}.`,
               },
             },
           ],
