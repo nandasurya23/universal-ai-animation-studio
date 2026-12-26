@@ -4,6 +4,15 @@ All notable changes to **Universal AI Animation Studio (UAAS)** are documented i
 
 The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/) and Semantic Versioning.
 
+## [4.3.0] - 2026-12-26
+
+### Added & Upgraded (Gemini Edition `@uaas` v4.3 — Senior Art Director, Anti-AI-Slop & Open-Source Visual Reference Engine)
+- **Senior Art Director & Open-Source Visual References Specification** (`shared/production-specification/12-senior-art-director-and-visual-references.md` synced to `dist/gemini/uaas/references/`):
+  - **Pre-Generation Open-Source Visual Research:** Searches open-source/public-domain visual repositories (Wikimedia Commons, Unsplash, Pexels, Smithsonian Open Access, Google Arts & Culture, OpenGameArt) in Tab Chat before locking visual art direction for authentic local, architectural, and historical details.
+  - **Anti-AI-Slop & Tactile Natural Craft:** Explicitly forbids waxy/plastic skin, generic over-saturated neon lighting, sterile rigid symmetry, same-face syndrome, and sticker-on-photo mismatches; mandates subtle film grain, matte organic textures, lived-in clutter, and motivated real-world light sources.
+  - **Shape Language & Multi-Angle/Action Pose Packs:** Enforces distinct silhouettes, 60-30-10 color harmony, 3/4 views, side/over-the-shoulder angles, and 2–3 dynamic action poses per main character.
+  - **Art Direction Integration QC:** Added unified texture/lighting & anti-plastic checks to Full-Scope QC in `master-task-prompt.md`.
+
 ## [4.2.1] - 2026-12-26
 
 ### Changed (Licensing & Copyright Protection)

@@ -62,6 +62,7 @@ EXPECTED_SPECS = [
     "09-scope-and-reality-guardrails.md",
     "10-creator-workflows-and-references.md",
     "11-v4-audience-localization-and-fact-check.md",
+    "12-senior-art-director-and-visual-references.md",
 ]
 
 EXPECTED_DOCS = [
@@ -251,18 +252,20 @@ def main() -> int:
             and "Anti-Buzzer" in g_content
             and "Zero-Tolerance Safety Hard Block" in g_content
             and "Judol" in g_content
+            and "Anti-AI-Slop" in g_content
             and "NEVER" in g_content
             and (gemini_dir / "references" / "gemini-capability-guide.md").exists()
             and (gemini_dir / "references" / "08-director-animator-craft.md").exists()
             and (gemini_dir / "references" / "09-scope-and-reality-guardrails.md").exists()
             and (gemini_dir / "references" / "10-creator-workflows-and-references.md").exists()
             and (gemini_dir / "references" / "11-v4-audience-localization-and-fact-check.md").exists()
+            and (gemini_dir / "references" / "12-senior-art-director-and-visual-references.md").exists()
             and (gemini_dir / "templates" / "master-task-prompt.md").exists()
         )
         record(
-            "Gemini v4.1 Flagship Studio, Fact-Check & Anti-Buzzer Firewall",
+            "Gemini v4.3 Senior Art Director, Fact-Check & Safety Workflow",
             honesty_ok,
-            "Verified v4.1 Anti-Buzzer Firewall, Mandatory Fact-Check, Audience/Localization Suite, Curriculum, Reference Adapter, Pro Cameraman/DoP & Surgeon Mode",
+            "Verified v4.3 Anti-AI-Slop Art Direction, Open-Source Visual References, Safety Blocks, Fact-Check, Pro Cameraman/DoP & Surgeon Mode",
         )
 
     # Check zero executable scripts in Gemini Edition
