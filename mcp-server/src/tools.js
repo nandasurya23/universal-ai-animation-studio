@@ -321,7 +321,7 @@ function checkCapabilities() {
 
   return {
     data: {
-      uaas_version: "9.0.0",
+      uaas_version: "10.0.0",
       license: "CC BY-NC-ND 4.0 — Copyright (c) 2026 nandasurya23 (100% Free, Not For Sale)",
       specs_bundled: listSpecFiles().length,
       templates_bundled: listTemplateFiles().length,
@@ -457,6 +457,22 @@ function selectEngines(args) {
   }
   if (/philosoph|filosofi|poetic|puisi|allegory|emotional|sedih|drama/.test(genre)) {
     selected.add("52-philosophical-symbolic-and-emotional-allegory-engine.md");
+  }
+  if (/anime|shonen|naruto|jutsu|ninja|samurai|isekai|sakuga|seinen|shojo/.test(genre) || /anime|manga|shonen|ghibli|ufotable|mappa|trigger|animesia/.test(style)) {
+    selected.add("53-shonen-battle-and-signature-technique-engine.md");
+    selected.add("55-sakuga-camera-yutapon-debris-and-anime-timing-engine.md");
+    selected.add("56-anime-visual-comedy-and-chibi-snap-engine.md");
+    selected.add("57-anime-narrative-flashback-and-tv-episode-engine.md");
+    selected.add("58-15-dedicated-anime-sub-styles-library.md");
+    selected.add("59-seiyuu-voice-acting-and-iconic-anime-sfx-engine.md");
+    selected.add("60-anime-originality-and-monetization-safe-guard.md");
+  }
+  if (/sport|bola|football|soccer|tsubasa|blue lock|haikyuu|voli|basket|olahraga/.test(genre)) {
+    selected.add("54-hyper-dramatic-sports-anime-engine.md");
+    selected.add("55-sakuga-camera-yutapon-debris-and-anime-timing-engine.md");
+    selected.add("58-15-dedicated-anime-sub-styles-library.md");
+    selected.add("59-seiyuu-voice-acting-and-iconic-anime-sfx-engine.md");
+    selected.add("60-anime-originality-and-monetization-safe-guard.md");
   }
 
   const aspectRule =

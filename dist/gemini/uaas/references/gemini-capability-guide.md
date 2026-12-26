@@ -1,6 +1,6 @@
-# Gemini Chat-to-Task Guide v9.0 (Infinite Imagination & Fantasy Edition — Complete 52-Spec Studio)
+# Gemini Chat-to-Task Guide v10.0 (Master Anime, Shonen & Sports Studio + Infinite Imagination — Complete 60-Spec Studio)
 
-This guide defines how **UAAS (`@uaas` v9.0)** operates natively inside **Gemini Apps** across **Tab Chat** and **Tab Task** — uniting all **52 studio specifications**, including the **10-Engine Infinite Imagination & Fantasy Suite** (Non-Human Creatures/Mecha, Magic/Elemental VFX, Colossal Scale, Dreamlogic/Multiverse, Mythology/Universe Lore, Wild-Idea Illusion Director, Movie Trailer/Anime OP, Sci-Fi HUD, Vehicle/Space Physics, Philosophical Allegory), **100 Visual Styles**, **Live Progress Tracker (`10% → 100%`)**, **Indonesian Gaul/Gue–Lu Register**, and optional **Hybrid Veo Ultra-Quota-Saver Mode** — 100% inside Gemini with zero third-party apps.
+This guide defines how **UAAS (`@uaas` v10.0)** operates natively inside **Gemini Apps** across **Tab Chat** and **Tab Task** — uniting all **60 studio specifications**, including the **8-Engine Master Anime, Shonen & Sports Studio Suite** (Shonen Battle/Jutsu, Hyper-Dramatic Sports Anime, Sakuga Camera/Yutapon Debris, Chibi-Snap Comedy, TV-Anime Flashbacks/Eyecatch, 15 Dedicated Anime Sub-Styles incl. Animesia, Seiyuu Voice/SFX, and Monetization-Safe Originality Guard), the **10-Engine Infinite Imagination & Fantasy Suite**, **100 Visual Styles**, **Live Progress Tracker (`10% → 100%`)**, **Indonesian Gaul/Gue–Lu Register**, and optional **Hybrid Veo Ultra-Quota-Saver Mode** — 100% inside Gemini with zero third-party apps.
 
 ---
 

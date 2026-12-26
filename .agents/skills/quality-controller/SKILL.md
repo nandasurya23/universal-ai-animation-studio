@@ -76,6 +76,7 @@ Act as the uncompromising verification gate in Stage 11 across all four quality 
   - `shared/production-specification/31-multi-character-blocking-and-interaction-engine.md`
   - `shared/production-specification/34-global-dubbing-and-cultural-transcreation-engine.md`
   - `shared/production-specification/40-accessibility-silent-scroll-and-clarity-engine.md`
+  - `shared/production-specification/60-anime-originality-and-monetization-safe-guard.md`
 - Shared Template: `shared/templates/quality-control-report.md`
 - Upstream: `video-editor`, `audio-director`, `animation-director`, `asset-production`
 - Downstream: `studio-orchestrator`

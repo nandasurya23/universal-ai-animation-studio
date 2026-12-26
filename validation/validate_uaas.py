@@ -103,6 +103,14 @@ EXPECTED_SPECS = [
     "50-sci-fi-hud-tech-and-cyber-interface-engine.md",
     "51-epic-vehicle-flight-and-space-physics-engine.md",
     "52-philosophical-symbolic-and-emotional-allegory-engine.md",
+    "53-shonen-battle-and-signature-technique-engine.md",
+    "54-hyper-dramatic-sports-anime-engine.md",
+    "55-sakuga-camera-yutapon-debris-and-anime-timing-engine.md",
+    "56-anime-visual-comedy-and-chibi-snap-engine.md",
+    "57-anime-narrative-flashback-and-tv-episode-engine.md",
+    "58-15-dedicated-anime-sub-styles-library.md",
+    "59-seiyuu-voice-acting-and-iconic-anime-sfx-engine.md",
+    "60-anime-originality-and-monetization-safe-guard.md",
 ]
 
 EXPECTED_DOCS = [
@@ -326,6 +334,7 @@ def main() -> int:
             and "Hybrid Veo Cinema & Ultra-Quota-Saver AI Video Engine" in g_content
             and "100 Visual Styles Library & Live Progress Tracker" in g_content
             and "Infinite Imagination & Fantasy Suite" in g_content
+            and "Master Anime, Shonen & Sports Studio Suite" in g_content
             and "NEVER" in g_content
             and (gemini_dir / "references" / "gemini-capability-guide.md").exists()
             and (gemini_dir / "references" / "08-director-animator-craft.md").exists()
@@ -373,12 +382,20 @@ def main() -> int:
             and (gemini_dir / "references" / "50-sci-fi-hud-tech-and-cyber-interface-engine.md").exists()
             and (gemini_dir / "references" / "51-epic-vehicle-flight-and-space-physics-engine.md").exists()
             and (gemini_dir / "references" / "52-philosophical-symbolic-and-emotional-allegory-engine.md").exists()
+            and (gemini_dir / "references" / "53-shonen-battle-and-signature-technique-engine.md").exists()
+            and (gemini_dir / "references" / "54-hyper-dramatic-sports-anime-engine.md").exists()
+            and (gemini_dir / "references" / "55-sakuga-camera-yutapon-debris-and-anime-timing-engine.md").exists()
+            and (gemini_dir / "references" / "56-anime-visual-comedy-and-chibi-snap-engine.md").exists()
+            and (gemini_dir / "references" / "57-anime-narrative-flashback-and-tv-episode-engine.md").exists()
+            and (gemini_dir / "references" / "58-15-dedicated-anime-sub-styles-library.md").exists()
+            and (gemini_dir / "references" / "59-seiyuu-voice-acting-and-iconic-anime-sfx-engine.md").exists()
+            and (gemini_dir / "references" / "60-anime-originality-and-monetization-safe-guard.md").exists()
             and (gemini_dir / "templates" / "master-task-prompt.md").exists()
         )
         record(
-            "Gemini v9.0 Infinite Imagination & Fantasy Edition (Complete 52-Spec Studio + 100 Visual Styles + MCP)",
+            "Gemini v10.0 Master Anime, Shonen & Sports Studio (Complete 60-Spec Studio + 100 Visual Styles + 15 Anime Sub-Styles + MCP)",
             honesty_ok,
-            "Verified v9.0 Complete 52-Spec Studio across Gemini Edition, Antigravity Edition & MCP Server",
+            "Verified v10.0 Complete 60-Spec Studio across Gemini Edition, Antigravity Edition & MCP Server",
         )
 
     # Check zero executable scripts in Gemini Edition

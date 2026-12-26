@@ -76,6 +76,11 @@ Translate the approved script, scene breakdown, and locked visual assets into a 
   - `shared/production-specification/48-wild-idea-impossible-to-possible-illusion-director.md`
   - `shared/production-specification/50-sci-fi-hud-tech-and-cyber-interface-engine.md`
   - `shared/production-specification/51-epic-vehicle-flight-and-space-physics-engine.md`
+  - `shared/production-specification/53-shonen-battle-and-signature-technique-engine.md`
+  - `shared/production-specification/54-hyper-dramatic-sports-anime-engine.md`
+  - `shared/production-specification/55-sakuga-camera-yutapon-debris-and-anime-timing-engine.md`
+  - `shared/production-specification/56-anime-visual-comedy-and-chibi-snap-engine.md`
+  - `shared/production-specification/58-15-dedicated-anime-sub-styles-library.md`
 - Shared Template: `shared/templates/storyboard.md`
 - Upstream: `production-planner`, `character-world-designer`, `asset-production`
 - Downstream: `audio-director`, `video-editor`, `quality-controller`
