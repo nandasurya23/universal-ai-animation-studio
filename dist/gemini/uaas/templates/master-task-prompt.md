@@ -1,10 +1,11 @@
-# Master Execution Prompt Template v2.0 (Tab Chat → Tab Task + Surgeon Mode)
+# Master Execution Prompt Template v2.1 (Full Screenplay + 4-Layer Pro SFX + Surgeon Mode)
 
 > **Instructions for UAAS in Tab Chat:**  
 > 1. Write the entire generated prompt in the **natural language of the target video** (Bahasa Indonesia, English, other language, or clearly tagged Bilingual).  
 > 2. Replace EVERY bracketed placeholder with the user's approved creative decisions. Never leave placeholder brackets or unrelated example content.  
-> 3. Embed the matching **Genre-Adaptive Physics, Lighting & Audio Preset** from `08-director-animator-craft.md`.  
-> 4. On every user revision (`v1 → v2 → v3`), cascade updates across **ALL** sections and output a concise **Changelog (Revision vX)** first.
+> 3. Embed the matching **Genre-Adaptive Physics, Lighting & 4-Layer SFX/Backsound Preset** from `08-director-animator-craft.md` (including horror drones/jumpscares, comedy micro-SFX, dramatic swells, or action impacts as appropriate).  
+> 4. **ALWAYS write a real, vivid, anti-robotic Scene-by-Scene Script** (actual natural human dialogue lines, narration lines, acting beats, and exact inline `[SFX]` / `[BGM]` cues — NEVER vague robotic summaries!). For Mini-Series, include the Episode Arc & Cliffhanger Bridge.  
+> 5. On every user revision (`v1 → v2 → v3`), cascade updates across **ALL** sections and output a concise **Changelog (Revision vX)** first.
 
 ---
 
@@ -22,13 +23,13 @@ TECHNICAL SPECIFICATIONS & MANDATORY RULES:
 - Language & Speaking Style:
   - Spoken Audio (Narration & Dialogue): [exact language + register/tone].
   - Subtitles & On-Screen Text: [exact language — same as audio or bilingual; max ~42 chars/line for 16:9 or max ~28 chars/line for 9:16; strict safe margins].
-- Studio-Grade Layered Audio & Voice Acting:
-  1. Voice Acting & Dialogue: [Narration style + distinct, locked voice profile for every recurring character, using inline emotion & pause direction tags such as [enthusiastic], [whispering tensely], [panicked], [deadpan], [0.8s pause before punchline]].
-  2. Dynamic BGM & Silence-as-a-Weapon: [Genre-matched music progression per act, smooth ducking under every spoken line, intentional 0.5–1.0s music drop/cut right before punchlines or plot twists, and smooth J-Cut/L-Cut audio transitions across scene cuts].
-  3. Precision SFX & Ambient Sound:
-     - [Genre & setting ambient bed cues]
-     - [Micro-SFX cues synchronized to exact visual/acting beats]
-     - [Living character-action SFX cues]
+- Studio-Grade 4-Layer Audio, Voice Acting & Genre SFX:
+  1. Layer 1 — Voice Acting & Natural Human Dialogue: [Narration style + distinct, locked voice profile for every recurring character. Perform naturally like a real film — with human cadence, spontaneous reactions, subtext, and inline [emotion/pause] direction tags. NEVER sound robotic, flat, or monotonous.]
+  2. Layer 2 — Dynamic Genre Backsound (Score): [Genre-matched evolving score — e.g., dark horror drone & eerie strings / upbeat quirky comedy groove / emotional piano swell / epic action synth — rising and falling with story tension, smoothly ducked under every spoken line, with 0.5–1.0s Silence-as-a-Weapon drops before punchlines/jumpscares/twists and J-Cut/L-Cut audio bridges.]
+  3. Layer 3 — Continuous Environmental Ambience: [Immersive world ambience matching each location — e.g., howling night wind, flickering lamp hum, rain on glass, cafe murmur, office hum, distant footsteps.]
+  4. Layer 4 — Precision Spot SFX & Genre Micro-SFX:
+     - [Genre signature SFX — e.g., Horror jumpscare stings, screech, accelerating heartbeat, creaking door, heavy breathing / Comedy record scratch, crickets, boing, anime gasp / Action braaam, whoosh, impact boom / Education crisp UI pop & chime]
+     - [Character living-detail SFX synchronized to exact on-screen actions]
 - ABSOLUTE PROHIBITIONS:
   1. [If using layered asset + code-driven animation: Do NOT use AI video generation models (such as Veo or other AI video generators). / If user explicitly requested AI-generated video, specify their chosen method instead.]
   2. Do NOT send raw code folders, raw scripts, project files, or code snippets to the user as the final output.
@@ -67,12 +68,26 @@ CONCEPT, COLOR SCRIPT, LOCKED CHARACTER VISUAL ANCHORS & STORY WORLD:
   1. [Character 1 — Name, Role, Visual Anchor (exact hair, face, outfit, colors, accessories), Personality, Locked Voice Profile & Speaking Style]
   2. [Character 2 — ...]
 
-VIDEO STRUCTURE & DIRECTOR'S BEAT SHEET (TOTAL: [Target Duration]):
-1. [Hook / Act 1 Title] ([0:00 – 0:XX] | Beat: Setup):
-   - Shot & Camera Plan, Show-Don't-Tell visuals, dialogue/narration with [emotion/pause] tags, listening reactions, visual cutaway (if any), and exact BGM/SFX cues.
-2. [Act 2 Title] ([0:XX – X:XX] | Beat: Build-up):
-   - Shot & Camera Plan, visuals, dialogue/narration with [emotion/pause] tags, reaction hold, and exact BGM/SFX cues.
-[...Continue for all acts/scenes through Peak/Turn and Release/Ending...]
+FULL SCREENPLAY, DIALOGUE, NARRATION & SCENE-BY-SCENE PLOT (TOTAL: [Target Duration] | ANTI-ROBOTIC FILM STYLE):
+*(Note: Perform this like a real cinematic film/story — natural human delivery, expressive timing, creative visual flourishes, zero robotic reading. If Mini-Series, include Episode #[X] of [Total] & Cliffhanger Bridge.)*
+
+- [Optional — Mini-Series Arc]: Series Title: [Title] | Season Goal: [Overall Plot] | This Episode's Role: [Ep X Plot Summary]
+
+### Scene 1: [Scene Title] ([0:00 – 0:XX] | Beat: Hook / Setup)
+- **Camera & Visual Action (Show, Don't Tell):** [Shot type, camera move, lighting/color mood, character staging, listening reactions, visual cutaway if any]
+- **Backsound & Ambience:** `[BGM: ...]` | `[AMB: ...]`
+- **Narration / Dialogue Script (Natural Human Delivery):**
+  - **NARRATOR** `[vocal emotion/pace]`: "[Exact natural narration line...]"
+  - **CHARACTER 1** `[vocal emotion/action]`: "[Exact natural dialogue line...]" `[SFX: exact sound cue]`
+  - **CHARACTER 2** `[reaction/emotion]`: "[Exact natural reply...]" `[0.5s reaction hold]`
+
+### Scene 2: [Scene Title] ([0:XX – X:XX] | Beat: Build-up / Escalation)
+- **Camera & Visual Action:** [...]
+- **Backsound & Ambience:** `[BGM: ...]` | `[AMB: ...]`
+- **Narration / Dialogue Script:**
+  - **[SPEAKER]** `[emotion]`: "[Exact dialogue/narration...]" `[SFX: ...]`
+
+[...Continue Scene 3, Scene 4, etc. through Climax/Twist, Resolution, and Ending / Cliffhanger Bridge...]
 
 FINAL QUALITY & OUTPUT REQUIREMENT:
 After ALL full-scope automated QC checks pass with zero errors across the entire timeline, deliver ONLY the final ready-to-watch, ready-to-download MP4 file(s):

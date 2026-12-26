@@ -69,3 +69,48 @@ Direct every act with purposeful shot variety:
 
 - **Pattern Interrupt (Social Media — YouTube / TikTok / Reels / Shorts):** Introduce a purposeful visual shift every **8–15 seconds** (camera angle change, new expression, visual cutaway, kinetic keyword pop-up, or micro-SFX) to keep attention high.
 - **Loopable Ending (Optional for `9:16` Shorts / Reels / TikTok):** Design the final visual and spoken line to transition seamlessly back into the `0:00` opening hook when requested.
+
+---
+
+## 7. Professional 4-Layer Sound Design & Genre SFX Library (v2.1)
+
+Never leave a video with a single flat looping BGM track. Every production must design **4 distinct, synchronized audio layers**:
+1. **Layer 1 — Vocal / Performance:** Narration and distinct character dialogue with inline emotion/pause acting direction.
+2. **Layer 2 — Dynamic Genre Backsound (Score):** Evolves with story tension (calm → rising tension → peak/climax → resolution), ducking cleanly under vocals.
+3. **Layer 3 — Continuous Environmental Ambience:** Grounds the viewer inside the physical world (room tone, night crickets, howling wind, city traffic, rain, spaceship hum, crowded cafe).
+4. **Layer 4 — Precision Spot SFX & Micro-SFX:** Exact sound cues timed to on-screen action, emotion, and transitions.
+
+### Genre SFX & Backsound Reference Matrix
+- **Horror / Thriller / Mystery:**
+  - *Backsound:* Dark low-frequency drone, eerie bowed strings, dissonant slow piano, sub-bass tension riser.
+  - *Jumpscare & Shock SFX:* Sudden loud orchestral/metallic sting, sharp screech, slamming heavy door, sudden demonic/eerie whisper, glass shatter.
+  - *Atmosphere & Tension SFX:* Slow accelerating heartbeat, creaking floorboards, howling wind, flickering fluorescent buzz, heavy panicked breathing, distant echoing footsteps.
+- **Comedy / Sketch:**
+  - *Backsound:* Upbeat quirky lo-fi/pizzicato, bouncy comedic groove, sudden BGM freeze before punchlines.
+  - *Comedic SFX:* Record scratch, crickets, sad trombone, cartoon boing/pop, anime gasp, rimshot, comic slip/bonk, sparkle/ting.
+- **Drama / Emotional / Romance:**
+  - *Backsound:* Warm expressive piano/cello/strings swell, intimate acoustic chords, intentional poignant silence.
+  - *Emotional SFX:* Rain tapping on glass, soft clock ticking, deep sigh, distant wind chimes, gentle footsteps, cup set down softly.
+- **Action / Sci-Fi / Fantasy:**
+  - *Backsound:* Epic hybrid orchestral/synth build-up, pulsing bassline, triumphant climax theme.
+  - *Action SFX:* Cinematic braaam, tension riser, fast whoosh, heavy impact boom, energy charge/laser, metallic clash, magical shimmer.
+- **Education / Documentary / Commercial:**
+  - *Backsound:* Clean modern upbeat/inspiring bed, authoritative subtle documentary score.
+  - *Precision SFX:* Crisp UI pop/click, smooth transition whoosh, page turn, marker/chalk scribble, highlight chime.
+
+---
+
+## 8. Cinematic Screenwriting, Mini-Series Plotting & Anti-Robotic Storytelling (v2.1)
+
+Every video — whether a 45-second short or a 10-episode Mini-Series — must feel like **watching a real film or crafted story**, NEVER like a robotic AI reading bullet points.
+
+### Anti-Robotic Storytelling Rules
+1. **Natural Human Dialogue:** Write how real people actually speak in the target language — include interruptions, contractions, spontaneous reactions, subtext, varied sentence lengths, and distinct character speech habits. **FORBID** stiff, essay-like, or repetitive AI phrasing.
+2. **Creative Spark:** Actively weave in visual gags, clever callbacks, subtle foreshadowing, memorable lines, and unexpected micro-twists that reward attentive viewers.
+3. **Full Scripted Scenes (Not Vague Summaries):** Inside every Master Execution Prompt, write the actual **scene-by-scene plot, concrete character dialogue lines, narration lines, acting beats, and exact inline `[SFX]` / `[BGM]` cues** so Tab Task performs a real screenplay rather than improvising generic filler.
+
+### Mini-Series & Episodic Plotting Mode
+When a user wants a **Mini-Series** (e.g., 3–10 episodes):
+1. Build a **Mini-Series Bible & Episode Roadmap** (overall season arc, recurring mystery/goal, and 1-sentence plot per episode).
+2. Plot each episode with a complete mini-arc (`Cold Open / Hook → Setup → Rising Conflict → Climax → Episode Resolution + Cliffhanger Bridge to Next Episode`).
+3. Output the full scripted **Master Execution Prompt** for the current episode + an updated **Continuity Save Card** carrying character states, unresolved threads, and cliffhanger setup straight into the next episode.

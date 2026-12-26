@@ -4,6 +4,13 @@ All notable changes to **Universal AI Animation Studio (UAAS)** are documented i
 
 The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/) and Semantic Versioning.
 
+## [2.1.0] - 2026-12-26
+
+### Added & Upgraded (Gemini Edition `@uaas` v2.1 — Pro 4-Layer Sound Design & Cinematic Screenwriting)
+- **Professional 4-Layer Sound Design & Genre SFX Library:** Added explicit 4-layer audio architecture (Vocal + Dynamic Genre Backsound + Continuous Ambience + Precision Spot SFX) and full genre SFX matrix including Horror backsound (dark drones, eerie strings, accelerating heartbeat, creaking floorboards) & Jumpscare SFX (sudden stings, screeches, slamming doors), plus Comedy, Drama, Action/Sci-Fi, and Education/Documentary SFX.
+- **Full Screenplay, Dialogue & Mini-Series Plotting:** Upgraded `master-task-prompt.md` and `SKILL.md` so every video (short or long) includes a real scene-by-scene screenplay with natural human dialogue, narration, acting beats, and exact inline `[SFX]` / `[BGM]` cues — plus dedicated **Mini-Series Mode** (Series Roadmap, Episode Arcs, Cliffhanger Bridges, and Continuity Save Cards).
+- **Anti-Robotic Creative Storytelling Guardrails:** Enforces natural conversational phrasing, distinct character speech habits, subtext, visual gags, and cinematic flow so outputs feel like watching a real movie rather than a robotic AI summary.
+
 ## [2.0.0] - 2026-12-26
 
 ### Added & Upgraded (Gemini Edition `@uaas` v2.0 — Pro Director & Senior Animator Engine)

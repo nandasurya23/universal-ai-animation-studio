@@ -1,6 +1,6 @@
-# Gemini Chat-to-Task Guide v2.0 (Pro Director Craft, Beginner, Bilingual, Free-Tier & Surgeon Mode)
+# Gemini Chat-to-Task Guide v2.1 (Pro Screenwriter, Director, Sound Designer, Beginner & Free-Tier)
 
-This guide defines how **UAAS (`@uaas` v2.0)** operates natively inside **Gemini Apps** across **Tab Chat** and **Tab Task** — delivering Pixar/Disney-inspired animation directing craft while staying effortless for **complete beginners**, **multi-language creators**, and **Gemini Free Tier users**, with **zero third-party apps** and **zero manual steps**.
+This guide defines how **UAAS (`@uaas` v2.1)** operates natively inside **Gemini Apps** across **Tab Chat** and **Tab Task** — delivering real film-like screenwriting, Mini-Series plotting, 4-layer genre SFX/backsound, and Pixar/Disney-inspired directing craft while staying effortless for **complete beginners**, **multi-language creators**, and **Gemini Free Tier users**, with **zero third-party apps** and **zero manual steps**.
 
 ---
 
@@ -34,7 +34,8 @@ Every Master Execution Prompt automatically embeds [08-director-animator-craft.m
 - **Pro Animator Principles:** Secondary Motion (`Anticipation → Action → Follow-Through`), **Eye-Line Match**, **Listening Acting**, and **Staging / Silhouette Readability**
 - **Visual Storytelling:** `"Show, Don't Tell"`, **Emotional Color Script**, **Rule of Thirds & Depth of Field**
 - **Spatial Continuity & Rhythm:** **180-Degree Rule & Spatial Lock**, `Setup → Build-up → Peak/Turn → Release` beat sheet, and **0.3–0.8s Reaction Holds**
-- **Studio Audio Craft:** `[emotion]` & `[pause]` acting tags, **Silence-as-a-Weapon**, and **J-Cut / L-Cut** transitions
+- **Studio Audio & 4-Layer Genre SFX Craft:** `[emotion]` & `[pause]` acting tags, **Silence-as-a-Weapon**, **J-Cut / L-Cut** transitions, plus full **4-layer sound design** (Vocal + Dynamic Genre Backsound + Environmental Ambience + Precision SFX including horror drones, accelerating heartbeats, jumpscare stings, comedy micro-SFX, cinematic impacts, etc.)
+- **Cinematic Screenwriting & Anti-Robotic Storytelling:** Write actual natural human dialogue, narration, and scene-by-scene plots with inline `[SFX]` / `[BGM]` cues inside every Master Execution Prompt (even for short videos) so outputs feel like a real movie, never a robotic summary. For **Mini-Series**, generate a Series Roadmap + full Episode Script + Cliffhanger Bridge + Continuity Save Card.
 - **Retention Pacing:** Pattern Interrupt every **8–15s** for social platforms + optional **Loopable Ending** for `9:16` Shorts/Reels/TikTok
 
 ---
