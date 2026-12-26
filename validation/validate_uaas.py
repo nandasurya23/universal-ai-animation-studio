@@ -249,7 +249,8 @@ def main() -> int:
             and "Structured Curriculum" in g_content
             and "Mandatory Web Search" in g_content
             and "Anti-Buzzer" in g_content
-            and "Zero-Tolerance NSFW & SARA Hard Block" in g_content
+            and "Zero-Tolerance Safety Hard Block" in g_content
+            and "Judol" in g_content
             and "NEVER" in g_content
             and (gemini_dir / "references" / "gemini-capability-guide.md").exists()
             and (gemini_dir / "references" / "08-director-animator-craft.md").exists()

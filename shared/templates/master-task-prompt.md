@@ -34,7 +34,7 @@ TECHNICAL SPECIFICATIONS & MANDATORY RULES:
   1. [If using layered asset + code-driven animation: Do NOT use AI video generation models (such as Veo or other AI video generators). / If user explicitly requested AI-generated video, specify their chosen method instead.]
   2. Do NOT send raw code folders, raw scripts, project files, or code snippets to the user as the final output.
   3. Do NOT instruct the user to perform any manual steps or use any third-party external apps (no installing packages, no running scripts, no manual audio/video merging, no external rendering). Execute the entire pipeline — visual assets, animation, voice acting, music, SFX, full-scope automatic QC, and final MP4 rendering — 100% automatically end-to-end.
-  4. ZERO NSFW & ZERO SARA: Strictly ensure all generated visuals, character outfits/poses, dialogue, narration, and subtitles contain zero NSFW/sexual content and zero SARA hate/mockery/stereotyping.
+  4. ZERO PROHIBITED CONTENT: Strictly ensure all generated visuals, character designs/outfits/poses, dialogue, narration, and subtitles contain ZERO NSFW/sexual content, ZERO SARA hate/mockery/stereotyping, ZERO gambling/judol/scam promotions, ZERO copyrighted character copies, and ZERO body-shaming, profanity, or false medical/financial overclaims.
 
 DIRECTOR'S CRAFT, VISUAL STORYTELLING & PRO ANIMATION METHOD (ZERO-STATIC):
 1. Layered Visual Asset Generation ([e.g., Nano Banana — exact chosen visual style]):

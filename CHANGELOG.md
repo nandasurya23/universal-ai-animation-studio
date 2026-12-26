@@ -4,6 +4,14 @@ All notable changes to **Universal AI Animation Studio (UAAS)** are documented i
 
 The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/) and Semantic Versioning.
 
+## [4.2.0] - 2026-12-26
+
+### Added (Gemini Edition `@uaas` v4.2 — Full Public Safety, Anti-Judol/Scam & Creator Civility Filters)
+- **Expanded Zero-Tolerance Hard Blocks** (`09-scope-and-reality-guardrails.md`, `SKILL.md`, `master-task-prompt.md`):
+  - Added hard blocks against **Online Gambling (Judol/Slot/Togel) & Illegal Pinjol**, **Financial Scams / Money Games / Fake Testimonials**, and **Elsagate** (harmful content disguised as kids animation) alongside NSFW, SARA, and Buzzer/Disinformation.
+- **Creator Civility, Copyright & Ad Honesty Auto-Filters:**
+  - Automatically redirects copyrighted character requests to original monetization-safe designs, filters out harsh profanity/body-shaming/bullying in comedy, adapts viral gossip into fictional phenomenon-focused stories, and blocks false medical/financial overclaims in ads.
+
 ## [4.1.0] - 2026-12-26
 
 ### Added (Gemini Edition `@uaas` v4.1 — Civic Integrity, Anti-Buzzer & Anti-Disinformation Firewall)
