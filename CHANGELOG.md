@@ -4,6 +4,14 @@ All notable changes to **Universal AI Animation Studio (UAAS)** are documented i
 
 The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/) and Semantic Versioning.
 
+## [6.0.0] - 2026-12-26
+
+### Added (Gemini Edition `@uaas` v6.0 — 20-Feature Cinematic VFX & Visual Storytelling Pack)
+- **Cinematic VFX & Visual Storytelling Pack** (`shared/production-specification/20-cinematic-vfx-and-visual-storytelling-pack.md` synced to `dist/gemini/uaas/references/` — loaded on-demand for token efficiency):
+  - Atmosphere & Optical: Dynamic Weather VFX Loops, POV/CCTV/VHS Viewfinders, Subtle Cinema Optical Artifacts, Real-Time Time-of-Day Progression, Mirror/Window/Water Reflections.
+  - UI & Transitions: Real-Time Phone Chat/Typing UI, Flashback/Dream/Letterbox Shifts, Style-Matched Emotional Micro-FX (Cartoon vs. 3D Ultra-Realistic), Split-Screen/PiP, Stylized Impact/Sakuga Flash Frames, Foreground Framing Obstacles, Animated Comic Panels.
+  - Documentary & Engagement: Animated Maps/Timelines/Highlighter Docs, Netflix Cold-Open Title & Next-Episode Cards, Chapter Pill & Subtle Progress Bar, Diegetic/In-World Text, Background Easter Eggs, Silent-Viewing Readability Mode, Selective Color-Pop, and Optional **0.15s Auto-Cover Frame `0:00`** for Buffer/IG/TikTok.
+
 ## [5.2.0] - 2026-12-26
 
 ### Added (Gemini Edition `@uaas` v5.2 — 3D Ultra-Realistic / Photorealistic CGI Mode)

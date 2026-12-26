@@ -1,4 +1,4 @@
-# Master Execution Prompt Template v5.2 (3D Ultra-Realistic CGI + Cartoon/2D/Anime + Zero-Compromise Fast Render + Living Animation + 8-Dept QC)
+# Master Execution Prompt Template v6.0 (Cinematic VFX Pack + 3D Ultra-Realistic/Cartoon/2D + Zero-Compromise Fast Render + Living Animation + 8-Dept QC)
 
 > **Instructions for UAAS in Tab Chat:**  
 > 1. Write the entire generated prompt in the **natural language of the target video** (Bahasa Indonesia, English, other language, or clearly tagged Bilingual).  
@@ -55,6 +55,7 @@ DIRECTOR'S CRAFT, SENIOR ART DIRECTION & PRO ANIMATION METHOD (ANTI-AI-SLOP & ZE
    - Cinema Compositing Pass & Contact Shadows: Apply unified Global Color Grade, subtle Edge Light Wrap around characters, Soft Bloom on light sources, subtle organic film grain, Ground Contact Shadows beneath characters/props (anti-floating), living light overlays (monitor glow, lightning, god rays), and spring-eased kinetic typography with crisp contrast backdrops.
    - Anti-Monotonous Shot Rhythm, Lens Psychology & Format-Aware Blocking: Never repeat identical framing back-to-back; match lens feel (`24mm Wide` vs `50–85mm Portrait Bokeh`), use emotional vertical angles (`Low Angle`, `High Angle`, `Eye-Level`, `Overhead`), adapt blocking to ratio (`16:9` horizontal pan vs `9:16` Vertical Tilt + Stacked Depth Framing + Dynamic Speaker Cut), preserve Pixar Eye-Trace cut continuity, apply genre-specific camera tempo, and enforce balanced headroom/lead room with zero motion-sickness jitter.
    - Emotional Color Script & Show, Don't Tell: [Color & lighting progression across Setup → Conflict → Climax → Resolution], plus brief visual metaphor cutaways for abstract ideas or punchlines.
+   - Selected Cinematic VFX & Storytelling Techniques *(pick 2–5 fitting this story)*: [e.g., Weather VFX loop, POV/CCTV, Real-Time Phone Chat UI, Flashback/Letterbox, Style-Matched Emotional Micro-FX, Animated Maps/Timelines, Split-Screen/PiP, Impact Frames, Reflections, Diegetic Text, Selective Color-Pop, Silent-Viewing Readability, Optional 0.15s Poster Auto-Cover Frame at 0:00 for Buffer/IG/TikTok].
    - Retention Pacing: [For social media: Pattern Interrupt every 8–15 seconds. Include 0.3–0.8s reaction holds after major beats.]
 4. Zero-Compromise Fast Render & Broadcast MP4 Mastering:
    - Pre-Bake static effects (matte textures, background bokeh, soft bloom, base color grade) ONCE onto assets before timeline assembly; pack character expressions/poses into 2x3 grid sheets and auto-slice; pre-compute 3–5s seamless overlay loops for grain/dust/steam; render scenes in parallel across CPU cores using vectorized NumPy/OpenCV/FFmpeg native ops (FORBID slow Python pixel loops) and stitch via FFmpeg `concat`.

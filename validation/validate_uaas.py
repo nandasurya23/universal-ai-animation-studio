@@ -70,6 +70,7 @@ EXPECTED_SPECS = [
     "17-master-qc-and-zero-defect-gate.md",
     "18-living-animation-and-fluidity-engine.md",
     "19-zero-compromise-performance-and-token-efficiency.md",
+    "20-cinematic-vfx-and-visual-storytelling-pack.md",
 ]
 
 EXPECTED_DOCS = [
@@ -268,6 +269,7 @@ def main() -> int:
             and "8-Department Zero-Defect QC Release Gate" in g_content
             and "Master Living Animation & Fluidity Engine" in g_content
             and "Zero-Compromise Performance & Token Efficiency" in g_content
+            and "Cinematic VFX & Visual Storytelling Pack" in g_content
             and "NEVER" in g_content
             and (gemini_dir / "references" / "gemini-capability-guide.md").exists()
             and (gemini_dir / "references" / "08-director-animator-craft.md").exists()
@@ -282,12 +284,13 @@ def main() -> int:
             and (gemini_dir / "references" / "17-master-qc-and-zero-defect-gate.md").exists()
             and (gemini_dir / "references" / "18-living-animation-and-fluidity-engine.md").exists()
             and (gemini_dir / "references" / "19-zero-compromise-performance-and-token-efficiency.md").exists()
+            and (gemini_dir / "references" / "20-cinematic-vfx-and-visual-storytelling-pack.md").exists()
             and (gemini_dir / "templates" / "master-task-prompt.md").exists()
         )
         record(
-            "Gemini v5.1 Zero-Compromise Fast, Token-Efficient & Film-Grade Studio",
+            "Gemini v6.0 Complete Cinematic VFX, Fast & Film-Grade Studio",
             honesty_ok,
-            "Verified v5.1 Performance/Token-Efficiency, Living Animation, 8-Department QC + all Film-Grade Engines",
+            "Verified v6.0 20-Feature Cinematic VFX Pack, Performance/Token-Efficiency, 3D Ultra-Realistic, Living Animation & 8-Department QC",
         )
 
     # Check zero executable scripts in Gemini Edition
