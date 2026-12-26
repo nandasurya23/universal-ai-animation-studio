@@ -119,6 +119,7 @@ EXPECTED_SPECS = [
     "66-multi-reel-continuity-and-post-production-mastering-engine.md",
     "67-casting-character-depth-and-ensemble-arc-engine.md",
     "68-film-scoring-leitmotif-and-emotional-soundtrack-engine.md",
+    "69-blender-25d-cinema-stage-engine.md",
 ]
 
 EXPECTED_DOCS = [
@@ -407,12 +408,13 @@ def main() -> int:
             and (gemini_dir / "references" / "66-multi-reel-continuity-and-post-production-mastering-engine.md").exists()
             and (gemini_dir / "references" / "67-casting-character-depth-and-ensemble-arc-engine.md").exists()
             and (gemini_dir / "references" / "68-film-scoring-leitmotif-and-emotional-soundtrack-engine.md").exists()
+            and (gemini_dir / "references" / "69-blender-25d-cinema-stage-engine.md").exists()
             and (gemini_dir / "templates" / "master-task-prompt.md").exists()
         )
         record(
-            "Gemini v11.0 Master Cinema, Film, Mini-Series & Showrunner Studio (Complete 68-Spec Studio + MCP)",
+            "Gemini v11.1 Complete 69-Spec Studio (+ Local Blender 2.5D EEVEE Cinema Stage & MCP)",
             honesty_ok,
-            "Verified v11.0 Complete 68-Spec Studio across Gemini Edition, Antigravity Edition & MCP Server",
+            "Verified v11.1 Complete 69-Spec Studio across Gemini Edition, Antigravity Edition & MCP Server",
         )
 
     # Check zero executable scripts in Gemini Edition

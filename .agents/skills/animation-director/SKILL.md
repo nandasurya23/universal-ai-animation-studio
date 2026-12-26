@@ -81,6 +81,7 @@ Translate the approved script, scene breakdown, and locked visual assets into a 
   - `shared/production-specification/55-sakuga-camera-yutapon-debris-and-anime-timing-engine.md`
   - `shared/production-specification/56-anime-visual-comedy-and-chibi-snap-engine.md`
   - `shared/production-specification/58-15-dedicated-anime-sub-styles-library.md`
+  - `shared/production-specification/69-blender-25d-cinema-stage-engine.md`
 - Shared Template: `shared/templates/storyboard.md`
 - Upstream: `production-planner`, `character-world-designer`, `asset-production`
 - Downstream: `audio-director`, `video-editor`, `quality-controller`

@@ -1,8 +1,8 @@
 # UAAS Validation Report
 
-- **Generated:** 2026-12-26 18:20:24 UTC
+- **Generated:** 2026-12-26 19:09:23 UTC
 - **Overall Status:** `PASS`
-- **Total Checks:** 131 (`131` passed, `0` failed)
+- **Total Checks:** 132 (`132` passed, `0` failed)
 
 ---
 
@@ -28,13 +28,13 @@
 | Skill Shared Refs (asset-production) | `PASS` | Verified 12 shared refs |
 | Skill Frontmatter (animation-director) | `PASS` | name='animation-director', description_len=300 |
 | Skill Sections (animation-director) | `PASS` | All 8 required sections present |
-| Skill Shared Refs (animation-director) | `PASS` | Verified 31 shared refs |
+| Skill Shared Refs (animation-director) | `PASS` | Verified 32 shared refs |
 | Skill Frontmatter (audio-director) | `PASS` | name='audio-director', description_len=295 |
 | Skill Sections (audio-director) | `PASS` | All 8 required sections present |
 | Skill Shared Refs (audio-director) | `PASS` | Verified 14 shared refs |
 | Skill Frontmatter (video-editor) | `PASS` | name='video-editor', description_len=349 |
 | Skill Sections (video-editor) | `PASS` | All 8 required sections present |
-| Skill Shared Refs (video-editor) | `PASS` | Verified 18 shared refs |
+| Skill Shared Refs (video-editor) | `PASS` | Verified 19 shared refs |
 | Skill Frontmatter (quality-controller) | `PASS` | name='quality-controller', description_len=289 |
 | Skill Sections (quality-controller) | `PASS` | All 8 required sections present |
 | Skill Shared Refs (quality-controller) | `PASS` | Verified 16 shared refs |
@@ -43,8 +43,8 @@
 | Skill Shared Refs (publishing-studio) | `PASS` | Verified 7 shared refs |
 | Gemini Edition Root SKILL.md | `PASS` | dist/gemini/uaas/SKILL.md |
 | Gemini Frontmatter | `PASS` | name='uaas', description_len=964 |
-| Gemini SKILL.md Links | `PASS` | All 85 relative links resolve |
-| Gemini v11.0 Master Cinema, Film, Mini-Series & Showrunner Studio (Complete 68-Spec Studio + MCP) | `PASS` | Verified v11.0 Complete 68-Spec Studio across Gemini Edition, Antigravity Edition & MCP Server |
+| Gemini SKILL.md Links | `PASS` | All 86 relative links resolve |
+| Gemini v11.1 Complete 69-Spec Studio (+ Local Blender 2.5D EEVEE Cinema Stage & MCP) | `PASS` | Verified v11.1 Complete 69-Spec Studio across Gemini Edition, Antigravity Edition & MCP Server |
 | Gemini Script-Free Check | `PASS` | Zero scripts or executable files found in dist/gemini/uaas/ |
 | Spec Parity (01-modes-and-workflow.md) | `PASS` | Identical between shared/ and Gemini Edition |
 | Spec Parity (02-aspect-ratio-rules.md) | `PASS` | Identical between shared/ and Gemini Edition |
@@ -114,6 +114,7 @@
 | Spec Parity (66-multi-reel-continuity-and-post-production-mastering-engine.md) | `PASS` | Identical between shared/ and Gemini Edition |
 | Spec Parity (67-casting-character-depth-and-ensemble-arc-engine.md) | `PASS` | Identical between shared/ and Gemini Edition |
 | Spec Parity (68-film-scoring-leitmotif-and-emotional-soundtrack-engine.md) | `PASS` | Identical between shared/ and Gemini Edition |
+| Spec Parity (69-blender-25d-cinema-stage-engine.md) | `PASS` | Identical between shared/ and Gemini Edition |
 | Template Parity (production-brief.md) | `PASS` | Identical between shared/ and Gemini Edition |
 | Template Parity (character-bible.md) | `PASS` | Identical between shared/ and Gemini Edition |
 | Template Parity (world-bible.md) | `PASS` | Identical between shared/ and Gemini Edition |

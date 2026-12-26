@@ -4,6 +4,14 @@ All notable changes to **Universal AI Animation Studio (UAAS)** are documented i
 
 The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/) and Semantic Versioning.
 
+## [11.1.0] - 2026-12-27
+
+### Added (Engine #69: Blender 2.5D EEVEE Cinema Stage + `uaas_blender_render` MCP Tool)
+- **Blender 2.5D Cinema Stage Engine** (`69-blender-25d-cinema-stage-engine.md`): Defines the headless Nano Banana → Blender EEVEE pipeline for local Antigravity/Claude/Codex execution (multi-plane 3D depth diorama, true optical bokeh DoF, 2.5D mesh/bone rigging, real EEVEE 3D lighting & volumetric god rays, 3D particle systems, 8 GB RAM chunked 60–90s scene rendering at 24fps, and cross-episode `.blend` stage reuse).
+- **MCP Tool #9 — `uaas_blender_render`** (`mcp-server/src/tools.js`, `mcp-server/src/blender-stage-template.py`, `docs/mcp-setup.md`):
+  - Auto-detects Blender on macOS (`/Applications/Blender.app/Contents/MacOS/Blender`), Windows, and Linux in `uaas_check_capabilities`.
+  - Executes headless Blender Python scripts (`blender --background --python ...`), includes a Blender 3.6/4.x `BLENDER_EEVEE_NEXT`/`BLENDER_EEVEE` compatible starter template, and supports `dry_run` verification.
+
 ## [11.0.0] - 2026-12-27
 
 ### Added (UAAS v11.0 — Master Cinema, Feature Film, Mini-Series & Showrunner Edition: 8 Mega-Engines, Complete 68-Spec Studio)

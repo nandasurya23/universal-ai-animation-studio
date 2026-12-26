@@ -39,6 +39,24 @@ function whichBinary(name) {
   return res.ok ? res.stdout.split(/\r?\n/)[0] : null;
 }
 
+function findBlenderBinary() {
+  const fromPath = whichBinary("blender");
+  if (fromPath) return fromPath;
+  const candidates =
+    process.platform === "darwin"
+      ? [
+          "/Applications/Blender.app/Contents/MacOS/Blender",
+          path.join(os.homedir(), "Applications/Blender.app/Contents/MacOS/Blender"),
+        ]
+      : process.platform === "win32"
+        ? ["C:\\Program Files\\Blender Foundation\\Blender 4.3\\blender.exe", "C:\\Program Files\\Blender Foundation\\Blender 4.2\\blender.exe"]
+        : ["/usr/bin/blender", "/usr/local/bin/blender", "/snap/bin/blender"];
+  for (const c of candidates) {
+    if (fs.existsSync(c)) return c;
+  }
+  return null;
+}
+
 export function listSpecFiles() {
   if (!fs.existsSync(SPECS_DIR)) return [];
   return fs
@@ -281,6 +299,40 @@ export const TOOL_DEFINITIONS = [
       additionalProperties: false,
     },
   },
+  {
+    name: "uaas_blender_render",
+    description:
+      "Execute a headless Blender 2.5D/3D EEVEE Python script (`blender --background --python <script>`) on the local machine to animate Nano Banana layered assets with real 3D camera optics, bokeh, volumetric lighting, and 3D particles. Supports dry_run to preview the command or inspect the bundled starter template.",
+    inputSchema: {
+      type: "object",
+      properties: {
+        script_path: {
+          type: "string",
+          description: "Absolute path to the Blender Python (.py) scene script to execute",
+        },
+        blend_file: {
+          type: "string",
+          description: "Optional existing .blend stage file to open before running script_path",
+        },
+        output_path: {
+          type: "string",
+          description: "Optional output MP4 path passed after `-- --output <output_path>`",
+        },
+        timeout_seconds: {
+          type: "number",
+          default: 600,
+          description: "Max render time in seconds (default 600s for chunked 60-90s scenes)",
+        },
+        dry_run: {
+          type: "boolean",
+          default: false,
+          description: "If true, validate Blender binary & return exact CLI command + starter template path without rendering",
+        },
+      },
+      required: ["script_path"],
+      additionalProperties: false,
+    },
+  },
 ];
 
 export function handleToolCall(name, args = {}) {
@@ -301,6 +353,8 @@ export function handleToolCall(name, args = {}) {
       return qcInspectMp4(args);
     case "uaas_build_master_prompt":
       return buildMasterPrompt(args);
+    case "uaas_blender_render":
+      return blenderRender(args);
     default:
       return {
         isError: true,
@@ -314,6 +368,7 @@ function checkCapabilities() {
   const ffprobePath = whichBinary("ffprobe");
   const pythonPath = whichBinary("python3") || whichBinary("python");
   const edgeTtsPath = whichBinary("edge-tts");
+  const blenderPath = findBlenderBinary();
 
   const hasGeminiKey = Boolean(process.env.GEMINI_API_KEY || process.env.GOOGLE_API_KEY);
   const hasOpenAiKey = Boolean(process.env.OPENAI_API_KEY);
@@ -321,7 +376,7 @@ function checkCapabilities() {
 
   return {
     data: {
-      uaas_version: "11.0.0",
+      uaas_version: "11.1.0",
       license: "CC BY-NC-ND 4.0 — Copyright (c) 2026 nandasurya23 (100% Free, Not For Sale)",
       specs_bundled: listSpecFiles().length,
       templates_bundled: listTemplateFiles().length,
@@ -344,6 +399,12 @@ function checkCapabilities() {
         python_animation_runtime: {
           status: pythonPath ? "Available Now" : "Requires External Application",
           path: pythonPath,
+        },
+        blender_3d_eevee: {
+          status: blenderPath ? "Available Now" : "Requires External Application",
+          path: blenderPath,
+          starter_template: path.join(REPO_ROOT, "mcp-server", "src", "blender-stage-template.py"),
+          install_hint: blenderPath ? null : "Download free Blender (Apple Silicon/Windows/Linux) from https://www.blender.org/download/",
         },
         free_tts_edge_tts: {
           status: edgeTtsPath ? "Available Now" : "Requires External Application",
@@ -494,6 +555,9 @@ function selectEngines(args) {
   }
   if (/docuseries|investigative|dokumenter/.test(genre)) {
     selected.add("65-multi-part-docuseries-and-investigative-film-engine.md");
+  }
+  if (/blender|3d|diorama|eevee|cinema/.test(style) || /blender/.test(genre)) {
+    selected.add("69-blender-25d-cinema-stage-engine.md");
   }
 
   const aspectRule =
@@ -947,4 +1011,68 @@ function buildMasterPrompt(args) {
   ].join("\n");
 
   return { data: { master_execution_prompt: prompt } };
+}
+
+function blenderRender(args) {
+  const blenderPath = findBlenderBinary();
+  const scriptPath = path.resolve(args.script_path);
+  const starterTemplate = path.join(REPO_ROOT, "mcp-server", "src", "blender-stage-template.py");
+
+  const cliArgs = ["--background"];
+  if (args.blend_file) {
+    cliArgs.push(path.resolve(args.blend_file));
+  }
+  cliArgs.push("--python", scriptPath);
+  if (args.output_path) {
+    cliArgs.push("--", "--output", path.resolve(args.output_path));
+  }
+
+  if (args.dry_run) {
+    return {
+      data: {
+        status: "DRY_RUN",
+        blender_detected: Boolean(blenderPath),
+        blender_path: blenderPath,
+        starter_template: starterTemplate,
+        command: [blenderPath || "blender", ...cliArgs],
+      },
+    };
+  }
+
+  if (!blenderPath) {
+    return {
+      isError: true,
+      data: {
+        error: "Blender is not installed yet. Download Blender (Apple Silicon/Windows/Linux) from https://www.blender.org/download/ and install it to /Applications/Blender.app (macOS) or PATH.",
+        starter_template: starterTemplate,
+      },
+    };
+  }
+
+  if (!fs.existsSync(scriptPath)) {
+    return {
+      isError: true,
+      data: {
+        error: `Blender script not found: ${scriptPath}`,
+        starter_template: starterTemplate,
+      },
+    };
+  }
+
+  const timeoutMs = Math.max(10000, Number(args.timeout_seconds || 600) * 1000);
+  const res = runBinary(blenderPath, cliArgs, timeoutMs);
+  const outExists = args.output_path ? fs.existsSync(path.resolve(args.output_path)) : null;
+
+  return {
+    isError: !res.ok,
+    data: {
+      status: res.ok ? "RENDER_COMPLETE" : "RENDER_FAILED",
+      blender_path: blenderPath,
+      script_path: scriptPath,
+      output_path: args.output_path ? path.resolve(args.output_path) : null,
+      output_verified_on_disk: outExists,
+      stdout_tail: res.stdout.slice(-1200),
+      stderr_tail: res.stderr.slice(-1200),
+    },
+  };
 }
