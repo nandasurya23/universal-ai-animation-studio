@@ -66,6 +66,7 @@ Design, produce, and verify all audio layers and synchronized subtitles in Stage
   - `shared/production-specification/39-original-musicality-jingle-rap-and-rhythm-engine.md`
   - `shared/production-specification/40-accessibility-silent-scroll-and-clarity-engine.md`
   - `shared/production-specification/59-seiyuu-voice-acting-and-iconic-anime-sfx-engine.md`
+  - `shared/production-specification/68-film-scoring-leitmotif-and-emotional-soundtrack-engine.md`
 - Shared Template: `shared/templates/audio-plan.md`
 - Upstream: `character-world-designer`, `animation-director`, `production-planner`
 - Downstream: `video-editor`, `quality-controller`

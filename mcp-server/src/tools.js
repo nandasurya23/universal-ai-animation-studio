@@ -321,7 +321,7 @@ function checkCapabilities() {
 
   return {
     data: {
-      uaas_version: "10.0.0",
+      uaas_version: "11.0.0",
       license: "CC BY-NC-ND 4.0 — Copyright (c) 2026 nandasurya23 (100% Free, Not For Sale)",
       specs_bundled: listSpecFiles().length,
       templates_bundled: listTemplateFiles().length,
@@ -473,6 +473,27 @@ function selectEngines(args) {
     selected.add("58-15-dedicated-anime-sub-styles-library.md");
     selected.add("59-seiyuu-voice-acting-and-iconic-anime-sfx-engine.md");
     selected.add("60-anime-originality-and-monetization-safe-guard.md");
+  }
+  if (/film|movie|cinema|short film|bioskop/.test(genre) || format === "long_form") {
+    selected.add("61-feature-film-and-short-film-cinema-engine.md");
+    selected.add("66-multi-reel-continuity-and-post-production-mastering-engine.md");
+    selected.add("67-casting-character-depth-and-ensemble-arc-engine.md");
+    selected.add("68-film-scoring-leitmotif-and-emotional-soundtrack-engine.md");
+  }
+  if (format === "mini_series" || /series|serial|season|episode/.test(genre)) {
+    selected.add("62-showrunner-mini-series-and-season-arc-engine.md");
+    selected.add("66-multi-reel-continuity-and-post-production-mastering-engine.md");
+    selected.add("67-casting-character-depth-and-ensemble-arc-engine.md");
+    selected.add("68-film-scoring-leitmotif-and-emotional-soundtrack-engine.md");
+  }
+  if (/anthology|antologi|universe|crossover/.test(genre)) {
+    selected.add("63-anthology-and-cinematic-universe-engine.md");
+  }
+  if (/sitcom|komedi kantor|mockumentary|sketsa/.test(genre)) {
+    selected.add("64-sitcom-and-episodic-comedy-show-engine.md");
+  }
+  if (/docuseries|investigative|dokumenter/.test(genre)) {
+    selected.add("65-multi-part-docuseries-and-investigative-film-engine.md");
   }
 
   const aspectRule =

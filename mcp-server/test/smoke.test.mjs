@@ -61,9 +61,9 @@ try {
   const toolsRes = await rpc("tools/list");
   assert.equal(toolsRes.result.tools.length, 8);
 
-  // 3. resources/list (60 specs + 11 templates = 71)
+  // 3. resources/list (68 specs + 11 templates = 79)
   const resourcesRes = await rpc("resources/list");
-  assert.equal(resourcesRes.result.resources.length, 71);
+  assert.equal(resourcesRes.result.resources.length, 79);
 
   // 4. prompts/list
   const promptsRes = await rpc("prompts/list");
@@ -72,7 +72,7 @@ try {
   // 5. uaas_check_capabilities
   const capRes = await rpc("tools/call", { name: "uaas_check_capabilities", arguments: {} });
   const capData = JSON.parse(capRes.result.content[0].text);
-  assert.equal(capData.specs_bundled, 60);
+  assert.equal(capData.specs_bundled, 68);
   assert.equal(capData.templates_bundled, 11);
 
   // 6. uaas_select_engines (Indonesian Gaul Gue-Lu + Pro Hybrid Veo)

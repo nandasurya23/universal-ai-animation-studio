@@ -111,6 +111,14 @@ EXPECTED_SPECS = [
     "58-15-dedicated-anime-sub-styles-library.md",
     "59-seiyuu-voice-acting-and-iconic-anime-sfx-engine.md",
     "60-anime-originality-and-monetization-safe-guard.md",
+    "61-feature-film-and-short-film-cinema-engine.md",
+    "62-showrunner-mini-series-and-season-arc-engine.md",
+    "63-anthology-and-cinematic-universe-engine.md",
+    "64-sitcom-and-episodic-comedy-show-engine.md",
+    "65-multi-part-docuseries-and-investigative-film-engine.md",
+    "66-multi-reel-continuity-and-post-production-mastering-engine.md",
+    "67-casting-character-depth-and-ensemble-arc-engine.md",
+    "68-film-scoring-leitmotif-and-emotional-soundtrack-engine.md",
 ]
 
 EXPECTED_DOCS = [
@@ -335,6 +343,7 @@ def main() -> int:
             and "100 Visual Styles Library & Live Progress Tracker" in g_content
             and "Infinite Imagination & Fantasy Suite" in g_content
             and "Master Anime, Shonen & Sports Studio Suite" in g_content
+            and "Master Cinema, Feature Film, Mini-Series & Showrunner Suite" in g_content
             and "NEVER" in g_content
             and (gemini_dir / "references" / "gemini-capability-guide.md").exists()
             and (gemini_dir / "references" / "08-director-animator-craft.md").exists()
@@ -390,12 +399,20 @@ def main() -> int:
             and (gemini_dir / "references" / "58-15-dedicated-anime-sub-styles-library.md").exists()
             and (gemini_dir / "references" / "59-seiyuu-voice-acting-and-iconic-anime-sfx-engine.md").exists()
             and (gemini_dir / "references" / "60-anime-originality-and-monetization-safe-guard.md").exists()
+            and (gemini_dir / "references" / "61-feature-film-and-short-film-cinema-engine.md").exists()
+            and (gemini_dir / "references" / "62-showrunner-mini-series-and-season-arc-engine.md").exists()
+            and (gemini_dir / "references" / "63-anthology-and-cinematic-universe-engine.md").exists()
+            and (gemini_dir / "references" / "64-sitcom-and-episodic-comedy-show-engine.md").exists()
+            and (gemini_dir / "references" / "65-multi-part-docuseries-and-investigative-film-engine.md").exists()
+            and (gemini_dir / "references" / "66-multi-reel-continuity-and-post-production-mastering-engine.md").exists()
+            and (gemini_dir / "references" / "67-casting-character-depth-and-ensemble-arc-engine.md").exists()
+            and (gemini_dir / "references" / "68-film-scoring-leitmotif-and-emotional-soundtrack-engine.md").exists()
             and (gemini_dir / "templates" / "master-task-prompt.md").exists()
         )
         record(
-            "Gemini v10.0 Master Anime, Shonen & Sports Studio (Complete 60-Spec Studio + 100 Visual Styles + 15 Anime Sub-Styles + MCP)",
+            "Gemini v11.0 Master Cinema, Film, Mini-Series & Showrunner Studio (Complete 68-Spec Studio + MCP)",
             honesty_ok,
-            "Verified v10.0 Complete 60-Spec Studio across Gemini Edition, Antigravity Edition & MCP Server",
+            "Verified v11.0 Complete 68-Spec Studio across Gemini Edition, Antigravity Edition & MCP Server",
         )
 
     # Check zero executable scripts in Gemini Edition

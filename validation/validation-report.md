@@ -1,8 +1,8 @@
 # UAAS Validation Report
 
-- **Generated:** 2026-12-26 18:17:12 UTC
+- **Generated:** 2026-12-26 18:20:24 UTC
 - **Overall Status:** `PASS`
-- **Total Checks:** 123 (`123` passed, `0` failed)
+- **Total Checks:** 131 (`131` passed, `0` failed)
 
 ---
 
@@ -16,10 +16,10 @@
 | Skill Shared Refs (studio-orchestrator) | `PASS` | Verified 14 shared refs |
 | Skill Frontmatter (creative-showrunner) | `PASS` | name='creative-showrunner', description_len=313 |
 | Skill Sections (creative-showrunner) | `PASS` | All 8 required sections present |
-| Skill Shared Refs (creative-showrunner) | `PASS` | Verified 25 shared refs |
+| Skill Shared Refs (creative-showrunner) | `PASS` | Verified 31 shared refs |
 | Skill Frontmatter (production-planner) | `PASS` | name='production-planner', description_len=272 |
 | Skill Sections (production-planner) | `PASS` | All 8 required sections present |
-| Skill Shared Refs (production-planner) | `PASS` | Verified 16 shared refs |
+| Skill Shared Refs (production-planner) | `PASS` | Verified 19 shared refs |
 | Skill Frontmatter (character-world-designer) | `PASS` | name='character-world-designer', description_len=284 |
 | Skill Sections (character-world-designer) | `PASS` | All 8 required sections present |
 | Skill Shared Refs (character-world-designer) | `PASS` | Verified 17 shared refs |
@@ -31,10 +31,10 @@
 | Skill Shared Refs (animation-director) | `PASS` | Verified 31 shared refs |
 | Skill Frontmatter (audio-director) | `PASS` | name='audio-director', description_len=295 |
 | Skill Sections (audio-director) | `PASS` | All 8 required sections present |
-| Skill Shared Refs (audio-director) | `PASS` | Verified 13 shared refs |
+| Skill Shared Refs (audio-director) | `PASS` | Verified 14 shared refs |
 | Skill Frontmatter (video-editor) | `PASS` | name='video-editor', description_len=349 |
 | Skill Sections (video-editor) | `PASS` | All 8 required sections present |
-| Skill Shared Refs (video-editor) | `PASS` | Verified 17 shared refs |
+| Skill Shared Refs (video-editor) | `PASS` | Verified 18 shared refs |
 | Skill Frontmatter (quality-controller) | `PASS` | name='quality-controller', description_len=289 |
 | Skill Sections (quality-controller) | `PASS` | All 8 required sections present |
 | Skill Shared Refs (quality-controller) | `PASS` | Verified 16 shared refs |
@@ -43,8 +43,8 @@
 | Skill Shared Refs (publishing-studio) | `PASS` | Verified 7 shared refs |
 | Gemini Edition Root SKILL.md | `PASS` | dist/gemini/uaas/SKILL.md |
 | Gemini Frontmatter | `PASS` | name='uaas', description_len=964 |
-| Gemini SKILL.md Links | `PASS` | All 77 relative links resolve |
-| Gemini v10.0 Master Anime, Shonen & Sports Studio (Complete 60-Spec Studio + 100 Visual Styles + 15 Anime Sub-Styles + MCP) | `PASS` | Verified v10.0 Complete 60-Spec Studio across Gemini Edition, Antigravity Edition & MCP Server |
+| Gemini SKILL.md Links | `PASS` | All 85 relative links resolve |
+| Gemini v11.0 Master Cinema, Film, Mini-Series & Showrunner Studio (Complete 68-Spec Studio + MCP) | `PASS` | Verified v11.0 Complete 68-Spec Studio across Gemini Edition, Antigravity Edition & MCP Server |
 | Gemini Script-Free Check | `PASS` | Zero scripts or executable files found in dist/gemini/uaas/ |
 | Spec Parity (01-modes-and-workflow.md) | `PASS` | Identical between shared/ and Gemini Edition |
 | Spec Parity (02-aspect-ratio-rules.md) | `PASS` | Identical between shared/ and Gemini Edition |
@@ -106,6 +106,14 @@
 | Spec Parity (58-15-dedicated-anime-sub-styles-library.md) | `PASS` | Identical between shared/ and Gemini Edition |
 | Spec Parity (59-seiyuu-voice-acting-and-iconic-anime-sfx-engine.md) | `PASS` | Identical between shared/ and Gemini Edition |
 | Spec Parity (60-anime-originality-and-monetization-safe-guard.md) | `PASS` | Identical between shared/ and Gemini Edition |
+| Spec Parity (61-feature-film-and-short-film-cinema-engine.md) | `PASS` | Identical between shared/ and Gemini Edition |
+| Spec Parity (62-showrunner-mini-series-and-season-arc-engine.md) | `PASS` | Identical between shared/ and Gemini Edition |
+| Spec Parity (63-anthology-and-cinematic-universe-engine.md) | `PASS` | Identical between shared/ and Gemini Edition |
+| Spec Parity (64-sitcom-and-episodic-comedy-show-engine.md) | `PASS` | Identical between shared/ and Gemini Edition |
+| Spec Parity (65-multi-part-docuseries-and-investigative-film-engine.md) | `PASS` | Identical between shared/ and Gemini Edition |
+| Spec Parity (66-multi-reel-continuity-and-post-production-mastering-engine.md) | `PASS` | Identical between shared/ and Gemini Edition |
+| Spec Parity (67-casting-character-depth-and-ensemble-arc-engine.md) | `PASS` | Identical between shared/ and Gemini Edition |
+| Spec Parity (68-film-scoring-leitmotif-and-emotional-soundtrack-engine.md) | `PASS` | Identical between shared/ and Gemini Edition |
 | Template Parity (production-brief.md) | `PASS` | Identical between shared/ and Gemini Edition |
 | Template Parity (character-bible.md) | `PASS` | Identical between shared/ and Gemini Edition |
 | Template Parity (world-bible.md) | `PASS` | Identical between shared/ and Gemini Edition |

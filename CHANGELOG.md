@@ -4,6 +4,19 @@ All notable changes to **Universal AI Animation Studio (UAAS)** are documented i
 
 The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/) and Semantic Versioning.
 
+## [11.0.0] - 2026-12-27
+
+### Added (UAAS v11.0 — Master Cinema, Feature Film, Mini-Series & Showrunner Edition: 8 Mega-Engines, Complete 68-Spec Studio)
+- **Feature Film & Festival Short-Film Cinema Engine** (`61-feature-film-and-short-film-cinema-engine.md`): 8-Sequence feature arc, `20–60m+` Multi-Reel splitting (`3–5` seamless 10–15m reels), festival short precision, optional `2.39:1` CinemaScope letterbox, and theatrical opening/end-roll credits.
+- **Showrunner Mini-Series & Multi-Season TV Architect** (`62-showrunner-mini-series-and-season-arc-engine.md`): 3–12 episode Season Master Grid, A/B/C-Plot interweaving, 5–10s "Previously On..." recaps, bottleneck/spotlight episodes, and binge cliffhanger handoffs.
+- **Anthology Series & Shared Cinematic Universe Engine** (`63-anthology-and-cinematic-universe-engine.md`): Fresh standalone episodes/styles united by thematic host/stamp, hidden cross-episode Easter Eggs, and Crossover Special blueprint.
+- **Sitcom & Episodic Comedy Showrunner Engine** (`64-sitcom-and-episodic-comedy-show-engine.md`): Cold-open gags, colliding A/B comedy subplots, optional *The Office*-style Mockumentary Confessional Cam & deadpan look-to-camera glances, and reusable hero sitcom sets.
+- **Multi-Part Docuseries & Investigative Film Engine** (`65-multi-part-docuseries-and-investigative-film-engine.md`): 3–6 episode prestige docuseries arc, verified evidence boards, clear dramatized-reenactment labeling, and balanced journalism guard.
+- **Multi-Reel Film Assembly & Post-Production Mastering Engine** (`66-multi-reel-continuity-and-post-production-mastering-engine.md`): Cross-reel LUT/`-14 LUFS`/FPS lock, 2x–3x faster Cross-Episode Asset & Bumper Bank reuse, and seamless FFmpeg `concat` stitching.
+- **Film Casting, Character Depth & Ensemble Arc Engine** (`67-casting-character-depth-and-ensemble-arc-engine.md`): 4-layer character psychology (Ghost → Lie → Want/Need → Truth), Protagonist–Antagonist mirror foil, and multi-episode evolution checkpoints.
+- **Film Scoring, Character Leitmotif & Emotional Soundtrack Engine** (`68-film-scoring-leitmotif-and-emotional-soundtrack-engine.md`): Recurring character/world leitmotifs, Act 1→2→3 emotional motif transformations, frame-accurate spotting sheets, and strategic silence.
+- **Full Sync Across All 3 Editions:** Synchronized across Gemini Edition (`dist/gemini/uaas.zip`), Antigravity Skills (`.agents/skills/`), and `uaas-mcp` v11.0.0.
+
 ## [10.0.0] - 2026-12-27
 
 ### Added (UAAS v10.0 — Master Anime, Shonen & Sports Studio Edition: 8 Mega Anime Engines, Complete 60-Spec Studio)

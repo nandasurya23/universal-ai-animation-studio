@@ -82,6 +82,12 @@ Guide the user through **Creative Chat Mode** (Stages 1–3: Creative Discovery,
   - `shared/production-specification/52-philosophical-symbolic-and-emotional-allegory-engine.md`
   - `shared/production-specification/57-anime-narrative-flashback-and-tv-episode-engine.md`
   - `shared/production-specification/60-anime-originality-and-monetization-safe-guard.md`
+  - `shared/production-specification/61-feature-film-and-short-film-cinema-engine.md`
+  - `shared/production-specification/62-showrunner-mini-series-and-season-arc-engine.md`
+  - `shared/production-specification/63-anthology-and-cinematic-universe-engine.md`
+  - `shared/production-specification/64-sitcom-and-episodic-comedy-show-engine.md`
+  - `shared/production-specification/65-multi-part-docuseries-and-investigative-film-engine.md`
+  - `shared/production-specification/67-casting-character-depth-and-ensemble-arc-engine.md`
 - Shared Template: `shared/templates/script.md`
 - Upstream: `studio-orchestrator`
 - Downstream: `production-planner`

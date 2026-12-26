@@ -62,6 +62,9 @@ Convert approved creative direction into an actionable, technically grounded pro
   - `shared/production-specification/19-zero-compromise-performance-and-token-efficiency.md`
   - `shared/production-specification/22-short-form-mini-series-and-long-form-engine.md`
   - `shared/production-specification/41-hybrid-veo-cinema-and-quota-smart-video-engine.md`
+  - `shared/production-specification/61-feature-film-and-short-film-cinema-engine.md`
+  - `shared/production-specification/62-showrunner-mini-series-and-season-arc-engine.md`
+  - `shared/production-specification/66-multi-reel-continuity-and-post-production-mastering-engine.md`
 - Shared Templates:
   - `shared/templates/production-brief.md`
   - `shared/templates/scene-breakdown.md`

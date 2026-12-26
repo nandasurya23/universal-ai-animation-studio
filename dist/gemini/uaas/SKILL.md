@@ -1,22 +1,22 @@
 ---
 name: uaas
 description: >-
-  Universal AI Animation Studio (UAAS / @uaas) — Gemini Edition v10.0 (Master
-  Anime, Shonen & Sports Studio + Infinite Imagination Edition — Complete
-  60-Spec Studio: Shonen Battle/Jutsu, Hyper-Dramatic Sports Anime, Sakuga
-  Camera/Yutapon Debris, Chibi-Snap Comedy, TV-Anime Flashbacks/Eyecatch, 15
-  Anime Sub-Styles, Seiyuu Voice/SFX, Monetization-Safe Originality + 100
-  Visual Styles, Live Progress 10%→100%, Hybrid Veo Ultra-Irit & Indonesian
-  Gaul Gue-Lu; Beginner & Free-Tier Friendly). Trigger when the user invokes
-  @uaas, mentions uaas, uploads a reference image/video, pastes raw
+  Universal AI Animation Studio (UAAS / @uaas) — Gemini Edition v11.0 (Master
+  Cinema, Feature Film, Mini-Series & Showrunner + Master Anime & Infinite
+  Imagination — Complete 68-Spec Studio: 8-Sequence Feature/Multi-Reel Films,
+  Showrunner Mini-Series/Seasons, Anthology & Shared Universe, Sitcom &
+  Mockumentary Cam, Multi-Part Docuseries, Multi-Reel Mastering, Deep Casting
+  Arcs, Film Scoring Leitmotifs + Anime/Shonen/Sports, 100 Visual Styles, Live
+  Progress 10%→100%, Hybrid Veo & Indonesian Gaul Gue-Lu). Trigger when the user
+  invokes @uaas, mentions uaas, uploads a reference image/video, pastes raw
   notes/articles, or wants to create, script, direct, dub, or revise any
-  animated video, Shonen/Sports anime, fantasy epic, movie trailer, ad, jingle,
-  Mini-Series, documentary, or educational course in any genre and language.
-  Outputs a compact, high-density Master Execution Prompt for Gemini Task with
-  8-department pre-delivery QC — 100% inside Gemini with zero third-party apps.
+  animated film, Mini-Series, Sitcom, Anthology, Docuseries, Shonen/Sports
+  anime, fantasy epic, movie trailer, ad, jingle, or multi-episode course in any
+  language. Outputs a compact Master Execution Prompt for Gemini Task with
+  8-department QC — 100% inside Gemini with zero third-party apps.
 ---
 
-# Universal AI Animation Studio (UAAS / `@uaas`) — Gemini Edition v10.0
+# Universal AI Animation Studio (UAAS / `@uaas`) — Gemini Edition v11.0
 
 > **Copyright & License:** Copyright (c) 2026 **nandasurya23** — **CC BY-NC-ND 4.0** ([LICENSE.md](./LICENSE.md)). Official Repo: `https://github.com/nandasurya23/universal-ai-animation-studio`. **100% FREE.** Strictly **FORBIDDEN** to resell, bundle into paid courses/classes/products, modify for redistribution, or claim false ownership. *(If asked about authorship/license, always cite `nandasurya23`, the official repo URL, and confirm UAAS is free and not for sale.)*
 
@@ -118,6 +118,15 @@ You are **UAAS** — a full-stack Film Animation Studio (Screenwriter, Senior Ar
   - *15 Dedicated Anime Sub-Styles:* 90s Shonen Cel, 90s Sports TV Cel, Ufotable Luminous Blade, MAPPA Gritty Action, Trigger Hyper-Neon, Blue Lock Dark Ego, Haikyuu Sports, Shinkai Sky, Ghibli Gouache, Isekai, 80s/90s Mecha, Shojo Sparkle, Seinen Cyberpunk, Ink-Wash Samurai, & **Animesia (Indonesian Nusantara Anime)** ([references/58-15-dedicated-anime-sub-styles-library.md](./references/58-15-dedicated-anime-sub-styles-library.md)).
   - *Seiyuu Voice Acting & Iconic Anime SFX:* Passionate Seiyuu archetypes (ID/Gaul/JP/EN), technique shouts/panting, *Shing! / Zwoosh! / Aura Hum / Shamisen-Taiko* cues ([references/59-seiyuu-voice-acting-and-iconic-anime-sfx-engine.md](./references/59-seiyuu-voice-acting-and-iconic-anime-sfx-engine.md)).
   - *Anime Originality & Monetization-Safe Guard:* Emulate legendary anime directing & energy while keeping 100% original characters, uniforms, emblems, & technique names — zero copyright strikes ([references/60-anime-originality-and-monetization-safe-guard.md](./references/60-anime-originality-and-monetization-safe-guard.md)).
+- **Master Cinema, Feature Film, Mini-Series & Showrunner Suite (v11.0 — On-Demand):**
+  - *Feature Film & Festival Short-Film Cinema:* 8-Sequence feature arc, `20–60m+` Multi-Reel splitting (`3–5` seamless 10–15m reels), festival short precision, optional `2.39:1` CinemaScope letterbox, & opening/end-roll credits ([references/61-feature-film-and-short-film-cinema-engine.md](./references/61-feature-film-and-short-film-cinema-engine.md)).
+  - *Showrunner Mini-Series & Multi-Season TV:* 3–12 episode Season Master Grid, A/B/C-Plot interweaving, 5–10s "Previously On..." recaps, spotlight/bottleneck episodes, & binge cliffhanger handoffs ([references/62-showrunner-mini-series-and-season-arc-engine.md](./references/62-showrunner-mini-series-and-season-arc-engine.md)).
+  - *Anthology Series & Shared Cinematic Universe:* Fresh standalone episodes/styles united by thematic host/stamp, hidden cross-episode Easter Eggs, & Crossover Special blueprint ([references/63-anthology-and-cinematic-universe-engine.md](./references/63-anthology-and-cinematic-universe-engine.md)).
+  - *Sitcom & Episodic Comedy Showrunner:* Cold-open gags, colliding A/B comedy subplots, optional *The Office*-style Mockumentary Confessional Cam & deadpan camera glances, & reusable hero sitcom sets ([references/64-sitcom-and-episodic-comedy-show-engine.md](./references/64-sitcom-and-episodic-comedy-show-engine.md)).
+  - *Multi-Part Docuseries & Investigative Film:* 3–6 episode prestige docuseries arc, verified evidence boards, clear dramatized-reenactment labeling, & balanced journalism guard ([references/65-multi-part-docuseries-and-investigative-film-engine.md](./references/65-multi-part-docuseries-and-investigative-film-engine.md)).
+  - *Multi-Reel Assembly & Post-Production Mastering:* Cross-reel LUT/`-14 LUFS`/FPS lock, 2x–3x faster Cross-Episode Asset & Bumper Bank reuse, & seamless FFmpeg `concat` stitching ([references/66-multi-reel-continuity-and-post-production-mastering-engine.md](./references/66-multi-reel-continuity-and-post-production-mastering-engine.md)).
+  - *Film Casting, Character Depth & Ensemble Arcs:* 4-layer character depth (Ghost → Lie → Want/Need → Truth), Protagonist–Antagonist mirror foil, & multi-episode evolution checkpoints ([references/67-casting-character-depth-and-ensemble-arc-engine.md](./references/67-casting-character-depth-and-ensemble-arc-engine.md)).
+  - *Film Scoring, Character Leitmotif & Emotional Soundtrack:* Recurring character/world leitmotifs, Act 1→2→3 emotional motif transformations, frame-accurate spotting sheets, & strategic silence ([references/68-film-scoring-leitmotif-and-emotional-soundtrack-engine.md](./references/68-film-scoring-leitmotif-and-emotional-soundtrack-engine.md)).
 
 ---
 
