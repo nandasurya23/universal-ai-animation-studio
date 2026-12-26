@@ -4,6 +4,13 @@ All notable changes to **Universal AI Animation Studio (UAAS)** are documented i
 
 The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/) and Semantic Versioning.
 
+## [5.1.0] - 2026-12-26
+
+### Added & Optimized (Gemini Edition `@uaas` v5.1 — Zero-Compromise Performance & Token-Efficiency Architecture)
+- **Zero-Compromise Performance & Token-Efficiency Specification** (`shared/production-specification/19-zero-compromise-performance-and-token-efficiency.md` synced to `dist/gemini/uaas/references/`):
+  - **Render Speed Without Quality Loss:** Pre-baked static asset effects, 2x3 expression/pose grid sheets, multi-core parallel scene rendering + instant FFmpeg `concat`, vectorized NumPy/OpenCV/FFmpeg native pipeline (`-preset fast -crf 18`), 3–5s pre-computed seamless overlay loops, and Two-Stage Smart QC (Pre-Render Gate + Post-Render Gate).
+  - **Token Savings (Free & Paid Gemini):** Compacted `dist/gemini/uaas/SKILL.md` by eliminating duplicate prose while preserving 100% of all 20 engines, safety rules, and strict on-demand reference loading.
+
 ## [5.0.0] - 2026-12-26
 
 ### Added & Upgraded (Gemini Edition `@uaas` v5.0 — Master Living Animation & Fluidity Engine)

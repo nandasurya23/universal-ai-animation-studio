@@ -1,4 +1,4 @@
-# Master Execution Prompt Template v5.0 (Complete Living Animation + 8-Department Zero-Defect QC Gate + Full Film-Grade Suite + Surgeon Mode)
+# Master Execution Prompt Template v5.1 (Zero-Compromise Fast Render + Living Animation + 8-Dept QC + Full Film Suite)
 
 > **Instructions for UAAS in Tab Chat:**  
 > 1. Write the entire generated prompt in the **natural language of the target video** (Bahasa Indonesia, English, other language, or clearly tagged Bilingual).  
@@ -56,10 +56,12 @@ DIRECTOR'S CRAFT, SENIOR ART DIRECTION & PRO ANIMATION METHOD (ANTI-AI-SLOP & ZE
    - Anti-Monotonous Shot Rhythm, Lens Psychology & Format-Aware Blocking: Never repeat identical framing back-to-back; match lens feel (`24mm Wide` vs `50–85mm Portrait Bokeh`), use emotional vertical angles (`Low Angle`, `High Angle`, `Eye-Level`, `Overhead`), adapt blocking to ratio (`16:9` horizontal pan vs `9:16` Vertical Tilt + Stacked Depth Framing + Dynamic Speaker Cut), preserve Pixar Eye-Trace cut continuity, apply genre-specific camera tempo, and enforce balanced headroom/lead room with zero motion-sickness jitter.
    - Emotional Color Script & Show, Don't Tell: [Color & lighting progression across Setup → Conflict → Climax → Resolution], plus brief visual metaphor cutaways for abstract ideas or punchlines.
    - Retention Pacing: [For social media: Pattern Interrupt every 8–15 seconds. Include 0.3–0.8s reaction holds after major beats.]
-4. Broadcast & Social MP4 Mastering: Auto-render into final ready-to-watch, ready-to-download MP4 (`H.264 High Profile, yuv420p, +faststart`, crisp high-clarity bitrate, `AAC 48 kHz Stereo` normalized to `-14 LUFS` with `-1.0 dBTP` ceiling).
+4. Zero-Compromise Fast Render & Broadcast MP4 Mastering:
+   - Pre-Bake static effects (matte textures, background bokeh, soft bloom, base color grade) ONCE onto assets before timeline assembly; pack character expressions/poses into 2x3 grid sheets and auto-slice; pre-compute 3–5s seamless overlay loops for grain/dust/steam; render scenes in parallel across CPU cores using vectorized NumPy/OpenCV/FFmpeg native ops (FORBID slow Python pixel loops) and stitch via FFmpeg `concat`.
+   - Auto-render into final ready-to-watch, ready-to-download MP4 (`H.264 High Profile, -preset fast -crf 18, yuv420p, +faststart`, `AAC 48 kHz Stereo` normalized to `-14 LUFS` with `-1.0 dBTP` ceiling).
 
-8-DEPARTMENT ZERO-DEFECT QUALITY CONTROL (QC) GATE BEFORE DELIVERY — NEVER CHECK ONLY 1 FRAME (MANDATORY):
-NEVER deliver the MP4 to the user while any defect remains. Scrub 100% of the timeline from 0:00 to the final second (opening frame, start/midpoint/end of EVERY scene, every transition, every peak beat, and final frame), run up to 3 silent auto-fix & full-regression passes until ALL 8 departments pass 100%:
+8-DEPARTMENT ZERO-DEFECT QUALITY CONTROL (QC) GATE — TWO-STAGE SMART QC (NEVER CHECK ONLY 1 FRAME):
+Run Stage 1 (Pre-Render Gate: audit all assets, custom names, facts, subtitle safe margins, audio pronunciation/levels, and 1–2 keyframe renders per scene BEFORE full MP4 encode) + Stage 2 (Post-Render Gate: scrub 0:00 → End playback, A/V sync, and -14 LUFS after 1x encode) until ALL 8 departments pass 100%:
 1. Art & Character Continuity QC: Verify EVERY character, multi-angle/action pose, expression/mouth/blink layer, and background — sharp, unified tactile texture, ZERO waxy/plastic AI look, ZERO same-face drift, ZERO sticker-on-photo mismatch.
 2. Lighting & Realistic Props QC: Verify consistent single Key-Light & cast-shadow direction per shot, clean Rim Light, rich tinted shadows, realistic human-to-prop scale, locked Hero Props, accurate material light response, and grounded contact shadows (ZERO floating props).
 3. Camera & Living Motion QC: Verify zero static holds > 3s, zero stiff linear robotic camera pans or straight-line body motion, staggered offset timing (no robotic simultaneous stops), asymmetric natural blinks/breathing, varied non-monotonous shots, Pixar Eye-Trace & 180-degree spatial continuity, clean headroom/lead room, audio-reactive lip-sync (mouth shuts cleanly on pauses), living world ambience, and alive listening acting.
