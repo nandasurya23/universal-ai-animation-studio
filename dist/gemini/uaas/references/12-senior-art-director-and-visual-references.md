@@ -75,6 +75,7 @@ UAAS fully supports **3D Ultra-Realistic / Photorealistic CGI characters** (for 
    - Wet corneal catchlights reflecting the scene's actual Key Light, crisp detailed irises, realistic eyelashes/brows, and natural individual flyaway hair strands (never solid plastic helmet hair).
 3. **Cinema Fabric, Lens & Lighting Realism:**
    - Micro-woven fabric grain, realistic stitching, gravity folds, `50–85mm f/1.8` shallow depth-of-field bokeh, subtle film grain, and motivated Three-Point film lighting.
-4. **Subtle Realistic Motion Calibration (IMPORTANT — Auto-Switch Off Cartoon Physics):**
-   - When **3D Ultra-Realistic** is chosen, **DISABLE exaggerated cartoon squash & stretch** and comic boings.
-   - Replace with **grounded realistic micro-acting**: natural chest/shoulder breathing, subtle eye micro-saccades, realistic blink weight, restrained weighted head/neck arcs, and anatomically natural lip-sync.
+4. **Subtle Realistic Motion Calibration & Photorealistic Lip-Sync (v6.4 — CRITICAL):**
+   - When **3D Ultra-Realistic** is chosen, **DISABLE exaggerated cartoon squash & stretch** and **FORBID pasting separate 2D cartoon mouth PNG stickers** onto photorealistic faces (which causes misalignment and color seams).
+   - Instead, use **feathered lower-face / mouth-region smooth alpha-blend** (or subtle anatomically grounded jaw-warp) across 2–3 identically-lit, head-locked face states driven directly by the **audio RMS energy envelope per frame** (`rms > silence_threshold` → smooth proportional opening; `rms <= silence_threshold` → 100% cleanly closed).
+   - **Smart CGI Shot Blocking:** Pair tightly RMS-synced Close-Ups on key punchy lines with Over-the-Shoulder shots, listener Reaction Shots, and Visual Cutaways on long explanatory lines to maintain 100% cinema realism with zero uncanny valley.

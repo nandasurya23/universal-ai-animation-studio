@@ -4,6 +4,14 @@ All notable changes to **Universal AI Animation Studio (UAAS)** are documented i
 
 The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/) and Semantic Versioning.
 
+## [6.4.0] - 2026-12-26
+
+### Fixed & Upgraded (Gemini Edition `@uaas` v6.4 — Audio-First Master Clock & 3D Ultra-Realistic Lip-Sync Fix)
+- **Audio-First Single Master Timeline** (`13-cinema-compositing-and-video-mastering.md`, `master-task-prompt.md`, `17-master-qc-and-zero-defect-gate.md`):
+  - Mandates generating all spoken audio files FIRST, measuring exact millisecond durations, and deriving scene lengths, subtitle timestamps (`<= 50ms` tolerance), and per-frame RMS lip-sync curves (`~33ms` + strict silence gate) strictly from the actual audio waveforms to eliminate voice/text/mouth drift.
+- **Photorealistic 3D Ultra-Realistic Lip-Sync Fix** (`12-senior-art-director-and-visual-references.md`, `SKILL.md`):
+  - Prohibits pasting detached 2D cartoon mouth PNG stickers on 3D Ultra-Realistic faces; replaces with smooth feathered lower-face/mouth-region alpha-blending or subtle jaw-warp across identically-lit face states plus smart Over-the-Shoulder/Reaction/Cutaway blocking on long dialogue.
+
 ## [6.3.0] - 2026-12-26
 
 ### Added (Gemini Edition `@uaas` v6.3 — Master Learning Material Architect)

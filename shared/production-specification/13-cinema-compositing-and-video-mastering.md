@@ -21,9 +21,10 @@ Never export raw unblended sprite layers stacked flat over a background. Apply a
 
 ---
 
-## 3. Audio-Reactive Lip-Sync & Micro-Acting Sync
+## 3. Audio-First Master Clock, RMS Lip-Sync & Zero-Drift Subtitles (v6.4 — CRITICAL)
 
-- **Amplitude & Syllable-Driven Lip-Sync:** Drive mouth shapes (`closed`, `half-open`, `wide-open`) directly from actual speech amplitude/syllables so the mouth closes cleanly during pauses and breath gaps — NEVER loop mouth flaps mechanically.
+- **Audio-First Single Master Timeline (0 ms Drift):** ALWAYS generate all spoken narration and dialogue audio files **FIRST** before building the video timeline. Measure the **exact millisecond duration** of every audio clip and derive (1) exact scene durations, (2) exact subtitle start/end timestamps, and (3) exact lip-sync frame curves strictly from those measured audio files — NEVER guess durations manually.
+- **RMS Amplitude Envelope + Silence Gate Lip-Sync:** Extract per-frame speech RMS energy (`~33ms` per frame at 30 fps) from the actual audio track. Mouth opens proportionally ONLY when `rms > silence_threshold` and closes 100% cleanly during breath pauses and silence. *(For 3D Ultra-Realistic CGI, use smooth feathered mouth-region blending or subtle jaw-warp — NEVER paste detached 2D cartoon mouth stickers.)*
 - **Emphatic Micro-Acting Sync:** Synchronize subtle head bobs, eyebrow lifts, and hand gestures with vocal stress peaks so performance feels alive and expressive.
 
 ---
