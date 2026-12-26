@@ -1,8 +1,8 @@
 # UAAS Validation Report
 
-- **Generated:** 2026-12-26 14:20:19 UTC
+- **Generated:** 2026-12-26 15:07:23 UTC
 - **Overall Status:** `PASS`
-- **Total Checks:** 83 (`83` passed, `0` failed)
+- **Total Checks:** 86 (`86` passed, `0` failed)
 
 ---
 
@@ -42,9 +42,9 @@
 | Skill Sections (publishing-studio) | `PASS` | All 8 required sections present |
 | Skill Shared Refs (publishing-studio) | `PASS` | Verified 3 shared refs |
 | Gemini Edition Root SKILL.md | `PASS` | dist/gemini/uaas/SKILL.md |
-| Gemini Frontmatter | `PASS` | name='uaas', description_len=732 |
-| Gemini SKILL.md Links | `PASS` | All 38 relative links resolve |
-| Gemini v6.2 Complete Format-Mastery, Film, Ad, Edu & VFX Studio | `PASS` | Verified v6.2 Short/Mini-Series/Long Format Mastery, Ads/Edu Engine, 20-Feature VFX Pack, Performance/Token-Efficiency & 8-Dept QC |
+| Gemini Frontmatter | `PASS` | name='uaas', description_len=774 |
+| Gemini SKILL.md Links | `PASS` | All 41 relative links resolve |
+| Gemini v7.0 Next-Gen Video, Virtual 3D Camera & Expressive Audio Studio | `PASS` | Verified v7.0 40-Feature Next-Gen Video/Camera/Expressive Audio Engines, Audio-First Lip-Sync, Format Mastery & 8-Dept QC |
 | Gemini Script-Free Check | `PASS` | Zero scripts or executable files found in dist/gemini/uaas/ |
 | Spec Parity (01-modes-and-workflow.md) | `PASS` | Identical between shared/ and Gemini Edition |
 | Spec Parity (02-aspect-ratio-rules.md) | `PASS` | Identical between shared/ and Gemini Edition |
@@ -68,6 +68,9 @@
 | Spec Parity (20-cinematic-vfx-and-visual-storytelling-pack.md) | `PASS` | Identical between shared/ and Gemini Edition |
 | Spec Parity (21-commercial-ad-and-education-engine.md) | `PASS` | Identical between shared/ and Gemini Edition |
 | Spec Parity (22-short-form-mini-series-and-long-form-engine.md) | `PASS` | Identical between shared/ and Gemini Edition |
+| Spec Parity (23-next-gen-video-motion-engine.md) | `PASS` | Identical between shared/ and Gemini Edition |
+| Spec Parity (24-virtual-3d-camera-dop-engine.md) | `PASS` | Identical between shared/ and Gemini Edition |
+| Spec Parity (25-expressive-voice-acting-and-dolby-audio-engine.md) | `PASS` | Identical between shared/ and Gemini Edition |
 | Template Parity (production-brief.md) | `PASS` | Identical between shared/ and Gemini Edition |
 | Template Parity (character-bible.md) | `PASS` | Identical between shared/ and Gemini Edition |
 | Template Parity (world-bible.md) | `PASS` | Identical between shared/ and Gemini Edition |

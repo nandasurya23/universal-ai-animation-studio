@@ -73,6 +73,9 @@ EXPECTED_SPECS = [
     "20-cinematic-vfx-and-visual-storytelling-pack.md",
     "21-commercial-ad-and-education-engine.md",
     "22-short-form-mini-series-and-long-form-engine.md",
+    "23-next-gen-video-motion-engine.md",
+    "24-virtual-3d-camera-dop-engine.md",
+    "25-expressive-voice-acting-and-dolby-audio-engine.md",
 ]
 
 EXPECTED_DOCS = [
@@ -274,6 +277,9 @@ def main() -> int:
             and "Cinematic VFX & Visual Storytelling Pack" in g_content
             and "Commercial Ad & Instructional Education Engine" in g_content
             and "Short-Form, Mini-Series & Long-Form Format Mastery" in g_content
+            and "Next-Gen 2.5D Video Motion & Rigging Engine" in g_content
+            and "Virtual 3D Camera & Master Cinematography Engine" in g_content
+            and "Expressive Human Voice Acting & Dolby-Style Audio Engine" in g_content
             and "NEVER" in g_content
             and (gemini_dir / "references" / "gemini-capability-guide.md").exists()
             and (gemini_dir / "references" / "08-director-animator-craft.md").exists()
@@ -291,12 +297,15 @@ def main() -> int:
             and (gemini_dir / "references" / "20-cinematic-vfx-and-visual-storytelling-pack.md").exists()
             and (gemini_dir / "references" / "21-commercial-ad-and-education-engine.md").exists()
             and (gemini_dir / "references" / "22-short-form-mini-series-and-long-form-engine.md").exists()
+            and (gemini_dir / "references" / "23-next-gen-video-motion-engine.md").exists()
+            and (gemini_dir / "references" / "24-virtual-3d-camera-dop-engine.md").exists()
+            and (gemini_dir / "references" / "25-expressive-voice-acting-and-dolby-audio-engine.md").exists()
             and (gemini_dir / "templates" / "master-task-prompt.md").exists()
         )
         record(
-            "Gemini v6.2 Complete Format-Mastery, Film, Ad, Edu & VFX Studio",
+            "Gemini v7.0 Next-Gen Video, Virtual 3D Camera & Expressive Audio Studio",
             honesty_ok,
-            "Verified v6.2 Short/Mini-Series/Long Format Mastery, Ads/Edu Engine, 20-Feature VFX Pack, Performance/Token-Efficiency & 8-Dept QC",
+            "Verified v7.0 40-Feature Next-Gen Video/Camera/Expressive Audio Engines, Audio-First Lip-Sync, Format Mastery & 8-Dept QC",
         )
 
     # Check zero executable scripts in Gemini Edition

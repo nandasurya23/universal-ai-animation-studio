@@ -4,6 +4,13 @@ All notable changes to **Universal AI Animation Studio (UAAS)** are documented i
 
 The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/) and Semantic Versioning.
 
+## [7.0.0] - 2026-12-26
+
+### Added (Gemini Edition `@uaas` v7.0 — 40-Feature Next-Gen Video, Virtual 3D Camera & Expressive Voice/Dolby Audio Suite)
+- **Next-Gen 2.5D Video Motion & Rigging Engine** (`23-next-gen-video-motion-engine.md`): Live2D-style 2.5D facial mesh warp, hierarchical skeletal rigging, depth-map 2.5D parallax, Verlet/pendulum cloth & hair physics, independent eye-gaze/micro-expression rig, real-time dynamic shadow casting, Hollywood zoom-through/mask-reveal transitions, sub-frame directional shutter motion blur, procedural surface shimmer, and adaptive on-ones/on-twos pacing.
+- **Virtual 3D Camera & Master Cinematography Engine** (`24-virtual-3d-camera-dop-engine.md`): Virtual `X/Y/Z/Pitch/Yaw/Roll` camera space, simulated Dolly-Zoom (Vertigo), anamorphic optics, camera-rig archetypes, 0.4s rack-focus auto-tracker, motion-matched whip-pans, micro-reaction anticipation, A/B/C-Cam virtual coverage, FFT beat-locked micro-pulse, and dynamic `16:9 → 9:16` speaker-tracking auto-reframe.
+- **Expressive Human Voice Acting & Dolby-Style Audio Engine** (`25-expressive-voice-acting-and-dolby-audio-engine.md`): Crying/sobbing/voice-break, 3-level anger scaling, 4-type natural laughter & smiling voice, fear/panic/airy whispers/sharp gasps, fatigue/sighs, human speech imperfections/interruptions, physical-action vocal effort, mid-sentence emotional shifts, anti-flat vocal QC, plus multi-band vocal sidechain (`300Hz–3kHz`), 3D stereo depth automation, adaptive score stem swapping, `-32 dB` room-tone bed, 3-part cinema hits, FFT beat markers, warm analog vocal saturation, and automated zero-click/zero-pop defect scanner.
+
 ## [6.4.0] - 2026-12-26
 
 ### Fixed & Upgraded (Gemini Edition `@uaas` v6.4 — Audio-First Master Clock & 3D Ultra-Realistic Lip-Sync Fix)
