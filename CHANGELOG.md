@@ -4,6 +4,14 @@ All notable changes to **Universal AI Animation Studio (UAAS)** are documented i
 
 The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/) and Semantic Versioning.
 
+## [6.2.0] - 2026-12-26
+
+### Added (Gemini Edition `@uaas` v6.2 — Short-Form, Mini-Series & Long-Form Format Mastery Engine)
+- **Format Mastery Specification** (`shared/production-specification/22-short-form-mini-series-and-long-form-engine.md` synced to `dist/gemini/uaas/references/` — loaded on-demand):
+  - *Mini-Series:* 5s "Previously On..." recap bridge, Season Mystery Box & Running Gag tracker, Character Relationship & Evolution tracker, 3-Type Pro Cliffhangers (Reveal / Danger Cut-to-Black / Decision), and Season Finale Payoff + Post-Credit teaser.
+  - *Short-Form (`15–90s`):* 1.5s *In Medias Res* thumb-stopper, Viral Micro-Twist Escalation formula, 1.5–3.5s fast-cut rhythm, Healthy Debate comment-bait ending, and Seamless Infinite Loop formula.
+  - *Long-Form (`5–15m`):* 30s Retention Promise & Flash-Forward Cold Open, Mid-Video Re-Hook (40–60%), Emotional Wave Pacing, 3–4 Location Variation Plan, YouTube Chapter Bumpers & Timestamps, Ensemble Cast Spotlight Balancing, Long-Game Foreshadowing, Deep-Dive Evidence Stack, Built-In `16:9 → 9:16` High-CTR Teaser Marker, and Memory-Safe Chunked Scene Pipeline (`2–3m` chunks + FFmpeg `concat`).
+
 ## [6.1.0] - 2026-12-26
 
 ### Added (Gemini Edition `@uaas` v6.1 — Commercial Ad & Instructional Education Engine)

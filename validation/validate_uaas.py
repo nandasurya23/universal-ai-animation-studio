@@ -72,6 +72,7 @@ EXPECTED_SPECS = [
     "19-zero-compromise-performance-and-token-efficiency.md",
     "20-cinematic-vfx-and-visual-storytelling-pack.md",
     "21-commercial-ad-and-education-engine.md",
+    "22-short-form-mini-series-and-long-form-engine.md",
 ]
 
 EXPECTED_DOCS = [
@@ -272,6 +273,7 @@ def main() -> int:
             and "Zero-Compromise Performance & Token Efficiency" in g_content
             and "Cinematic VFX & Visual Storytelling Pack" in g_content
             and "Commercial Ad & Instructional Education Engine" in g_content
+            and "Short-Form, Mini-Series & Long-Form Format Mastery" in g_content
             and "NEVER" in g_content
             and (gemini_dir / "references" / "gemini-capability-guide.md").exists()
             and (gemini_dir / "references" / "08-director-animator-craft.md").exists()
@@ -288,12 +290,13 @@ def main() -> int:
             and (gemini_dir / "references" / "19-zero-compromise-performance-and-token-efficiency.md").exists()
             and (gemini_dir / "references" / "20-cinematic-vfx-and-visual-storytelling-pack.md").exists()
             and (gemini_dir / "references" / "21-commercial-ad-and-education-engine.md").exists()
+            and (gemini_dir / "references" / "22-short-form-mini-series-and-long-form-engine.md").exists()
             and (gemini_dir / "templates" / "master-task-prompt.md").exists()
         )
         record(
-            "Gemini v6.1 Complete Film, Commercial Ad, Education & VFX Studio",
+            "Gemini v6.2 Complete Format-Mastery, Film, Ad, Edu & VFX Studio",
             honesty_ok,
-            "Verified v6.1 Commercial Ad & Education Engine, 20-Feature VFX Pack, Performance/Token-Efficiency, 3D Ultra-Realistic & 8-Department QC",
+            "Verified v6.2 Short/Mini-Series/Long Format Mastery, Ads/Edu Engine, 20-Feature VFX Pack, Performance/Token-Efficiency & 8-Dept QC",
         )
 
     # Check zero executable scripts in Gemini Edition

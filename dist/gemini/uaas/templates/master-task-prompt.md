@@ -1,4 +1,4 @@
-# Master Execution Prompt Template v6.1 (Commercial Ad & Edu Engine + Cinematic VFX + 3D Ultra-Realistic/Cartoon/2D + Fast Render + 8-Dept QC)
+# Master Execution Prompt Template v6.2 (Format Mastery: Short/Mini-Series/Long + Ads & Edu + Cinematic VFX + 3D Ultra-Realistic + Fast Render + 8-Dept QC)
 
 > **Instructions for UAAS in Tab Chat:**  
 > 1. Write the entire generated prompt in the **natural language of the target video** (Bahasa Indonesia, English, other language, or clearly tagged Bilingual).  
@@ -58,7 +58,7 @@ DIRECTOR'S CRAFT, SENIOR ART DIRECTION & PRO ANIMATION METHOD (ANTI-AI-SLOP & ZE
    - Selected Cinematic VFX & Storytelling Techniques *(pick 2–5 fitting this story)*: [e.g., Weather VFX loop, POV/CCTV, Real-Time Phone Chat UI, Flashback/Letterbox, Style-Matched Emotional Micro-FX, Animated Maps/Timelines, Split-Screen/PiP, Impact Frames, Reflections, Diegetic Text, Selective Color-Pop, Silent-Viewing Readability, Optional 0.15s Poster Auto-Cover Frame at 0:00 for Buffer/IG/TikTok].
    - Retention Pacing: [For social media: Pattern Interrupt every 8–15 seconds. Include 0.3–0.8s reaction holds after major beats.]
 4. Zero-Compromise Fast Render & Broadcast MP4 Mastering:
-   - Pre-Bake static effects (matte textures, background bokeh, soft bloom, base color grade) ONCE onto assets before timeline assembly; pack character expressions/poses into 2x3 grid sheets and auto-slice; pre-compute 3–5s seamless overlay loops for grain/dust/steam; render scenes in parallel across CPU cores using vectorized NumPy/OpenCV/FFmpeg native ops (FORBID slow Python pixel loops) and stitch via FFmpeg `concat`.
+   - Pre-Bake static effects (matte textures, background bokeh, soft bloom, base color grade) ONCE onto assets before timeline assembly; pack character expressions/poses into 2x3 grid sheets and auto-slice; pre-compute 3–5s seamless overlay loops for grain/dust/steam; render scenes in parallel across CPU cores *(for 8–15m long videos, render in memory-safe 2–3m chunks and flush RAM between chunks)* using vectorized NumPy/OpenCV/FFmpeg native ops (FORBID slow Python pixel loops) and stitch via FFmpeg `concat`.
    - Auto-render into final ready-to-watch, ready-to-download MP4 (`H.264 High Profile, -preset fast -crf 18, yuv420p, +faststart`, `AAC 48 kHz Stereo` normalized to `-14 LUFS` with `-1.0 dBTP` ceiling).
 
 8-DEPARTMENT ZERO-DEFECT QUALITY CONTROL (QC) GATE — TWO-STAGE SMART QC (NEVER CHECK ONLY 1 FRAME):
@@ -152,5 +152,6 @@ Revise the animated video MP4 to fix the exact issues reported below WITHOUT bre
   2. [Character 2: ...]
 - Locked World & Spatial Layout: [Main settings, lighting, left/right landmarks]
 - Covered Material / Story Recap So Far: [2–3 sentence summary of Ep 1..X + cliffhanger/bridge]
+- Season Mystery Box, Running Gag & Character Evolution *(For Mini-Series)*: [Open mystery clues | Recurring gag | Current relationship/skill states]
 - Next Episode Plan (Episode [X+1]): [Exact topic/plot & key learning points for next episode]
 ```
