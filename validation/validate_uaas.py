@@ -63,6 +63,7 @@ EXPECTED_SPECS = [
     "10-creator-workflows-and-references.md",
     "11-v4-audience-localization-and-fact-check.md",
     "12-senior-art-director-and-visual-references.md",
+    "13-cinema-compositing-and-video-mastering.md",
 ]
 
 EXPECTED_DOCS = [
@@ -253,6 +254,7 @@ def main() -> int:
             and "Zero-Tolerance Safety Hard Block" in g_content
             and "Judol" in g_content
             and "Anti-AI-Slop" in g_content
+            and "Cinema Compositing" in g_content
             and "NEVER" in g_content
             and (gemini_dir / "references" / "gemini-capability-guide.md").exists()
             and (gemini_dir / "references" / "08-director-animator-craft.md").exists()
@@ -260,12 +262,13 @@ def main() -> int:
             and (gemini_dir / "references" / "10-creator-workflows-and-references.md").exists()
             and (gemini_dir / "references" / "11-v4-audience-localization-and-fact-check.md").exists()
             and (gemini_dir / "references" / "12-senior-art-director-and-visual-references.md").exists()
+            and (gemini_dir / "references" / "13-cinema-compositing-and-video-mastering.md").exists()
             and (gemini_dir / "templates" / "master-task-prompt.md").exists()
         )
         record(
-            "Gemini v4.3 Senior Art Director, Fact-Check & Safety Workflow",
+            "Gemini v4.4 Cinema Compositing, Senior Art Director & Safety Workflow",
             honesty_ok,
-            "Verified v4.3 Anti-AI-Slop Art Direction, Open-Source Visual References, Safety Blocks, Fact-Check, Pro Cameraman/DoP & Surgeon Mode",
+            "Verified v4.4 Cinema Compositing/Mastering, Anti-AI-Slop Art Direction, Open-Source References, Safety Blocks, Fact-Check & Surgeon Mode",
         )
 
     # Check zero executable scripts in Gemini Edition

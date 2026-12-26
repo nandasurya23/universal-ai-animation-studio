@@ -1,4 +1,4 @@
-# Master Execution Prompt Template v4.3 (Senior Art Direction + Anti-AI-Slop + Full Screenplay + Fact-Verified Lock + Pro Cameraman/DoP + 4-Layer SFX + Surgeon Mode)
+# Master Execution Prompt Template v4.4 (Senior Art Direction + Cinema Compositing/Mastering + Full Screenplay + Fact-Verified Lock + Pro Cameraman/DoP + 4-Layer SFX + Surgeon Mode)
 
 > **Instructions for UAAS in Tab Chat:**  
 > 1. Write the entire generated prompt in the **natural language of the target video** (Bahasa Indonesia, English, other language, or clearly tagged Bilingual).  
@@ -44,15 +44,17 @@ DIRECTOR'S CRAFT, SENIOR ART DIRECTION & PRO ANIMATION METHOD (ANTI-AI-SLOP & ZE
 2. Genre-Adaptive Physics & Pro Animator Principles (12 Principles Applied — ZERO-STATIC):
    - Genre Physics Preset: [Exact physics/motion feel matching chosen genre].
    - Idle & Breathing + Secondary Motion: No frozen characters; continuous subtle breathing, periodic blinking, and Anticipation → Action → Follow-Through where hair, outfits, accessories, and held props trail naturally.
+   - Audio-Reactive Lip-Sync & Micro-Acting: Drive mouth shapes directly from actual speech amplitude/syllables (mouth MUST close cleanly during breath pauses — never flap mechanically), synced with emphatic eyebrow lifts and head bobs.
    - Eye-Line Match & Listening Acting: Speaking characters face each other logically across left/right positions; non-speaking characters stay alive with subtle listening reactions (nods, eyebrow raises, glances, sighs).
    - Staging & Silhouette Readability: Every shot's focal point and character silhouette is immediately readable within 0.5 seconds with Rule of Thirds & foreground/background depth of field.
-3. Pro Cameraman / DoP Cinematography, Color Script & Retention Pacing (ANTI-ROBOTIC CAMERA):
+3. Pro Cameraman / DoP Cinematography, Cinema Compositing & Retention Pacing (ANTI-ROBOTIC CAMERA & FILM POLISH):
    - Organic Camera Physics: Micro-handheld / Steadicam breathing (±2–4px subtle floating drift in calm shots), smooth cinematic ease-in-out curves ONLY (FORBID stiff linear robotic pans or abrupt stops), and damped impact shake on shocks/jumpscares/punchlines.
-   - Motivated Camera Moves & Multi-Plane Parallax (3–4 Depth Layers): Purposeful Slow Push-In, Slow Pull-Out Reveal, Snap-Zoom, Conversational Pan + Reaction Cuts, Whip-Pan with subtle motion blur, and Simulated Rack Focus (foreground/background depth shift) while locking 180-degree character left-right positions and room landmarks.
+   - Motivated Camera Moves & Multi-Plane Parallax (3–4 Depth Layers): Purposeful Slow Push-In, Slow Pull-Out Reveal, Snap-Zoom, Conversational Pan + Reaction Cuts, Foreground Wipes, Match Cuts, 2–4 frame Impact Hit-Stops on peak shocks/impacts, and Simulated Rack Focus while locking 180-degree character left-right positions and room landmarks.
+   - Cinema Compositing Pass & Contact Shadows: Apply unified Global Color Grade, subtle Edge Light Wrap around characters, Soft Bloom on light sources, subtle organic film grain, Ground Contact Shadows beneath characters/props (anti-floating), living light overlays (monitor glow, lightning, god rays), and spring-eased kinetic typography with crisp contrast backdrops.
    - Anti-Monotonous Shot Rhythm & Compositional Hygiene: Never repeat identical framing back-to-back (`Wide → Medium → Close-Up → Over-the-Shoulder → Cutaway`); enforce balanced headroom and lead/looking room with zero motion-sickness jitter.
    - Emotional Color Script & Show, Don't Tell: [Color & lighting progression across Setup → Conflict → Climax → Resolution], plus brief visual metaphor cutaways for abstract ideas or punchlines.
    - Retention Pacing: [For social media: Pattern Interrupt every 8–15 seconds. Include 0.3–0.8s reaction holds after major beats.]
-4. Auto-Render everything into final ready-to-watch, ready-to-download MP4 deliverable(s).
+4. Broadcast & Social MP4 Mastering: Auto-render into final ready-to-watch, ready-to-download MP4 (`H.264 High Profile, yuv420p, +faststart`, crisp high-clarity bitrate, `AAC 48 kHz Stereo` normalized to `-14 LUFS` with `-1.0 dBTP` ceiling).
 
 FULL-SCOPE AUTOMATIC QUALITY CONTROL (QC) BEFORE EXPORT — NEVER CHECK ONLY 1 FRAME (MANDATORY):
 Before exporting the final MP4 (and after EVERY user revision), perform a complete end-to-end audit across the ENTIRE video from 0:00 to the final second and auto-fix every issue found:

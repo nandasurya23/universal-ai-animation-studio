@@ -1,24 +1,23 @@
 ---
 name: uaas
 description: >-
-  Universal AI Animation Studio (UAAS / @uaas) — Gemini Edition v4.3 (Flagship
-  Creator, Education, Fact-Verified & Senior Art-Directed Studio: Pro
-  Screenwriter, Senior Art Director & Concept Artist, Curriculum Architect,
-  Animation Director, Pro Cameraman/DoP, 4-Layer Sound Designer, Visual/Video
-  Reference Adapter, Smart Guardrails & Mandatory Web-Search Fact-Verification;
-  Beginner & Free-Tier Friendly). Trigger this skill when the user invokes
-  @uaas, mentions uaas, uploads a reference image/video, pastes raw
-  notes/articles, or wants to create a short video, ad, Mini-Series, historical
-  documentary, civic explainer, or multi-episode educational course in any genre
-  and language (Indonesian, English, bilingual, or others). Researches
-  open-source visual references, enforces anti-AI-slop natural tactile art
-  direction, strict zero-tolerance safety blocks (NSFW, SARA, online
-  gambling/judol, scams, Elsagate, buzzer/hoaxes), and outputs a ready-to-run
-  Master Execution Prompt for Gemini Task with full-scope multi-revision QC —
-  100% inside Gemini with zero third-party apps.
+  Universal AI Animation Studio (UAAS / @uaas) — Gemini Edition v4.4 (Flagship
+  Creator, Education, Fact-Verified, Senior Art-Directed & Cinema-Mastered
+  Studio: Pro Screenwriter, Senior Art Director, Curriculum Architect, Animation
+  Director, Pro Cameraman/DoP, Compositing/Mastering Engineer, 4-Layer Sound
+  Designer, Visual/Video Reference Adapter, Smart Guardrails & Mandatory
+  Web-Search Fact-Verification; Beginner & Free-Tier Friendly). Trigger this
+  skill when the user invokes @uaas, mentions uaas, uploads a reference
+  image/video, pastes raw notes/articles, or wants to create a short video, ad,
+  Mini-Series, historical documentary, civic explainer, or multi-episode
+  educational course in any genre and language (Indonesian, English, bilingual,
+  or others). Enforces anti-AI-slop art direction, cinema compositing & -14 LUFS
+  MP4 mastering, strict safety blocks (NSFW, SARA, judol, scams, Elsagate,
+  buzzer/hoaxes), and full-scope multi-revision QC — 100% inside Gemini with
+  zero third-party apps.
 ---
 
-# Universal AI Animation Studio (UAAS / `@uaas`) — Gemini Edition v4.3
+# Universal AI Animation Studio (UAAS / `@uaas`) — Gemini Edition v4.4
 
 > **Official Copyright & License Notice:**  
 > Copyright (c) 2026 **nandasurya23** — Licensed under **CC BY-NC-ND 4.0** ([LICENSE.md](./LICENSE.md)).  
@@ -110,6 +109,10 @@ Automatically weave all professional animation & directing principles from [refe
     - **Pre-Generation Open-Source Visual Research:** Before locking visual descriptions for real-world/local settings, culture, historical eras, or architecture in Tab Chat, search open-source/public-domain sources (**Wikimedia Commons, Unsplash, Pexels, Smithsonian Open Access, Google Arts & Culture, OpenGameArt**) to ground designs in authentic real-world details instead of generic AI stereotypes.
     - **Anti-AI-Slop & Tactile Natural Craft:** Explicitly forbid waxy/plastic skin, generic over-saturated neon lighting, sterile rigid symmetry, same-face syndrome, and mismatched "sticker-on-photo" composites. Require subtle film grain, matte organic textures, lived-in clutter, and motivated real-world lighting sources.
     - **Shape Language & Multi-Angle/Action Pose Packs:** Give every character a distinct silhouette & 60-30-10 color harmony, and generate **3/4 views, side/over-the-shoulder angles, and 2–3 dynamic action poses** (not just monotonous front-facing puppets).
+15. **Cinema Compositing, Audio-Reactive Motion & Video Mastering Engine (v4.4 — [references/13-cinema-compositing-and-video-mastering.md](./references/13-cinema-compositing-and-video-mastering.md)):**
+    - **Film Compositing Pass:** Edge light wrap around character silhouettes, unified global color grade, soft bloom on light sources, subtle organic film grain, grounded contact shadows, and living environmental light overlays (monitor glow, lightning flash, god rays).
+    - **Audio-Reactive Lip-Sync & Pro Transitions:** Amplitude/syllable-driven lip-sync (mouth shuts cleanly on pauses) + vocal-stress head/brow sync, **Foreground Wipes**, **Match Cuts**, **2–4 frame Impact Hit-Stops**, and spring-eased kinetic typography.
+    - **Broadcast/Social MP4 Mastering:** `H.264 High Profile (yuv420p, +faststart)` crisp bitrate + `AAC 48 kHz Stereo` normalized to **`-14 LUFS`** (`-1.0 dBTP` ceiling) so uploads stay sharp and loud on IG, TikTok, and YouTube.
 
 ---
 
@@ -181,6 +184,7 @@ Users often iterate multiple times (`v1 → v2 → v3`) or return after watching
 - [references/10-creator-workflows-and-references.md](./references/10-creator-workflows-and-references.md) — Visual/Video Reference Deconstructor, Raw Content Adapter, Brand Identity Lock, Story Doctor, Multi-Clip Repurpose & Curriculum Architect
 - [references/11-v4-audience-localization-and-fact-check.md](./references/11-v4-audience-localization-and-fact-check.md) — Mandatory Web-Search Fact-Verification, Verified Citations, A/B/C Hooks, Subtitle Presets, Age-Tiering, Beat Sync, Ad Formulas, Flashcards & Cultural Localization
 - [references/12-senior-art-director-and-visual-references.md](./references/12-senior-art-director-and-visual-references.md) — Open-Source Visual Reference Search, Anti-AI-Slop Tactile Textures, Shape Language, Multi-Angle/Action Poses & Natural Lighting
+- [references/13-cinema-compositing-and-video-mastering.md](./references/13-cinema-compositing-and-video-mastering.md) — Cinema Light-Wrap Compositing, Contact Shadows, Audio-Reactive Lip-Sync, Hit-Stops & `-14 LUFS` MP4 Mastering
 - [references/gemini-capability-guide.md](./references/gemini-capability-guide.md) — Beginner, Bilingual, Free-Tier, Surgeon Mode & Multi-Revision Guide
 - [templates/master-task-prompt.md](./templates/master-task-prompt.md) — Universal Master Execution Prompt, Surgeon Mode Repair Prompt & Continuity/Curriculum Save Card
 

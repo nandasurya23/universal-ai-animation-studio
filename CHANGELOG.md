@@ -4,6 +4,14 @@ All notable changes to **Universal AI Animation Studio (UAAS)** are documented i
 
 The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/) and Semantic Versioning.
 
+## [4.4.0] - 2026-12-26
+
+### Added & Upgraded (Gemini Edition `@uaas` v4.4 — Cinema Compositing & Video Mastering Engine)
+- **Cinema Compositing & Video Mastering Specification** (`shared/production-specification/13-cinema-compositing-and-video-mastering.md` synced to `dist/gemini/uaas/references/`):
+  - **Film Compositing Pass:** Edge light wrap, global color grade, soft bloom, subtle film grain, grounded contact shadows, and living environmental light overlays.
+  - **Audio-Reactive Lip-Sync & Pro Transitions:** Amplitude/syllable-driven lip-sync (clean shut on pauses), Foreground Wipes, Match Cuts, 2–4 frame Impact Hit-Stops, and spring-eased kinetic typography.
+  - **Broadcast/Social MP4 Mastering:** `H.264 High Profile (yuv420p, +faststart)` + `AAC 48 kHz Stereo` normalized to `-14 LUFS` (`-1.0 dBTP` ceiling).
+
 ## [4.3.0] - 2026-12-26
 
 ### Added & Upgraded (Gemini Edition `@uaas` v4.3 — Senior Art Director, Anti-AI-Slop & Open-Source Visual Reference Engine)
