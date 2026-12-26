@@ -1,8 +1,8 @@
 # UAAS Validation Report
 
-- **Generated:** 2026-12-26 12:34:34 UTC
+- **Generated:** 2026-12-26 12:36:46 UTC
 - **Overall Status:** `PASS`
-- **Total Checks:** 77 (`77` passed, `0` failed)
+- **Total Checks:** 78 (`78` passed, `0` failed)
 
 ---
 
@@ -42,9 +42,9 @@
 | Skill Sections (publishing-studio) | `PASS` | All 8 required sections present |
 | Skill Shared Refs (publishing-studio) | `PASS` | Verified 3 shared refs |
 | Gemini Edition Root SKILL.md | `PASS` | dist/gemini/uaas/SKILL.md |
-| Gemini Frontmatter | `PASS` | name='uaas', description_len=1131 |
-| Gemini SKILL.md Links | `PASS` | All 45 relative links resolve |
-| Gemini v4.8 Complete Film-Grade Studio (Screenplay, Lighting, Props, Camera, Art, Video, Audio & Safety) | `PASS` | Verified v4.8 Master Lighting & Realistic Props, Master Screenwriting, Master Camera/DoP, Natural Voice/Spatial Audio, Cinema Compositing & Safety |
+| Gemini Frontmatter | `PASS` | name='uaas', description_len=980 |
+| Gemini SKILL.md Links | `PASS` | All 47 relative links resolve |
+| Gemini v4.9 Complete Zero-Defect Film-Grade Studio | `PASS` | Verified v4.9 8-Department Zero-Defect QC Gate + all Film-Grade Engines (Screenplay, Lighting, Props, Camera, Art, Video, Audio & Safety) |
 | Gemini Script-Free Check | `PASS` | Zero scripts or executable files found in dist/gemini/uaas/ |
 | Spec Parity (01-modes-and-workflow.md) | `PASS` | Identical between shared/ and Gemini Edition |
 | Spec Parity (02-aspect-ratio-rules.md) | `PASS` | Identical between shared/ and Gemini Edition |
@@ -62,6 +62,7 @@
 | Spec Parity (14-cinema-sound-engineer-and-natural-voice.md) | `PASS` | Identical between shared/ and Gemini Edition |
 | Spec Parity (15-master-screenwriting-and-story-engine.md) | `PASS` | Identical between shared/ and Gemini Edition |
 | Spec Parity (16-master-lighting-and-realistic-props-engine.md) | `PASS` | Identical between shared/ and Gemini Edition |
+| Spec Parity (17-master-qc-and-zero-defect-gate.md) | `PASS` | Identical between shared/ and Gemini Edition |
 | Template Parity (production-brief.md) | `PASS` | Identical between shared/ and Gemini Edition |
 | Template Parity (character-bible.md) | `PASS` | Identical between shared/ and Gemini Edition |
 | Template Parity (world-bible.md) | `PASS` | Identical between shared/ and Gemini Edition |

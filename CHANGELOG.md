@@ -4,6 +4,14 @@ All notable changes to **Universal AI Animation Studio (UAAS)** are documented i
 
 The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/) and Semantic Versioning.
 
+## [4.9.0] - 2026-12-26
+
+### Added & Upgraded (Gemini Edition `@uaas` v4.9 — Master 8-Department Zero-Defect QC Release Gate)
+- **Master 8-Department Zero-Defect QC Gate Specification** (`shared/production-specification/17-master-qc-and-zero-defect-gate.md` synced to `dist/gemini/uaas/references/`):
+  - Enforces a strict pre-delivery release gate requiring multi-point timeline scrubbing (`0:00 → End`: opening, start/mid/end of every scene, every transition, every peak beat, final frame).
+  - Audits all 8 studio departments: (1) Art & Character Continuity, (2) Lighting & Realistic Props, (3) Camera & Animation Motion, (4) Compositing & Layer Integrity, (5) Natural Voice, Zero Mispronunciation & 4-Layer Audio, (6) Typography, Subtitles & Safe Margins, (7) Story, Factual Accuracy & Safety, and (8) Technical MP4 & Aspect Ratio Mastering.
+  - Mandates up to 3 silent auto-fix & full-regression passes before delivering the final MP4 to the user.
+
 ## [4.8.0] - 2026-12-26
 
 ### Added & Upgraded (Gemini Edition `@uaas` v4.8 — Master Lighting, Atmosphere & Realistic Natural Props Engine)
