@@ -4,6 +4,13 @@ All notable changes to **Universal AI Animation Studio (UAAS)** are documented i
 
 The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/) and Semantic Versioning.
 
+## [4.8.0] - 2026-12-26
+
+### Added & Upgraded (Gemini Edition `@uaas` v4.8 — Master Lighting, Atmosphere & Realistic Natural Props Engine)
+- **Master Lighting & Realistic Props Specification** (`shared/production-specification/16-master-lighting-and-realistic-props-engine.md` synced to `dist/gemini/uaas/references/`):
+  - **Three-Point Film Lighting & Atmosphere:** Motivated Key Light, rich tinted Fill Light (no muddy gray shadows), crisp Rim Light silhouette separation, warm-vs-cool color temperature contrast, single consistent cast-shadow direction, and volumetric atmosphere (*god rays*, distant haze, dynamic flicker).
+  - **Production Design & Realistic Natural Props:** Real-world human-to-prop scale & ergonomics, material-accurate light behavior (glass specular/condensation, brushed metal, matte fabric folds, wood/paper/ceramic imperfections), locked separate-layer Hero Props, organic lived-in set dressing, and grounded contact shadows in Full-Scope QC.
+
 ## [4.7.0] - 2026-12-26
 
 ### Added & Upgraded (Gemini Edition `@uaas` v4.6–v4.7 — Master Camera/DoP & Master Screenwriting Engine)
