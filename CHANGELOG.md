@@ -4,6 +4,13 @@ All notable changes to **Universal AI Animation Studio (UAAS)** are documented i
 
 The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/) and Semantic Versioning.
 
+## [5.2.0] - 2026-12-26
+
+### Added (Gemini Edition `@uaas` v5.2 — 3D Ultra-Realistic / Photorealistic CGI Mode)
+- **3D Ultra-Realistic CGI Character Mode** (`12-senior-art-director-and-visual-references.md`, `09-scope-and-reality-guardrails.md`, `SKILL.md`, `master-task-prompt.md`):
+  - Adds explicit support for original **3D Ultra-Realistic / Photorealistic CGI characters** (Unreal Engine / Cinema CGI grade) with natural skin pores, subsurface scattering, wet corneal catchlights, individual flyaway hair strands, and micro-woven fabrics.
+  - Automatically switches off exaggerated cartoon squash & stretch in favor of subtle, grounded realistic micro-acting (weighted head/neck arcs, eye micro-saccades, realistic lip-sync) while keeping unauthorized real-person deepfakes strictly forbidden.
+
 ## [5.1.0] - 2026-12-26
 
 ### Added & Optimized (Gemini Edition `@uaas` v5.1 — Zero-Compromise Performance & Token-Efficiency Architecture)

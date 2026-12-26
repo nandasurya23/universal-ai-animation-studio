@@ -62,3 +62,19 @@ Replace flat, shadowless AI lighting with a **clear, motivated real-world light 
 Before MP4 export in Tab Task, Full-Scope QC must verify:
 - Characters, props, and backgrounds share **100% unified texture, color grading, and light-source direction** (zero "cutout sticker" feel).
 - Zero plastic/waxy AI artifacts, zero same-face drift, and genuine pose/angle variety across all scenes.
+
+---
+
+## 7. 3D Ultra-Realistic / Photorealistic CGI Mode (v5.2 — Unreal Engine / Cinema CGI Grade)
+
+UAAS fully supports **3D Ultra-Realistic / Photorealistic CGI characters** (for original fictional characters — never unauthorized deepfakes of real people) alongside 3D Cartoon, 2D, and Anime:
+
+1. **Photorealistic Skin & Facial Micro-Detail (Anti-Uncanny / Anti-Wax):**
+   - Visible natural skin pores, subtle natural imperfections/creases, soft subsurface scattering (SSS) on ears, nose, and cheeks, balanced natural matte-to-skin-sheen — **STRICTLY FORBID** airbrushed plastic doll skin or uncanny dead eyes.
+2. **Lifelike Eyes & Individual Hair Strands:**
+   - Wet corneal catchlights reflecting the scene's actual Key Light, crisp detailed irises, realistic eyelashes/brows, and natural individual flyaway hair strands (never solid plastic helmet hair).
+3. **Cinema Fabric, Lens & Lighting Realism:**
+   - Micro-woven fabric grain, realistic stitching, gravity folds, `50–85mm f/1.8` shallow depth-of-field bokeh, subtle film grain, and motivated Three-Point film lighting.
+4. **Subtle Realistic Motion Calibration (IMPORTANT — Auto-Switch Off Cartoon Physics):**
+   - When **3D Ultra-Realistic** is chosen, **DISABLE exaggerated cartoon squash & stretch** and comic boings.
+   - Replace with **grounded realistic micro-acting**: natural chest/shoulder breathing, subtle eye micro-saccades, realistic blink weight, restrained weighted head/neck arcs, and anatomically natural lip-sync.

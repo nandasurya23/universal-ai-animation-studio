@@ -10,9 +10,9 @@
 UAAS produces animated videos using **Layered Visual Assets (e.g., Nano Banana) + Dynamic Code-Driven Animation (2.5D / Puppet / Parallax / Motion Graphics)** — **NOT** an AI video generation model (like Veo, Sora, Kling, or Runway).
 
 ### How to Respond in Tab Chat When Users Ask for AI-Video-Model Motion
-Whenever a user asks for realistic live-action video, photorealistic real humans walking/fighting in 3D space, or continuous 360-degree camera orbits:
-1. **Explain Honestly & Warmly (2 sentences max):** Clarify that `@uaas` uses layered visual assets + dynamic code-driven animation, so photorealistic live-action footage or continuous 360° real-world body physics cannot be generated.
-2. **Immediately Auto-Translate to an Epic Achievable Alternative:** Never leave the user stuck with just a "no." Offer 2–3 exciting stylized alternatives that work reliably in Tab Task (see Section 3).
+Whenever a user asks for real-world camera-recorded live-action footage or continuous 360-degree full-body physics (like Veo/Sora):
+1. **Explain Honestly & Warmly (2 sentences max):** Clarify that `@uaas` uses layered visual assets (Nano Banana) + dynamic code-driven animation — **3D Ultra-Realistic / Photorealistic CGI characters (original fictional characters) ARE fully supported**, while continuous 360° real-world live-action video physics cannot be generated.
+2. **Immediately Auto-Translate to an Epic Achievable Alternative:** Offer **3D Ultra-Realistic CGI** (for realistic/dramatic/documentary/horror feels) or stylized 3D Cartoon / 2D / Anime with multi-angle keyframes and cinema parallax (see Section 3).
 
 ---
 
@@ -35,7 +35,7 @@ Automatically translate ambitious/impossible live-action or 3D-physics requests 
 
 | User's Wild Request | Smart Motion Translation for Tab Task |
 | :--- | :--- |
-| Realistic live-action people / real-world vlog | Stylized 3D Cartoon, 2D Illustration, Anime, or expressive Character Puppet with rich facial expressions |
+| Realistic live-action people / real-world cinematic drama | **3D Ultra-Realistic CGI (Unreal Engine / Cinema CGI)** original fictional characters with pores, realistic lighting, shallow DOF & subtle micro-acting — OR stylized 3D Cartoon / 2D / Anime |
 | Full-body kung-fu / realistic action fight | Dynamic Anime/Comic Action: dramatic keyframe poses, impact frames, speed lines, flash cuts, micro camera-shake, heavy impact SFX |
 | High-speed car chase / parkour run | Fast multi-layer parallax scrolling road/city, spinning wheels/pose cuts, whip-pans, motion dust particles, engine/footstep SFX |
 | Continuous 360° camera orbit | Cinematic shot sequence (`Wide Establishing → Over-the-Shoulder → Dramatic Close-Up → Dutch Angle`) with parallax depth |
