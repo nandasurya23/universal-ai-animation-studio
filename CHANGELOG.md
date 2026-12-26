@@ -4,6 +4,24 @@ All notable changes to **Universal AI Animation Studio (UAAS)** are documented i
 
 The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/) and Semantic Versioning.
 
+## [4.1.0] - 2026-12-26
+
+### Added (Gemini Edition `@uaas` v4.1 — Civic Integrity, Anti-Buzzer & Anti-Disinformation Firewall)
+- **Zero-Tolerance NSFW & SARA Hard-Block Filter** (`09-scope-and-reality-guardrails.md`, `SKILL.md`, `master-task-prompt.md`):
+  - Enforces an absolute, non-bypassable hard block against all NSFW/sexual content and all SARA (ethnicity, religion, race, inter-group) hate, mockery, stereotyping, or conflict provocation across Tab Chat discovery, Master Prompt generation, and Tab Task output.
+- **Anti-Buzzer & Anti-Disinformation Firewall** (`09-scope-and-reality-guardrails.md`, `SKILL.md`):
+  - Hard-blocks black campaigns, buzzer propaganda, fabricated rumors/fake news, manipulative opinion steering/rage-bait, character assassination, and deepfakes of real public figures.
+  - Allows legitimate civic & public-policy commentary strictly under multi-source web verification, calm constructive policy/data critique (no aggressive sarcasm or personal insults), fictional relatable citizen characters, and respectful closing discussions.
+
+## [4.0.0] - 2026-12-26
+
+### Added & Upgraded (Gemini Edition `@uaas` v4.0 — Fact-Verified Flagship Studio)
+- **Mandatory Web Search, Zero-Distortion Fact-Check & Valid Citations** (`11-v4-audience-localization-and-fact-check.md`, `SKILL.md`, `master-task-prompt.md`):
+  - Requires live web search in Tab Chat before scripting any historical, biographical, scientific, medical, legal, documentary, or factual educational video.
+  - Strictly forbids fabricating, distorting, adding, or omitting core historical/scientific facts; requires presenting a **Verified Fact Sheet & Sources** card with real references (zero fake URLs) and locks factual accuracy into Full-Scope QC.
+- **10 Creator & Audience Power Features:**
+  - Auto A/B/C Hook Generator, Subtitle Kinetic Style Presets (`Viral Karaoke Highlight`, `Cinema Clean`, `Comic Speech Bubble`, `Edu Lower-Third`), Age-Tiered Pacing & Kids-Safe Mode, Dynamic Music-Beat Sync, Voice Chemistry & Banter Engine, Product/UMKM Ad Conversion Formulas (`PAS`, `AIDA`, `Before-After-Bridge`), Visual Flashcard / Auto-Glossary Overlays, Cultural Localization Engine, Interactive Audience Poll / "Choose Episode 2" Ending, and optional 10-Second Director's Mood Snapshot.
+
 ## [3.3.0] - 2026-12-26
 
 ### Added & Upgraded (Gemini Edition `@uaas` v3.3 — Structured Curriculum & Multi-Episode Learning Architect)

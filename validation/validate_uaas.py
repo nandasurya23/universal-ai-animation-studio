@@ -61,6 +61,7 @@ EXPECTED_SPECS = [
     "08-director-animator-craft.md",
     "09-scope-and-reality-guardrails.md",
     "10-creator-workflows-and-references.md",
+    "11-v4-audience-localization-and-fact-check.md",
 ]
 
 EXPECTED_DOCS = [
@@ -246,17 +247,21 @@ def main() -> int:
             and "Exact Custom Character Name Lock" in g_content
             and "Reference Deconstructor" in g_content
             and "Structured Curriculum" in g_content
+            and "Mandatory Web Search" in g_content
+            and "Anti-Buzzer" in g_content
+            and "Zero-Tolerance NSFW & SARA Hard Block" in g_content
             and "NEVER" in g_content
             and (gemini_dir / "references" / "gemini-capability-guide.md").exists()
             and (gemini_dir / "references" / "08-director-animator-craft.md").exists()
             and (gemini_dir / "references" / "09-scope-and-reality-guardrails.md").exists()
             and (gemini_dir / "references" / "10-creator-workflows-and-references.md").exists()
+            and (gemini_dir / "references" / "11-v4-audience-localization-and-fact-check.md").exists()
             and (gemini_dir / "templates" / "master-task-prompt.md").exists()
         )
         record(
-            "Gemini v3.3 Creator & Education Curriculum Studio Workflow",
+            "Gemini v4.1 Flagship Studio, Fact-Check & Anti-Buzzer Firewall",
             honesty_ok,
-            "Verified v3.3 Curriculum Architect, Reference Adapter, Pro Cameraman/DoP, Guardrails, Custom Names, and Surgeon Mode",
+            "Verified v4.1 Anti-Buzzer Firewall, Mandatory Fact-Check, Audience/Localization Suite, Curriculum, Reference Adapter, Pro Cameraman/DoP & Surgeon Mode",
         )
 
     # Check zero executable scripts in Gemini Edition
