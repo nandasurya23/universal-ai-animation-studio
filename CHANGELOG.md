@@ -4,6 +4,16 @@ All notable changes to **Universal AI Animation Studio (UAAS)** are documented i
 
 The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/) and Semantic Versioning.
 
+## [3.3.0] - 2026-12-26
+
+### Added & Upgraded (Gemini Edition `@uaas` v3.3 — Structured Curriculum & Multi-Episode Learning Architect)
+- **Curriculum & Multi-Episode Learning Architect** (`10-creator-workflows-and-references.md`, `SKILL.md`, `master-task-prompt.md`):
+  - Organizes any educational, tutorial, book-summary, onboarding, or serialized topic logically from fundamentals to mastery.
+  - Splits material cleanly across the **exact episode count and exact duration per episode** requested by the user (`45–60s` micro-learning, `2–5 min` lessons, or `8–15 min` deep dives).
+  - Presents a **Curriculum Roadmap Table** for user approval before scripting Episode 1.
+  - Structures each episode with a Real-World Hook, Visual Metaphors & Animated Diagrams, Micro-Recap/Interactive Question, and Next-Episode Bridge.
+  - Upgraded the save card into **Continuity & Curriculum Save Card** tracking `Episode X of N`, locked characters/brand, covered material, and exact next-episode plan.
+
 ## [3.2.0] - 2026-12-26
 
 ### Added & Upgraded (Gemini Edition `@uaas` v3.2 — Creator Studio & Visual/Video Reference Adapter)

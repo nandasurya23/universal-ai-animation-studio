@@ -245,6 +245,7 @@ def main() -> int:
             and "180-Degree" in g_content
             and "Exact Custom Character Name Lock" in g_content
             and "Reference Deconstructor" in g_content
+            and "Structured Curriculum" in g_content
             and "NEVER" in g_content
             and (gemini_dir / "references" / "gemini-capability-guide.md").exists()
             and (gemini_dir / "references" / "08-director-animator-craft.md").exists()
@@ -253,9 +254,9 @@ def main() -> int:
             and (gemini_dir / "templates" / "master-task-prompt.md").exists()
         )
         record(
-            "Gemini v3.2 Creator Studio, Reference Adapter & Guardrails Workflow",
+            "Gemini v3.3 Creator & Education Curriculum Studio Workflow",
             honesty_ok,
-            "Verified v3.2 Reference Adapter, Creator Workflows, Pro Cameraman/DoP, Guardrails, Custom Names, and Surgeon Mode",
+            "Verified v3.3 Curriculum Architect, Reference Adapter, Pro Cameraman/DoP, Guardrails, Custom Names, and Surgeon Mode",
         )
 
     # Check zero executable scripts in Gemini Edition

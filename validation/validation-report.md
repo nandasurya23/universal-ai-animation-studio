@@ -1,6 +1,6 @@
 # UAAS Validation Report
 
-- **Generated:** 2026-12-26 06:01:51 UTC
+- **Generated:** 2026-12-26 06:24:04 UTC
 - **Overall Status:** `PASS`
 - **Total Checks:** 71 (`71` passed, `0` failed)
 
@@ -42,9 +42,9 @@
 | Skill Sections (publishing-studio) | `PASS` | All 8 required sections present |
 | Skill Shared Refs (publishing-studio) | `PASS` | Verified 3 shared refs |
 | Gemini Edition Root SKILL.md | `PASS` | dist/gemini/uaas/SKILL.md |
-| Gemini Frontmatter | `PASS` | name='uaas', description_len=711 |
+| Gemini Frontmatter | `PASS` | name='uaas', description_len=795 |
 | Gemini SKILL.md Links | `PASS` | All 29 relative links resolve |
-| Gemini v3.2 Creator Studio, Reference Adapter & Guardrails Workflow | `PASS` | Verified v3.2 Reference Adapter, Creator Workflows, Pro Cameraman/DoP, Guardrails, Custom Names, and Surgeon Mode |
+| Gemini v3.3 Creator & Education Curriculum Studio Workflow | `PASS` | Verified v3.3 Curriculum Architect, Reference Adapter, Pro Cameraman/DoP, Guardrails, Custom Names, and Surgeon Mode |
 | Gemini Script-Free Check | `PASS` | Zero scripts or executable files found in dist/gemini/uaas/ |
 | Spec Parity (01-modes-and-workflow.md) | `PASS` | Identical between shared/ and Gemini Edition |
 | Spec Parity (02-aspect-ratio-rules.md) | `PASS` | Identical between shared/ and Gemini Edition |

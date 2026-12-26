@@ -1,6 +1,6 @@
-# Gemini Chat-to-Task Guide v3.2 (Creator Studio, Reference Adapter, Pro Cameraman/DoP & Guardrails)
+# Gemini Chat-to-Task Guide v3.3 (Creator & Education Studio, Curriculum Architect, Reference Adapter, Pro Cameraman/DoP & Guardrails)
 
-This guide defines how **UAAS (`@uaas` v3.2)** operates natively inside **Gemini Apps** across **Tab Chat** and **Tab Task** — combining visual/video reference deconstruction, raw content adaptation, brand identity lock, Story Doctor, multi-clip repurposing, organic Pro Cameraman/DoP cinematography, honest reality & scope guardrails, exact user-chosen character names, real film-like screenwriting, Mini-Series plotting, and 4-layer genre SFX/backsound while staying effortless for **complete beginners**, **multi-language creators**, and **Gemini Free Tier users**, with **zero third-party apps** and **zero manual steps**.
+This guide defines how **UAAS (`@uaas` v3.3)** operates natively inside **Gemini Apps** across **Tab Chat** and **Tab Task** — combining structured multi-episode curriculum planning (custom episode count & duration for education/learning and any serialized topic), visual/video reference deconstruction, raw content adaptation, brand identity lock, Story Doctor, multi-clip repurposing, organic Pro Cameraman/DoP cinematography, honest reality & scope guardrails, exact user-chosen character names, real film-like screenwriting, Mini-Series plotting, and 4-layer genre SFX/backsound while staying effortless for **complete beginners**, **multi-language creators**, and **Gemini Free Tier users**, with **zero third-party apps** and **zero manual steps**.
 
 ---
 

@@ -1,4 +1,4 @@
-# Master Execution Prompt Template v3.2 (Full Screenplay + Pro Cameraman/DoP + Reference DNA + Brand Lock + 4-Layer SFX + Surgeon Mode)
+# Master Execution Prompt Template v3.3 (Full Screenplay + Curriculum/Series + Pro Cameraman/DoP + Reference DNA + 4-Layer SFX + Surgeon Mode)
 
 > **Instructions for UAAS in Tab Chat:**  
 > 1. Write the entire generated prompt in the **natural language of the target video** (Bahasa Indonesia, English, other language, or clearly tagged Bilingual).  
@@ -74,7 +74,7 @@ CONCEPT, COLOR SCRIPT, REFERENCE DNA, BRAND LOCK & LOCKED CHARACTER ANCHORS:
 FULL SCREENPLAY, DIALOGUE, NARRATION & SCENE-BY-SCENE PLOT (TOTAL: [Target Duration] | ANTI-ROBOTIC FILM STYLE):
 *(Note: Perform this like a real cinematic film/story — natural human delivery, expressive timing, creative visual flourishes, zero robotic reading. If Mini-Series, include Episode #[X] of [Total] & Cliffhanger Bridge.)*
 
-- [Optional — Mini-Series Arc]: Series Title: [Title] | Season Goal: [Overall Plot] | This Episode's Role: [Ep X Plot Summary]
+- [Optional — Mini-Series / Learning Curriculum Arc]: Series/Course Title: [Title] | Episode [X] of [Total N] | Target Learner/Audience: [Level] | Episode Learning Objective / Core Takeaway: [What viewer understands or feels by the end] | Next Episode Bridge: [Topic of Ep X+1]
 
 ### Scene 1: [Scene Title] ([0:00 – 0:XX] | Beat: Hook / Setup)
 - **Camera & Visual Action (Show, Don't Tell):** [Shot type, camera move, lighting/color mood, character staging, listening reactions, visual cutaway if any]
@@ -125,16 +125,17 @@ Revise the animated video MP4 to fix the exact issues reported below WITHOUT bre
 
 ---
 
-## C. Optional: Continuity Save Card *(Include below the Master Prompt for Series or Free-Tier Multi-Part videos)*
+## C. Optional: Continuity & Curriculum Save Card *(Include below the Master Prompt for Mini-Series, Multi-Episode Learning Courses, or Free-Tier Multi-Part videos)*
 
 ```text
-[UAAS CONTINUITY SAVE CARD — Paste this in a new chat for Part 2 / Next Episode]
-- Project / Series: [Title] | Part/Episode Completed: [Part 1]
+[UAAS CONTINUITY & CURRICULUM SAVE CARD — Paste this in a new chat for Part 2 / Next Episode]
+- Project / Series / Course: [Title] | Progress: Episode [X] of [Total N] completed | Duration/Ep: [Duration]
 - Language & Tone: [Audio Language / Subtitle Language / Tone]
-- Visual Style, Color Script & Aspect Ratio: [Style] | [Color Script] | [Aspect Ratio]
-- Locked Character Visual & Voice Anchors:
-  1. [Character 1: exact appearance, outfit/colors, voice profile]
+- Visual Style, Color Script, Brand Lock & Aspect Ratio: [Style] | [Color Script] | [Brand Lock if any] | [Aspect Ratio]
+- Locked Character Visual & Voice Anchors (Exact Names):
+  1. [Character 1: exact name, appearance, outfit/colors, voice profile]
   2. [Character 2: ...]
 - Locked World & Spatial Layout: [Main settings, lighting, left/right landmarks]
-- Story Recap So Far: [2–3 sentence summary + ending/cliffhanger point]
+- Covered Material / Story Recap So Far: [2–3 sentence summary of Ep 1..X + cliffhanger/bridge]
+- Next Episode Plan (Episode [X+1]): [Exact topic/plot & key learning points for next episode]
 ```
