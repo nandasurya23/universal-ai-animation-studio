@@ -41,7 +41,7 @@ uaas-mcp --help
 
 ## 1. Connect to Antigravity
 
-Add `uaas` to your Antigravity MCP configuration file (`mcp_config.json` in your Antigravity settings / `~/.gemini/antigravity/mcp_config.json`):
+Add `uaas` to your Antigravity global MCP configuration file (`~/.gemini/config/mcp_config.json`):
 
 ```json
 {
