@@ -1,4 +1,4 @@
-# Master Execution Prompt Template v6.2 (Format Mastery: Short/Mini-Series/Long + Ads & Edu + Cinematic VFX + 3D Ultra-Realistic + Fast Render + 8-Dept QC)
+# Master Execution Prompt Template v6.3 (Master Learning Architect + Format Mastery + Ads + Cinematic VFX + 3D Ultra-Realistic + Fast Render + 8-Dept QC)
 
 > **Instructions for UAAS in Tab Chat:**  
 > 1. Write the entire generated prompt in the **natural language of the target video** (Bahasa Indonesia, English, other language, or clearly tagged Bilingual).  
@@ -76,7 +76,7 @@ CONCEPT, COLOR SCRIPT, REFERENCE DNA, BRAND LOCK & LOCKED CHARACTER ANCHORS:
 - Title / Theme: [Project Title & Core Theme]
 - Storytelling Style & Opening Hook (0:00–0:05): [Narrative approach + strong opening hook / cinematic opener]
 - Reference DNA *(Optional — include if user uploaded a reference image/video)*: [Extracted art style, color palette, cut rhythm, camera feel, subtitle style; follow attached reference image if provided while keeping creation original]
-- Brand / Channel Identity & Ad/Edu Engine *(Optional)*: [Brand colors, font feel, safe-zone watermark/logo, CTA; *If Ad:* PAS/AIDA + Product Hero-Shot Callouts + Anti-Skip Story Hook + Objection-Crusher + Honest Price-Anchor Card; *If Education:* Feynman Analogy + Progressive Step-by-Step Flowchart + 3s Countdown Mini-Quiz + Myth vs. Fact `❌/✅` + Final "Save/Screenshot" Visual Cheat-Sheet Card]
+- Brand / Channel Identity & Ad/Edu Engine *(Optional)*: [Brand colors, font feel, safe-zone watermark/logo, CTA; *If Ad:* PAS/AIDA + Product Hero-Shot Callouts + Anti-Skip Story Hook + Objection-Crusher + Honest Price-Anchor Card; *If Education:* Level Scaffolding (PAUD/SD / SMP/SMA / Pro) + Feynman Analogy + Worked-Example Walkthrough + Mnemonic Memory Hook + Progressive Flowchart + "Pause & Try" / 3s Mini-Quiz + Myth vs. Fact `❌/✅` + Final "Save/Screenshot" Visual Cheat-Sheet Card]
 - Verified Fact Lock *(Mandatory for History, Biography, Science, Documentary & Factual Education — ZERO distortion or fabrication)*: [Exact verified dates, names, locations, numbers, and source references checked in Tab Chat — do NOT invent, alter, or omit core facts]
 - Emotional Color Script: [Act 1 palette → Act 2 shift → Climax lighting → Ending resolution palette]
 - Story World & Spatial Layout Lock: [Key recurring locations + fixed left/right landmark positions]

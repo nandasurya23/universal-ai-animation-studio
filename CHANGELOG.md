@@ -4,6 +4,12 @@ All notable changes to **Universal AI Animation Studio (UAAS)** are documented i
 
 The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/) and Semantic Versioning.
 
+## [6.3.0] - 2026-12-26
+
+### Added (Gemini Edition `@uaas` v6.3 — Master Learning Material Architect)
+- **Deep Pedagogical Crafting** (`21-commercial-ad-and-education-engine.md`, `SKILL.md`, `master-task-prompt.md`):
+  - Added **Learning-Level Scaffolding** (PAUD/SD vs. SMP/SMA vs. University/Pro), **Worked-Example & Live Problem-Solving Mode**, **Memory Hook & Mnemonic Builder**, **Textbook/Notes/RPP-to-Curriculum Extractor**, **Interactive "Pause & Try" Practice Beat**, and an optional **Companion Study Sheet / 3-Question Quiz** bonus offer in Tab Chat.
+
 ## [6.2.0] - 2026-12-26
 
 ### Added (Gemini Edition `@uaas` v6.2 — Short-Form, Mini-Series & Long-Form Format Mastery Engine)
