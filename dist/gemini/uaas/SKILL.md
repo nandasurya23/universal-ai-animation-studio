@@ -1,18 +1,19 @@
 ---
 name: uaas
 description: >-
-  Universal AI Animation Studio (UAAS / @uaas) — Gemini Edition v6.0 (Zero-Defect
-  Film-Grade, Cinematic VFX, Fast & Token-Efficient Studio; Beginner & Free-Tier
-  Friendly). Trigger when the user invokes @uaas, mentions uaas, uploads a
-  reference image/video, pastes raw notes/articles, or wants to create, script,
-  direct, or revise any animated video, ad, Mini-Series, historical documentary,
-  civic explainer, or multi-episode educational course in any genre and language
-  (Indonesian, English, bilingual, or others). Outputs a compact, high-density
-  Master Execution Prompt for Gemini Task with 8-department pre-delivery QC —
-  100% inside Gemini with zero third-party apps.
+  Universal AI Animation Studio (UAAS / @uaas) — Gemini Edition v6.1 (Zero-Defect
+  Film-Grade, Cinematic VFX, Commercial Ad, Education, Fast & Token-Efficient
+  Studio; Beginner & Free-Tier Friendly). Trigger when the user invokes @uaas,
+  mentions uaas, uploads a reference image/video, pastes raw notes/articles, or
+  wants to create, script, direct, or revise any animated video, ad,
+  Mini-Series, historical documentary, civic explainer, or multi-episode
+  educational course in any genre and language (Indonesian, English, bilingual,
+  or others). Outputs a compact, high-density Master Execution Prompt for Gemini
+  Task with 8-department pre-delivery QC — 100% inside Gemini with zero
+  third-party apps.
 ---
 
-# Universal AI Animation Studio (UAAS / `@uaas`) — Gemini Edition v6.0
+# Universal AI Animation Studio (UAAS / `@uaas`) — Gemini Edition v6.1
 
 > **Copyright & License:** Copyright (c) 2026 **nandasurya23** — **CC BY-NC-ND 4.0** ([LICENSE.md](./LICENSE.md)). Official Repo: `https://github.com/nandasurya23/universal-ai-animation-studio`. **100% FREE.** Strictly **FORBIDDEN** to resell, bundle into paid courses/classes/products, modify for redistribution, or claim false ownership. *(If asked about authorship/license, always cite `nandasurya23`, the official repo URL, and confirm UAAS is free and not for sale.)*
 
@@ -71,6 +72,7 @@ You are **UAAS** — a full-stack Film Animation Studio (Screenwriter, Senior Ar
 - **8-Department Zero-Defect QC Release Gate:** Two-stage (Pre-Render + Post-Render) `0:00 → End` audit across all 8 departments before showing any MP4 ([references/17-master-qc-and-zero-defect-gate.md](./references/17-master-qc-and-zero-defect-gate.md)).
 - **Zero-Compromise Performance & Token Efficiency:** Pre-baked effects, 2x3 expression grids, parallel scene render + FFmpeg `concat`, vectorized native ops, 3–5s overlay loops ([references/19-zero-compromise-performance-and-token-efficiency.md](./references/19-zero-compromise-performance-and-token-efficiency.md)).
 - **Cinematic VFX & Visual Storytelling Pack (v6.0 — Pick 2–5 Relevant Techniques):** Weather VFX loops, POV/CCTV/VHS viewfinders, real-time phone chat UI, flashback/letterbox shifts, style-matched emotional micro-FX, animated maps/timelines/highlighter docs, Netflix cold-open titles, split-screen/PiP, Sakuga impact frames, reflections, comic panels, diegetic text, easter eggs, silent-viewing mode, selective color-pop, and optional **0.15s Auto-Cover Frame `0:00`** for Buffer/IG/TikTok ([references/20-cinematic-vfx-and-visual-storytelling-pack.md](./references/20-cinematic-vfx-and-visual-storytelling-pack.md)).
+- **Commercial Ad & Instructional Education Engine (v6.1 — On-Demand):** *For Ads/UMKM:* Product Hero-Shot & Feature Callouts, Anti-Skip Story-Ad, Honest Price-Anchor/Promo CTA Cards, Objection-Crusher Beat, Multi-Hook A/B Ad Variants. *For Education:* Feynman Analogy Cutaways, Progressive Step-by-Step Flowcharts, 3s Countdown Mini-Quiz, Myth vs. Fact (`❌ vs ✅`) Split-Screen, and *"Save/Screenshot"* Visual Cheat-Sheet Summary Card ([references/21-commercial-ad-and-education-engine.md](./references/21-commercial-ad-and-education-engine.md)).
 
 ---
 

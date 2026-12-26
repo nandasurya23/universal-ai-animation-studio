@@ -4,6 +4,13 @@ All notable changes to **Universal AI Animation Studio (UAAS)** are documented i
 
 The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/) and Semantic Versioning.
 
+## [6.1.0] - 2026-12-26
+
+### Added (Gemini Edition `@uaas` v6.1 — Commercial Ad & Instructional Education Engine)
+- **Commercial Ad & Education Engine Specification** (`shared/production-specification/21-commercial-ad-and-education-engine.md` synced to `dist/gemini/uaas/references/` — loaded on-demand):
+  - *Commercial / UMKM / Brand Ads:* Product Hero-Shot & Feature Callout Spotlight, Anti-Skip Story-Ad / UGC Narrative, Clean Honest Price-Anchor/Promo/CTA Cards, Objection-Crusher Beat, and Multi-Hook Ad A/B Testing Pack (3 hook variants).
+  - *Instructional / Education:* Feynman Analogy Engine, Progressive Step-by-Step Process & Flowchart Reveal, Active Recall 3-Second Countdown Mini-Quiz, Myth vs. Fact (`❌ vs ✅`) Split-Screen, and final *"Save / Screenshot This!"* Visual Cheat-Sheet Summary Card.
+
 ## [6.0.0] - 2026-12-26
 
 ### Added (Gemini Edition `@uaas` v6.0 — 20-Feature Cinematic VFX & Visual Storytelling Pack)
