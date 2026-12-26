@@ -21,8 +21,9 @@ Coordinate the end-to-end Universal AI Animation Studio (UAAS) pipeline across a
 - Never interrupt Production Execution Mode with unnecessary intermediate approval prompts unless blocked by missing capabilities, missing user assets, or unresolved contradictions.
 - Run and verify **Tool Capability Detection** before triggering asset, animation, audio, or video generation.
 - Route work across the nine specialist UAAS skills in exact sequence while tracking project state and deliverable paths.
+- Enforce zero-tolerance safety guardrails (`09-scope-and-reality-guardrails.md`), mandatory web-search fact verification for factual topics (`11-v4-audience-localization-and-fact-check.md`), Exact Custom Character Name Lock, and zero-compromise performance/token efficiency (`19-zero-compromise-performance-and-token-efficiency.md`).
 - Enforce aspect ratio policy (`16:9` -> Main Video + recomposed `9:16` teaser; `9:16` -> Main Video only, no extra teaser; `1:1`/custom -> Main Video + optional promo).
-- Compile and present the truthful `final-delivery-report.md` after `quality-controller` completes Stage 11.
+- Compile and present the truthful `final-delivery-report.md` after `quality-controller` completes Stage 11 (8-Department Zero-Defect QC Gate).
 
 ## Input
 
@@ -71,6 +72,11 @@ Coordinate the end-to-end Universal AI Animation Studio (UAAS) pipeline across a
   - `shared/production-specification/03-tool-capability-detection.md`
   - `shared/production-specification/06-quality-control-and-delivery.md`
   - `shared/production-specification/07-platform-support.md`
+  - `shared/production-specification/09-scope-and-reality-guardrails.md`
+  - `shared/production-specification/11-v4-audience-localization-and-fact-check.md`
+  - `shared/production-specification/17-master-qc-and-zero-defect-gate.md`
+  - `shared/production-specification/19-zero-compromise-performance-and-token-efficiency.md`
+  - `shared/production-specification/22-short-form-mini-series-and-long-form-engine.md`
 - Shared Template: `shared/templates/final-delivery-report.md`
 - Downstream Skills: `creative-showrunner`, `production-planner`, `character-world-designer`, `asset-production`, `animation-director`, `audio-director`, `video-editor`, `quality-controller`, `publishing-studio`.
 

@@ -17,7 +17,7 @@ Produce and catalog all required visual assets (character reference sheets, keyf
 
 - Build and maintain `asset-list.md` using `shared/templates/asset-list.md`.
 - Generate visual assets using only verified **Available Now** image/graphic tools, or prepare production-ready asset prompts and specs when external tools or user assets are required.
-- Embed verbatim **Canonical Visual Anchor Prompts** from `character-bible.md` and `world-bible.md` into every generation prompt.
+- Embed verbatim **Canonical Visual Anchor Prompts** from `character-bible.md` and `world-bible.md` into every generation prompt, enforcing Anti-AI-Slop tactile craft, open-source visual reference grounding, 3D Ultra-Realistic CGI standards when selected (`12-senior-art-director-and-visual-references.md`), Three-Point lighting & realistic props (`16-master-lighting-and-realistic-props-engine.md`), architectural perspective & weather-reactive environments (`29-environment-concept-artist-and-world-building-engine.md`), and pre-baked static effects + 2x3 expression/pose grids (`19-zero-compromise-performance-and-token-efficiency.md`).
 - Prepare aspect-ratio-appropriate assets (including vertical-friendly layouts if a `9:16` teaser must be recomposed from a `16:9` main video).
 - Verify every generated asset file exists on disk and visually inspect it for character/world drift or artifacts before marking `VERIFIED`.
 
@@ -58,6 +58,10 @@ Produce and catalog all required visual assets (character reference sheets, keyf
   - `shared/production-specification/02-aspect-ratio-rules.md`
   - `shared/production-specification/03-tool-capability-detection.md`
   - `shared/production-specification/04-character-world-consistency.md`
+  - `shared/production-specification/12-senior-art-director-and-visual-references.md`
+  - `shared/production-specification/16-master-lighting-and-realistic-props-engine.md`
+  - `shared/production-specification/19-zero-compromise-performance-and-token-efficiency.md`
+  - `shared/production-specification/29-environment-concept-artist-and-world-building-engine.md`
 - Shared Template: `shared/templates/asset-list.md`
 - Upstream: `character-world-designer`, `production-planner`
 - Downstream: `animation-director`, `video-editor`, `quality-controller`

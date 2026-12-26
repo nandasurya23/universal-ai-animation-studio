@@ -21,6 +21,7 @@ Act as the uncompromising verification gate in Stage 11 across all four quality 
   2. **Visual:** character consistency, environment continuity, composition, aspect ratio (and recomposed 9:16 teaser rule), absence of visual artifacts.
   3. **Audio:** voice clarity, synchronization, volume consistency, music/dialogue balance.
   4. **Technical:** resolution, aspect ratio, duration, file format (MP4), playback integrity, and actual file availability on disk.
+- Enforce the **8-Department Zero-Defect QC Release Gate & Two-Stage Smart QC** (`17-master-qc-and-zero-defect-gate.md`), Zero-Tolerance Safety & Factual Accuracy verification (`09-scope-and-reality-guardrails.md`, `11-v4-audience-localization-and-fact-check.md`), Anti-Flat Vocal & Zero-Click Audio Scanning (`25-expressive-voice-acting-and-dolby-audio-engine.md`), Skin-Tone & Contrast Guard (`26-colorist-and-film-look-grading-engine.md`), and Anti-Clutter Typography & Platform Safe-Zone Guard (`27-typography-motion-graphics-and-thumbnail-engine.md`).
 - Trigger and verify automatic fixes for every auto-fixable issue without interrupting the user unnecessarily.
 - Block fabricated claims: never mark a deliverable `PASS` or `VERIFIED` without real inspection evidence.
 
@@ -66,6 +67,12 @@ Act as the uncompromising verification gate in Stage 11 across all four quality 
   - `shared/production-specification/03-tool-capability-detection.md`
   - `shared/production-specification/04-character-world-consistency.md`
   - `shared/production-specification/06-quality-control-and-delivery.md`
+  - `shared/production-specification/09-scope-and-reality-guardrails.md`
+  - `shared/production-specification/11-v4-audience-localization-and-fact-check.md`
+  - `shared/production-specification/17-master-qc-and-zero-defect-gate.md`
+  - `shared/production-specification/25-expressive-voice-acting-and-dolby-audio-engine.md`
+  - `shared/production-specification/26-colorist-and-film-look-grading-engine.md`
+  - `shared/production-specification/27-typography-motion-graphics-and-thumbnail-engine.md`
 - Shared Template: `shared/templates/quality-control-report.md`
 - Upstream: `video-editor`, `audio-director`, `animation-director`, `asset-production`
 - Downstream: `studio-orchestrator`

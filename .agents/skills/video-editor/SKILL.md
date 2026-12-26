@@ -22,7 +22,7 @@ Assemble all verified visual shots, graphics, audio stems, and subtitles into th
   - If Main Video is `9:16` -> produce Main Video MP4 (`9:16`) **ONLY**; do **NOT** create an extra teaser.
   - If Main Video is `1:1` or custom -> produce Main Video MP4 in the exact requested ratio; additional promo cuts are optional.
 - Synchronize narration, dialogue, music, SFX, ambience, and subtitles cleanly on the timeline.
-- Apply clean pacing, transitions, color consistency, and loudness normalization.
+- Apply cinema compositing, Audio-First Master Clock (`<= 50ms` sync) & `-14 LUFS` MP4 mastering (`13-cinema-compositing-and-video-mastering.md`), Colorist film-stock/LUT grading with skin-tone protection (`26-colorist-and-film-look-grading-engine.md`), Typography/Motion Graphics & `0:00` Auto-Cover/Safe-Zone craft (`27-typography-motion-graphics-and-thumbnail-engine.md`), Senior Film Editor pacing/Rule of Six/J-L cuts (`28-senior-film-editor-and-pacing-rhythm-engine.md`), smart `16:9 -> 9:16` subject-tracking reframe (`24-virtual-3d-camera-dop-engine.md`), and fast parallel scene render + FFmpeg `concat` (`19-zero-compromise-performance-and-token-efficiency.md`).
 - Produce a clear edit decision list (EDL) / assembly recipe if local video-encoding tools (e.g., FFmpeg) are unavailable.
 
 ## Input
@@ -66,6 +66,13 @@ Assemble all verified visual shots, graphics, audio stems, and subtitles into th
   - `shared/production-specification/03-tool-capability-detection.md`
   - `shared/production-specification/05-animation-and-audio-standards.md`
   - `shared/production-specification/06-quality-control-and-delivery.md`
+  - `shared/production-specification/13-cinema-compositing-and-video-mastering.md`
+  - `shared/production-specification/19-zero-compromise-performance-and-token-efficiency.md`
+  - `shared/production-specification/20-cinematic-vfx-and-visual-storytelling-pack.md`
+  - `shared/production-specification/24-virtual-3d-camera-dop-engine.md`
+  - `shared/production-specification/26-colorist-and-film-look-grading-engine.md`
+  - `shared/production-specification/27-typography-motion-graphics-and-thumbnail-engine.md`
+  - `shared/production-specification/28-senior-film-editor-and-pacing-rhythm-engine.md`
 - Upstream: `animation-director`, `audio-director`, `asset-production`
 - Downstream: `quality-controller`, `studio-orchestrator`
 

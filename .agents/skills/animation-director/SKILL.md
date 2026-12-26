@@ -17,8 +17,8 @@ Translate the approved script, scene breakdown, and locked visual assets into a 
 
 - Author `storyboard.md` using `shared/templates/storyboard.md` covering framing, camera moves, character expressions, action cues, timing, and audio hooks.
 - Include the **9:16 Teaser Recomposing Plan** in `storyboard.md` whenever the Main Video is `16:9` (and omit it when the Main Video is `9:16`).
-- Direct and produce animation across all supported techniques: 2D Animation, 3D Animation, Motion Graphics, Stop Motion, Whiteboard Animation, Cutout Animation, AI-Generated Video, and Mixed Media.
-- Maintain strict visual, silhouette, expression, and motion continuity with `character-bible.md` and `world-bible.md`.
+- Direct and produce animation across all supported techniques: 2D Animation, 3D Animation (including 3D Ultra-Realistic CGI), Motion Graphics, Stop Motion, Whiteboard Animation, Cutout Animation, AI-Generated Video, and Mixed Media — applying organic living motion (`18-living-animation-and-fluidity-engine.md`), Next-Gen 2.5D rigging & facial mesh warp (`23-next-gen-video-motion-engine.md`), Virtual 3D Camera & DoP framing (`08-director-animator-craft.md`, `24-virtual-3d-camera-dop-engine.md`), Cinematic VFX (`20-cinematic-vfx-and-visual-storytelling-pack.md`), and genre playbooks (`30-dedicated-genre-playbook-engines.md`).
+- Maintain strict visual, silhouette, expression, eye-line, 180-degree spatial, and Audio-First lip-sync continuity with `character-bible.md` and `world-bible.md`.
 - Select the most reliable animation method supported by verified tools, or produce shot-by-shot animation prompts/motion specs for external apps when direct rendering is unavailable.
 
 ## Input
@@ -57,6 +57,12 @@ Translate the approved script, scene breakdown, and locked visual assets into a 
   - `shared/production-specification/03-tool-capability-detection.md`
   - `shared/production-specification/04-character-world-consistency.md`
   - `shared/production-specification/05-animation-and-audio-standards.md`
+  - `shared/production-specification/08-director-animator-craft.md`
+  - `shared/production-specification/18-living-animation-and-fluidity-engine.md`
+  - `shared/production-specification/20-cinematic-vfx-and-visual-storytelling-pack.md`
+  - `shared/production-specification/23-next-gen-video-motion-engine.md`
+  - `shared/production-specification/24-virtual-3d-camera-dop-engine.md`
+  - `shared/production-specification/30-dedicated-genre-playbook-engines.md`
 - Shared Template: `shared/templates/storyboard.md`
 - Upstream: `production-planner`, `character-world-designer`, `asset-production`
 - Downstream: `audio-director`, `video-editor`, `quality-controller`

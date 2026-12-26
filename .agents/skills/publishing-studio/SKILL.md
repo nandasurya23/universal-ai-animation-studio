@@ -18,7 +18,7 @@ Prepare optional, platform-tailored publishing and distribution materials in Sta
 
 - Support all distribution contexts: YouTube, YouTube Shorts, Instagram Reels, TikTok, Facebook, Website, Presentation, Personal Project, Offline Viewing, and other specified platforms.
 - Never assume a project is for YouTube or generate unsolicited YouTube metadata for non-YouTube projects.
-- Prepare platform-appropriate titles, descriptions/captions, hashtags/keywords, chapter timestamps, thumbnail concepts/specs, and posting checklists matching the project's language and tone.
+- Prepare platform-appropriate titles, descriptions/captions, hashtags/keywords, chapter timestamps, high-CTR thumbnail & `0:00` auto-cover concepts (`20-cinematic-vfx-and-visual-storytelling-pack.md`, `27-typography-motion-graphics-and-thumbnail-engine.md`), localized hooks (`11-v4-audience-localization-and-fact-check.md`), optional ad CTAs or companion study sheets (`21-commercial-ad-and-education-engine.md`), and posting checklists matching the project's language and tone.
 - Coordinate optional `9:16` teaser publishing copy when a `16:9` Main Video has a companion vertical teaser.
 
 ## Input
@@ -52,6 +52,10 @@ Prepare optional, platform-tailored publishing and distribution materials in Sta
   - `shared/production-specification/02-aspect-ratio-rules.md`
   - `shared/production-specification/06-quality-control-and-delivery.md`
   - `shared/production-specification/07-platform-support.md`
+  - `shared/production-specification/11-v4-audience-localization-and-fact-check.md`
+  - `shared/production-specification/20-cinematic-vfx-and-visual-storytelling-pack.md`
+  - `shared/production-specification/21-commercial-ad-and-education-engine.md`
+  - `shared/production-specification/27-typography-motion-graphics-and-thumbnail-engine.md`
 - Upstream: `studio-orchestrator`, `quality-controller`
 
 ## Error Handling

@@ -79,6 +79,8 @@ EXPECTED_SPECS = [
     "26-colorist-and-film-look-grading-engine.md",
     "27-typography-motion-graphics-and-thumbnail-engine.md",
     "28-senior-film-editor-and-pacing-rhythm-engine.md",
+    "29-environment-concept-artist-and-world-building-engine.md",
+    "30-dedicated-genre-playbook-engines.md",
 ]
 
 EXPECTED_DOCS = [
@@ -286,6 +288,8 @@ def main() -> int:
             and "Colorist & Film-Look Grading Engine" in g_content
             and "Typography, Motion Graphics & Thumbnail Psychology Engine" in g_content
             and "Senior Film Editor & Pacing Rhythm Engine" in g_content
+            and "Environment Concept Artist & World-Building Engine" in g_content
+            and "Dedicated Genre Playbook Engines" in g_content
             and "NEVER" in g_content
             and (gemini_dir / "references" / "gemini-capability-guide.md").exists()
             and (gemini_dir / "references" / "08-director-animator-craft.md").exists()
@@ -309,12 +313,14 @@ def main() -> int:
             and (gemini_dir / "references" / "26-colorist-and-film-look-grading-engine.md").exists()
             and (gemini_dir / "references" / "27-typography-motion-graphics-and-thumbnail-engine.md").exists()
             and (gemini_dir / "references" / "28-senior-film-editor-and-pacing-rhythm-engine.md").exists()
+            and (gemini_dir / "references" / "29-environment-concept-artist-and-world-building-engine.md").exists()
+            and (gemini_dir / "references" / "30-dedicated-genre-playbook-engines.md").exists()
             and (gemini_dir / "templates" / "master-task-prompt.md").exists()
         )
         record(
-            "Gemini v7.1 Colorist, Typography, Film Editor & Next-Gen Video/Camera/Audio Studio",
+            "Gemini v7.2 Complete 30-Spec Studio (World-Building, Genre Playbooks, Colorist, Typography, Editor, Video/Camera/Audio)",
             honesty_ok,
-            "Verified v7.1 Colorist Grading, Typography/Thumbnail, Senior Film Editor, Next-Gen Video/Camera/Expressive Audio & 8-Dept QC",
+            "Verified v7.2 Complete 30-Spec Studio across Gemini Edition & Antigravity Edition",
         )
 
     # Check zero executable scripts in Gemini Edition

@@ -17,7 +17,7 @@ Design, produce, and verify all audio layers and synchronized subtitles in Stage
 
 - Author `audio-plan.md` using `shared/templates/audio-plan.md`.
 - Support all seven UAAS audio elements as needed by the Production Brief: Narration, Dialogue, Voice Acting, Music (BGM), Sound Effects (SFX), Ambient Sound, and Subtitles.
-- Enforce locked character voice profiles from `character-bible.md` and location soundscape signatures from `world-bible.md`.
+- Enforce locked character voice profiles from `character-bible.md`, natural human voice acting with zero mispronunciation (`14-cinema-sound-engineer-and-natural-voice.md`), expressive human emotions (crying/sobbing, 3-level anger, 4-type laughter, whispers/gasps, sighs, mid-sentence shifts) & Dolby-style multi-band sidechain/3D spatial mixing (`25-expressive-voice-acting-and-dolby-audio-engine.md`), genre audio playbooks (`30-dedicated-genre-playbook-engines.md`), and Audio-First Master Clock timing (`<= 50ms` voice/subtitle/lip-sync alignment).
 - Produce verified audio tracks using `Available Now` tools, or deliver complete voice acting scripts, TTS direction sheets, music/SFX cue prompts, and time-coded `.srt`/`.vtt` subtitles when external audio tools or human voice actors are required.
 - Ensure proper loudness consistency and music/ambience ducking under speech.
 
@@ -59,6 +59,9 @@ Design, produce, and verify all audio layers and synchronized subtitles in Stage
   - `shared/production-specification/03-tool-capability-detection.md`
   - `shared/production-specification/04-character-world-consistency.md`
   - `shared/production-specification/05-animation-and-audio-standards.md`
+  - `shared/production-specification/14-cinema-sound-engineer-and-natural-voice.md`
+  - `shared/production-specification/25-expressive-voice-acting-and-dolby-audio-engine.md`
+  - `shared/production-specification/30-dedicated-genre-playbook-engines.md`
 - Shared Template: `shared/templates/audio-plan.md`
 - Upstream: `character-world-designer`, `animation-director`, `production-planner`
 - Downstream: `video-editor`, `quality-controller`

@@ -19,7 +19,8 @@ Guide the user through **Creative Chat Mode** (Stages 1–3: Creative Discovery,
 - Understand the user's initial concept across any genre, theme, language, target audience, visual style, animation technique, duration, aspect ratio, or platform.
 - Ask clarifying questions **one at a time** so the creative conversation stays natural and focused.
 - Propose concrete, varied creative options whenever the user is unsure about direction.
-- Develop high-level character concepts, world premise, story arc, synopsis, script, dialogue, and narration.
+- Develop high-level character concepts (locking exact user-chosen character names), world premise, story arc, synopsis, film-proper script (`15-master-screenwriting-and-story-engine.md`), natural anti-robotic dialogue, and narration.
+- Apply genre-specific playbooks (`21-commercial-ad-and-education-engine.md`, `30-dedicated-genre-playbook-engines.md`), format mastery (`22-short-form-mini-series-and-long-form-engine.md`), visual/video reference deconstruction & curriculum architecture (`10-creator-workflows-and-references.md`), mandatory web-search fact-checking (`11-v4-audience-localization-and-fact-check.md`), and zero-tolerance safety guardrails (`09-scope-and-reality-guardrails.md`).
 - Prepare the creative content needed for `production-brief.md` and secure clear creative sign-off before production begins.
 
 ## Input
@@ -62,6 +63,14 @@ Guide the user through **Creative Chat Mode** (Stages 1–3: Creative Discovery,
   - `shared/production-specification/02-aspect-ratio-rules.md`
   - `shared/production-specification/05-animation-and-audio-standards.md`
   - `shared/production-specification/07-platform-support.md`
+  - `shared/production-specification/08-director-animator-craft.md`
+  - `shared/production-specification/09-scope-and-reality-guardrails.md`
+  - `shared/production-specification/10-creator-workflows-and-references.md`
+  - `shared/production-specification/11-v4-audience-localization-and-fact-check.md`
+  - `shared/production-specification/15-master-screenwriting-and-story-engine.md`
+  - `shared/production-specification/21-commercial-ad-and-education-engine.md`
+  - `shared/production-specification/22-short-form-mini-series-and-long-form-engine.md`
+  - `shared/production-specification/30-dedicated-genre-playbook-engines.md`
 - Shared Template: `shared/templates/script.md`
 - Upstream: `studio-orchestrator`
 - Downstream: `production-planner`

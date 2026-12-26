@@ -16,7 +16,8 @@ Establish ironclad visual, behavioral, and environmental continuity for the enti
 ## Responsibilities
 
 - Define all 10 required continuity attributes for every recurring character: Name, Physical Appearance, Clothing & Wardrobe, Color Palette, Personality, Voice, Expressions, Movement, Environment, and Visual References.
-- Define all recurring locations, spatial layouts, landmarks, architecture, props, lighting/color script, world physics, and baseline soundscapes in `world-bible.md`.
+- Define all recurring locations, spatial floor-plan blueprints, 1/2/3-point perspective anchors, regional/era architectural authenticity, realistic Hero Props, Three-Point lighting/color script, world physics, and baseline soundscapes in `world-bible.md` (`12-senior-art-director-and-visual-references.md`, `16-master-lighting-and-realistic-props-engine.md`, `29-environment-concept-artist-and-world-building-engine.md`).
+- Support both stylized animation and **3D Ultra-Realistic CGI** character design standards with anti-AI-slop tactile textures, distinct shape language, and exact user-chosen character names.
 - Write reusable **Canonical Visual Anchor Prompts** for every character and location so `asset-production` and `animation-director` maintain cross-scene consistency.
 - Prevent unauthorized design drift across scenes by logging approved wardrobe or state variants explicitly.
 
@@ -51,7 +52,11 @@ Establish ironclad visual, behavioral, and environmental continuity for the enti
 
 ## Dependencies
 
-- Shared Specs: `shared/production-specification/04-character-world-consistency.md`
+- Shared Specs:
+  - `shared/production-specification/04-character-world-consistency.md`
+  - `shared/production-specification/12-senior-art-director-and-visual-references.md`
+  - `shared/production-specification/16-master-lighting-and-realistic-props-engine.md`
+  - `shared/production-specification/29-environment-concept-artist-and-world-building-engine.md`
 - Shared Templates:
   - `shared/templates/character-bible.md`
   - `shared/templates/world-bible.md`

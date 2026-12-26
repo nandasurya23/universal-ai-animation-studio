@@ -4,6 +4,13 @@ All notable changes to **Universal AI Animation Studio (UAAS)** are documented i
 
 The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/) and Semantic Versioning.
 
+## [7.2.0] - 2026-12-26
+
+### Added & Synchronized (UAAS v7.2 — Complete 30-Spec Full-Stack Studio + Full Antigravity Edition Sync)
+- **Environment Concept Artist & World-Building Engine** (`29-environment-concept-artist-and-world-building-engine.md`): True 1/2/3-point architectural perspective lock, authentic regional/era architecture (Indonesian urban/kampung/office, historical periods, cohesive sci-fi/fantasy), weather-reactive wet surfaces & puddle reflections, soft-focus living background extras, lived-in environmental storytelling, 3–4 plane FG/MG/BG depth separation, time-of-day & window light-bleed continuity, human-to-structure scale lock, and reusable Master Location Blueprint (zero teleporting furniture).
+- **Dedicated Genre Playbook Engines** (`30-dedicated-genre-playbook-engines.md`): Four deep on-demand genre playbooks covering **Horror/Thriller/Mystery**, **Comedy/Sketch**, **Documentary/History/Biography**, and **Kids/Family/Fairytale** (complementing Commercial Ads & Education in `21-commercial-ad-and-education-engine.md`).
+- **Full Antigravity Edition Synchronization (`.agents/skills/`):** Wired all 10 modular Antigravity skills (`studio-orchestrator`, `creative-showrunner`, `production-planner`, `character-world-designer`, `asset-production`, `animation-director`, `audio-director`, `video-editor`, `quality-controller`, `publishing-studio`) to the complete `01`–`30` production specification suite so Antigravity Edition and Gemini Edition (`@uaas`) share 100% feature parity.
+
 ## [7.1.0] - 2026-12-26
 
 ### Added (Gemini Edition `@uaas` v7.1 — 30-Feature Colorist Grading, Typography/Thumbnail & Senior Film Editor Suite)
