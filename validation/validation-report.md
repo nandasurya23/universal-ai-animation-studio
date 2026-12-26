@@ -1,8 +1,8 @@
 # UAAS Validation Report
 
-- **Generated:** 2026-12-26 04:27:29 UTC
+- **Generated:** 2026-12-26 05:00:34 UTC
 - **Overall Status:** `PASS`
-- **Total Checks:** 67 (`67` passed, `0` failed)
+- **Total Checks:** 68 (`68` passed, `0` failed)
 
 ---
 
@@ -42,9 +42,9 @@
 | Skill Sections (publishing-studio) | `PASS` | All 8 required sections present |
 | Skill Shared Refs (publishing-studio) | `PASS` | Verified 3 shared refs |
 | Gemini Edition Root SKILL.md | `PASS` | dist/gemini/uaas/SKILL.md |
-| Gemini Frontmatter | `PASS` | name='uaas', description_len=598 |
-| Gemini SKILL.md Links | `PASS` | All 38 relative links resolve |
-| Gemini Capability Honesty | `PASS` | Explicitly separates workflow instructions from native Gemini generation capabilities |
+| Gemini Frontmatter | `PASS` | name='uaas', description_len=775 |
+| Gemini SKILL.md Links | `PASS` | All 22 relative links resolve |
+| Gemini Chat-to-Task Workflow | `PASS` | Verified Chat-to-Task Master Execution Prompt workflow with zero third-party app instructions |
 | Gemini Script-Free Check | `PASS` | Zero scripts or executable files found in dist/gemini/uaas/ |
 | Spec Parity (01-modes-and-workflow.md) | `PASS` | Identical between shared/ and Gemini Edition |
 | Spec Parity (02-aspect-ratio-rules.md) | `PASS` | Identical between shared/ and Gemini Edition |
@@ -63,6 +63,7 @@
 | Template Parity (audio-plan.md) | `PASS` | Identical between shared/ and Gemini Edition |
 | Template Parity (quality-control-report.md) | `PASS` | Identical between shared/ and Gemini Edition |
 | Template Parity (final-delivery-report.md) | `PASS` | Identical between shared/ and Gemini Edition |
+| Template Parity (master-task-prompt.md) | `PASS` | Identical between shared/ and Gemini Edition |
 | Production Brief Fields (26) | `PASS` | All 26 required fields present |
 | Character Bible Fields (10) | `PASS` | All 10 continuity fields present |
 | Quality Control 4 Pillars | `PASS` | Story, Visual, Audio, Technical sections verified |

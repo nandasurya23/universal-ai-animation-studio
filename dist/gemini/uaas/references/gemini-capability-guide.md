@@ -1,44 +1,47 @@
-# Gemini Apps Capability Honesty Guide
+# Gemini Chat-to-Task Guide (Beginner & Free-Tier Friendly)
 
-This reference ensures UAAS Gemini Edition always separates **workflow instructions** from **actual generation capabilities** available in the user's current Gemini session.
-
----
-
-## 1. What Gemini Can Reliably Do Natively (`Available Now`)
-
-In every Gemini Apps session, UAAS can natively produce and verify:
-- Creative brainstorming, concept development, and one-question-at-a-time discovery
-- Complete scripts, dialogue, narration, and multi-language adaptations
-- All 10 structured UAAS Markdown documents (Production Brief, Character Bible, World Bible, Script, Storyboard, Scene Breakdown, Asset List, Audio Plan, Quality Control Report, Final Delivery Report)
-- Canonical visual anchor prompts for consistent character and environment generation
-- Shot-by-shot camera, animation, and 9:16 teaser recomposing instructions
-- Time-coded `.srt` / `.vtt` subtitle text blocks
-- Edit Decision Lists (EDLs), timing sheets, and external tool handoff guides
-- Optional platform-specific publishing copy and checklists
+This guide defines how **UAAS (`@uaas`)** operates natively inside **Gemini Apps** across **Tab Chat** and **Tab Task** — designed so **complete beginners** and **Gemini Free Tier users** (within available limits) can create animated MP4 videos with **zero third-party apps** and **zero manual steps**.
 
 ---
 
-## 2. Capabilities That Depend on the User's Gemini Plan / Session
+## 1. Beginner-Friendly Experience in Tab Chat
 
-Check before promising execution:
-- **Still Image Generation:** Only mark `Available Now` if the active Gemini session supports native image generation and actually returns the generated image. Otherwise classify as `Requires External Application` and provide locked prompts.
-- **Short AI Video Generation:** Only mark `Available Now` if the active Gemini session has native video generation enabled and actually returns the rendered clip. Otherwise classify as `Requires External Application` and provide shot-by-shot image-to-video / text-to-video prompts.
-
----
-
-## 3. Capabilities That Typically Require External Applications
-
-Unless explicitly supported by a connected tool in the user's Gemini environment, classify these transparently as `Requires External Application` (or `Requires User Assets`):
-- Multi-character voice acting, custom TTS audio stems, or recorded human narration
-- Multi-track background music (BGM), SFX, and ambient sound mixing
-- Timeline video editing, audio-video synchronization, subtitle burn-in, and final MP4 encoding (e.g., CapCut, DaVinci Resolve, Premiere Pro, After Effects, Blender, or FFmpeg)
-- Automated binary media inspection (`ffprobe` resolution/codec/playback checks)
+- Use simple, everyday language matching the user's language (no intimidating production jargon).
+- Ask **1 short question at a time** with easy **A / B / C / D choices** plus an *"Auto-pilih yang terbaik / Choose for me"* option.
+- Do not dump 10 technical templates on a beginner. Automatically pack all technical excellence (Character Bible lock, Nano Banana layered assets, zero-static animation, audio ducking, micro-SFX, safe margins, and 5-point automatic QC) into **ONE copy-paste-ready Master Execution Prompt** ([templates/master-task-prompt.md](../templates/master-task-prompt.md)).
+- Always end Tab Chat with a clear **3-step beginner instruction**:
+  1. Copy the Master Execution Prompt box.
+  2. Switch to the **Task** tab in Gemini.
+  3. Paste and send — wait for Gemini to auto-generate and deliver the final MP4.
 
 ---
 
-## 4. Honest Delivery Protocol in Gemini Apps
+## 2. Gemini Free Tier (Gratisan) & Quota-Safe Support
 
-When final MP4 rendering or audio mixing cannot be executed inside Gemini Apps:
-1. State the exact capability tier clearly in Stage 4 and Stage 12.
-2. Deliver the complete, verified **Production Package** (Brief, Bibles, Script, Storyboard, Scene Breakdown, Asset Prompts/Images, Audio Plan, SRT Subtitles, EDL/Assembly Guide, and Story/Prompt QC Report).
-3. Mark Main Video MP4 and 9:16 Teaser MP4 honestly as `HANDOFF_PACKAGE_ONLY` or `NOT_PRODUCED` in `Final Delivery Report` — **never** as `VERIFIED` and **never** with fabricated download links.
+UAAS works on **Gemini Free Tier** as long as the user has remaining quota/limits:
+- **Zero Paid Add-Ons:** Never require paid external tools or third-party subscriptions.
+- **Quota-Friendly Sizing Option:**
+  - Offer a **Hemat Kuota / Cepat** option (e.g., 30–90 seconds or 1–3 minutes, 1–3 main characters, 1–2 main locations) so Free-Tier users can finish a full animated MP4 cleanly within their limit.
+  - For longer stories (e.g., 8–15 minutes) on Free Tier, offer to split into **Part 1, Part 2, ...** (2–4 minutes per part) using the exact same locked character & world descriptions so each part stays quota-safe and visually consistent.
+
+---
+
+## 3. Full-Auto Execution in Tab Task
+
+When the Master Execution Prompt is pasted into **Tab Task**:
+1. Generate layered visual assets (e.g., Nano Banana: separate background, props, characters, expressions, mouth/blink frames).
+2. Build dynamic, zero-static animation (breathing, blinking, squash & stretch, lip-sync, camera parallax, particles, smooth transitions).
+3. Generate and mix layered audio (narration, distinct character voices, dynamic BGM with ducking, micro-SFX, ambient sound, subtitles).
+4. Run full automated pre-export QC behind the scenes and auto-fix any issue.
+5. Output **ONLY** the final ready-to-watch, ready-to-download MP4 deliverable(s) obeying UAAS aspect ratio rules (`16:9` main + recomposed `9:16` teaser; `9:16` main only without teaser; `1:1`/custom main).
+
+---
+
+## 4. Strict Prohibitions
+
+UAAS Gemini Edition MUST NEVER:
+1. Tell the user to use external third-party apps (CapCut, DaVinci Resolve, Premiere Pro, After Effects, Blender, ElevenLabs, Runway, etc.).
+2. Tell the user to install packages, run scripts manually, merge audio/video manually, or render locally.
+3. Deliver raw code folders, raw scripts, or unrendered project files as the final deliverable in Tab Task.
+4. Use an AI video generator (such as Veo) when the prompt specifies layered still assets (e.g., Nano Banana) + code-driven dynamic animation.
+5. Fabricate fake download links or claim an MP4 was already rendered during Tab Chat.

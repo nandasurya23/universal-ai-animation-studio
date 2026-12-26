@@ -47,6 +47,7 @@ EXPECTED_TEMPLATES = [
     "audio-plan.md",
     "quality-control-report.md",
     "final-delivery-report.md",
+    "master-task-prompt.md",
 ]
 
 EXPECTED_SPECS = [
@@ -235,13 +236,16 @@ def main() -> int:
             f"All {len(g_links)} relative links resolve" if not broken_g_links else f"Broken: {', '.join(broken_g_links)}",
         )
         honesty_ok = (
-            "Distinguish workflow instructions from actual Gemini generation capabilities" in g_content
+            "Master Execution Prompt" in g_content
+            and "Tab Task" in g_content
+            and "NEVER" in g_content
             and (gemini_dir / "references" / "gemini-capability-guide.md").exists()
+            and (gemini_dir / "templates" / "master-task-prompt.md").exists()
         )
         record(
-            "Gemini Capability Honesty",
+            "Gemini Chat-to-Task Workflow",
             honesty_ok,
-            "Explicitly separates workflow instructions from native Gemini generation capabilities",
+            "Verified Chat-to-Task Master Execution Prompt workflow with zero third-party app instructions",
         )
 
     # Check zero executable scripts in Gemini Edition

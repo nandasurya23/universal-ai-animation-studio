@@ -27,17 +27,16 @@ This guide explains how **UAAS — Gemini Edition** (`dist/gemini/uaas/`) is pac
 
 ---
 
-## 3. Native Capabilities vs. External Workflow in Gemini Apps
+## 3. Beginner & Free-Tier Chat-to-Task Workflow in Gemini Apps
 
-UAAS Gemini Edition explicitly separates **studio workflow instructions** from **actual media generation capabilities** in your Gemini session:
+UAAS Gemini Edition (`@uaas`) is designed so **complete beginners** and **Gemini Free Tier (Gratisan)** users (within available quota/limits) can create animated MP4 videos entirely inside Gemini — with **zero third-party apps**, **zero paid external tools**, and **zero manual steps**:
 
-| Production Area | In Gemini Apps | UAAS Behavior |
+| Gemini Tab | Mode | What UAAS Does |
 | :--- | :--- | :--- |
-| Creative Discovery, Story, Script, Bibles, Storyboard, Scene Breakdown, Audio Plan, QC & Delivery Reports | **Available Now** | Produced and verified directly in chat |
-| Subtitles (`.srt` / `.vtt` time-coded text) | **Available Now** | Authored and timing-checked directly in chat |
-| Still Images (Character sheets, backgrounds, storyboard frames, thumbnails) | **Session-Dependent** | Generated directly if image generation is active in your Gemini plan; otherwise delivers locked visual prompts |
-| Short AI Video Clips | **Session-Dependent** | Generated directly if native video generation is active in your Gemini plan; otherwise delivers shot-by-shot motion prompts |
-| Multi-Track Voice Acting, Music/SFX Mixing, Final MP4 Assembly & `ffprobe` Checks | **Requires External Application** | Delivers complete voice scripts, music/SFX cues, Edit Decision List (EDL), and step-by-step assembly instructions; never fakes an MP4 file or download link |
+| **Tab Chat** | Friendly Discovery → Master Prompt | Uses simple everyday language, asks 1 easy question at a time with A/B/C choices (+ *"Choose for me"*), supports **Quota-Friendly / Free-Tier** sizing (or Part 1 / Part 2 splitting for long stories), and outputs **ONE copy-paste-ready Master Execution Prompt** (`templates/master-task-prompt.md`) + a 3-step beginner guide |
+| **Tab Task** | Full-Auto Production Execution | Takes the Master Execution Prompt and automatically generates layered visual assets (e.g., Nano Banana), dynamic zero-static animation, layered voice/dialogue/music/SFX, runs full automated pre-export QC, and outputs ready-to-watch, ready-to-download MP4 file(s) obeying UAAS aspect ratio rules |
+
+UAAS Gemini Edition will **never** tell the user to export to CapCut, Premiere Pro, DaVinci Resolve, or perform manual installation/rendering steps outside Gemini.
 
 ---
 

@@ -48,8 +48,7 @@ Evaluate each domain explicitly before execution:
 - Only mark a deliverable as `VERIFIED` after confirming the file exists on disk and inspecting its technical properties.
 
 ### Gemini Edition
-- Gemini Apps runs as a pure Markdown Skill without executable scripts or arbitrary local shell access.
-- Gemini Edition MUST clearly separate:
-  - **What Gemini can do natively in chat:** Creative discovery, story & script writing, Production Brief, Character/World Bibles, Storyboard & Scene Breakdown, Asset Lists, Audio Plans, SRT subtitle authoring, prompt engineering, and any built-in Gemini media generation actually active in the user's current Gemini session.
-  - **What requires external tools/apps:** Multi-track audio mixing, timeline video editing, MP4 encoding, and FFmpeg-level technical playback verification (unless a connected Gemini capability explicitly produces the file).
-- When a capability is unavailable in the user's Gemini session, state the limitation clearly and deliver ready-to-use prompts, structured production packages, and step-by-step instructions for external tools.
+- Gemini Edition runs natively inside **Gemini Apps** across two tabs: **Tab Chat** (Creative Discovery → Master Execution Prompt) and **Tab Task** (full-auto end-to-end production of layered visuals e.g. Nano Banana, dynamic code-driven animation, audio/SFX, automatic QC, and final MP4 export).
+- **NEVER** instruct the user to leave Gemini or use external third-party applications (CapCut, Premiere Pro, DaVinci Resolve, etc.) or run manual scripts/rendering steps.
+- In **Tab Chat**, deliver ONE complete, copy-paste-ready **Master Execution Prompt** tailored to the user's choices for **Tab Task** (never fabricate fake MP4 download links during chat).
+- In **Tab Task**, execute the entire pipeline automatically and deliver ONLY the verified final MP4 output(s).
