@@ -4,6 +4,16 @@ All notable changes to **Universal AI Animation Studio (UAAS)** are documented i
 
 The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/) and Semantic Versioning.
 
+## [8.3.0] - 2026-12-26
+
+### Added (UAAS MCP Server for Antigravity, Claude Desktop, Claude Code & OpenAI Codex CLI)
+- **Zero-Dependency Node.js MCP Server (`mcp-server/` + root `package.json` `uaas-mcp`):**
+  - Runnable instantly via `npx -y github:nandasurya23/universal-ai-animation-studio` or global `npm install -g` (and ready for `npx -y uaas-mcp` once published to npm).
+  - Implements standards-compliant MCP JSON-RPC 2.0 over `stdio` exposing **8 studio tools** (`uaas_check_capabilities`, `uaas_select_engines`, `uaas_read_spec`, `uaas_init_project`, `uaas_franchise_memory`, `uaas_audio_master_clock`, `uaas_qc_inspect_mp4`, `uaas_build_master_prompt`), **52 MCP resources** (41 specs + 11 templates), and **3 prompts** (`uaas_start_project`, `uaas_dub_global`, `uaas_surgeon_fix`).
+  - Added automated end-to-end stdio smoke test (`mcp-server/test/smoke.test.mjs`) verifying protocol handshake, tools, resources, prompts, live FFmpeg RMS lip-sync clock, and live FFmpeg/ffprobe MP4 QC inspection.
+- **Documentation Updated (`docs/mcp-setup.md` & `README.md`):**
+  - Added copy-paste connection guides for **Antigravity**, **Claude Desktop** (macOS/Windows), **Claude Code**, and **OpenAI Codex CLI**, plus `npx`/`npm` install instructions.
+
 ## [8.2.0] - 2026-12-26
 
 ### Added (UAAS v8.2 — Engine #41: Hybrid Veo Cinema & Ultra-Quota-Saver AI Video Engine)

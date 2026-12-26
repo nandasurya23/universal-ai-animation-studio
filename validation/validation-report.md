@@ -1,8 +1,8 @@
 # UAAS Validation Report
 
-- **Generated:** 2026-12-26 15:34:39 UTC
+- **Generated:** 2026-12-26 15:54:52 UTC
 - **Overall Status:** `PASS`
-- **Total Checks:** 102 (`102` passed, `0` failed)
+- **Total Checks:** 104 (`104` passed, `0` failed)
 
 ---
 
@@ -102,6 +102,7 @@
 | Character Bible Fields (10) | `PASS` | All 10 continuity fields present |
 | Quality Control 4 Pillars | `PASS` | Story, Visual, Audio, Technical sections verified |
 | Aspect Ratio Policy Consistency | `PASS` | Verified across 6 core files |
+| UAAS MCP Server Package (Antigravity, Claude, Codex) | `PASS` | Verified package.json + mcp-server/ CLI, server, tools & smoke test |
 | Documentation Exists (README.md) | `PASS` | README.md |
 | Documentation Exists (LICENSE) | `PASS` | LICENSE |
 | Documentation Exists (CONTRIBUTING.md) | `PASS` | CONTRIBUTING.md |
@@ -109,6 +110,7 @@
 | Documentation Exists (docs/architecture.md) | `PASS` | docs/architecture.md |
 | Documentation Exists (docs/gemini-compatibility.md) | `PASS` | docs/gemini-compatibility.md |
 | Documentation Exists (docs/antigravity-setup.md) | `PASS` | docs/antigravity-setup.md |
+| Documentation Exists (docs/mcp-setup.md) | `PASS` | docs/mcp-setup.md |
 | Documentation Exists (docs/production-workflow.md) | `PASS` | docs/production-workflow.md |
 | Documentation Exists (docs/limitations.md) | `PASS` | docs/limitations.md |
 | Documentation Relative Links | `PASS` | All relative documentation links resolve |

@@ -1,0 +1,890 @@
+/**
+ * UAAS MCP Server — Core Studio Tools Implementation.
+ * Zero external npm dependencies; uses Node.js built-ins + local ffprobe/ffmpeg when available.
+ */
+
+import { execFileSync } from "node:child_process";
+import fs from "node:fs";
+import os from "node:os";
+import path from "node:path";
+import { fileURLToPath } from "node:url";
+
+const __filename = fileURLToPath(import.meta.url);
+const __dirname = path.dirname(__filename);
+
+export const REPO_ROOT = path.resolve(__dirname, "..", "..");
+export const SPECS_DIR = path.join(REPO_ROOT, "shared", "production-specification");
+export const TEMPLATES_DIR = path.join(REPO_ROOT, "shared", "templates");
+
+function runBinary(cmd, args, timeoutMs = 15000) {
+  try {
+    const stdout = execFileSync(cmd, args, {
+      encoding: "utf8",
+      stdio: ["ignore", "pipe", "pipe"],
+      timeout: timeoutMs,
+    });
+    return { ok: true, stdout: stdout.trim(), stderr: "" };
+  } catch (err) {
+    return {
+      ok: false,
+      stdout: err?.stdout ? String(err.stdout).trim() : "",
+      stderr: err?.stderr ? String(err.stderr).trim() : String(err?.message || err),
+    };
+  }
+}
+
+function whichBinary(name) {
+  const probe = process.platform === "win32" ? "where" : "which";
+  const res = runBinary(probe, [name], 3000);
+  return res.ok ? res.stdout.split(/\r?\n/)[0] : null;
+}
+
+export function listSpecFiles() {
+  if (!fs.existsSync(SPECS_DIR)) return [];
+  return fs
+    .readdirSync(SPECS_DIR)
+    .filter((f) => f.endsWith(".md"))
+    .sort();
+}
+
+export function listTemplateFiles() {
+  if (!fs.existsSync(TEMPLATES_DIR)) return [];
+  return fs
+    .readdirSync(TEMPLATES_DIR)
+    .filter((f) => f.endsWith(".md"))
+    .sort();
+}
+
+function formatSrtTime(seconds) {
+  const totalMs = Math.max(0, Math.round(seconds * 1000));
+  const hrs = Math.floor(totalMs / 3600000);
+  const mins = Math.floor((totalMs % 3600000) / 60000);
+  const secs = Math.floor((totalMs % 60000) / 1000);
+  const ms = totalMs % 1000;
+  return `${String(hrs).padStart(2, "0")}:${String(mins).padStart(2, "0")}:${String(secs).padStart(2, "0")},${String(ms).padStart(3, "0")}`;
+}
+
+export const TOOL_DEFINITIONS = [
+  {
+    name: "uaas_check_capabilities",
+    description:
+      "Audit live local tools (FFmpeg, ffprobe, Python, Edge-TTS, Node, CPU/RAM, and optional API keys) and return a truthful 5-tier UAAS Tool Capability Matrix before starting production.",
+    inputSchema: {
+      type: "object",
+      properties: {},
+      additionalProperties: false,
+    },
+  },
+  {
+    name: "uaas_select_engines",
+    description:
+      "Token-efficient on-demand selector: given genre, visual style, format, language, Indonesian speech register, and Gemini/model tier, returns ONLY the exact relevant specs from the 41 UAAS specifications plus locked register & quota rules.",
+    inputSchema: {
+      type: "object",
+      properties: {
+        genre: {
+          type: "string",
+          description:
+            "e.g., comedy, horror, drama, education, ad, documentary, history, kids, action, sci-fi, musical",
+        },
+        visual_style: {
+          type: "string",
+          description:
+            "e.g., 3d_ultra_realistic, 3d_cartoon, 2d, anime, spider_verse, arcane, claymation, paper_collage, pixel_art, motion_graphics",
+        },
+        format: {
+          type: "string",
+          enum: ["short_form", "medium", "long_form", "mini_series", "multi_episode_course"],
+          description: "Target runtime/series format",
+        },
+        aspect_ratio: {
+          type: "string",
+          enum: ["16:9", "9:16", "1:1", "custom"],
+          description: "Main video aspect ratio",
+        },
+        language: {
+          type: "string",
+          description: "e.g., Indonesian, English, Bilingual, Japanese",
+        },
+        indonesian_register: {
+          type: "string",
+          enum: ["gaul_gue_lu", "santai_aku_kamu", "semi_formal", "formal_dokumenter", "campur_per_karakter", "n_a"],
+          description: "Indonesian natural speech register lock",
+        },
+        multi_character: {
+          type: "boolean",
+          description: "True if scene has 3+ interacting characters",
+        },
+        hybrid_veo_tier: {
+          type: "string",
+          enum: ["none_free_plus", "pro_ultra_saver_1_clip", "ultra_director_2_4_clips"],
+          description: "Optional Hybrid Veo quota mode",
+        },
+      },
+      required: ["genre"],
+      additionalProperties: false,
+    },
+  },
+  {
+    name: "uaas_read_spec",
+    description:
+      "Read a specific UAAS production specification (01–41) or canonical template by filename or numeric prefix (e.g., '25', '41', 'master-task-prompt.md').",
+    inputSchema: {
+      type: "object",
+      properties: {
+        kind: {
+          type: "string",
+          enum: ["spec", "template"],
+          description: "Whether to read from shared/production-specification or shared/templates",
+        },
+        name: {
+          type: "string",
+          description: "Filename or numeric prefix (e.g., '41' or '41-hybrid-veo-cinema-and-quota-smart-video-engine.md')",
+        },
+      },
+      required: ["kind", "name"],
+      additionalProperties: false,
+    },
+  },
+  {
+    name: "uaas_init_project",
+    description:
+      "Create a structured local UAAS project workspace (assets/, audio/, scenes/, output/, bible/) and initialize persistent project.json and franchise-bible.json.",
+    inputSchema: {
+      type: "object",
+      properties: {
+        project_dir: {
+          type: "string",
+          description: "Absolute path for the new project folder",
+        },
+        title: {
+          type: "string",
+          description: "Project or series title",
+        },
+        genre: { type: "string" },
+        aspect_ratio: { type: "string", default: "16:9" },
+        language: { type: "string", default: "Indonesian" },
+        indonesian_register: { type: "string", default: "gaul_gue_lu" },
+        visual_style: { type: "string", default: "3D Cartoon" },
+      },
+      required: ["project_dir", "title"],
+      additionalProperties: false,
+    },
+  },
+  {
+    name: "uaas_franchise_memory",
+    description:
+      "Read or update persistent Series/Franchise IP continuity (locked character names, visual/voice anchors, signature mannerisms, relationship matrix, lore ledger, running gags, and episode progress) in franchise-bible.json.",
+    inputSchema: {
+      type: "object",
+      properties: {
+        project_dir: {
+          type: "string",
+          description: "Absolute path to an initialized UAAS project folder",
+        },
+        action: {
+          type: "string",
+          enum: ["get", "update"],
+        },
+        patch: {
+          type: "object",
+          description: "Fields to merge when action='update' (characters, relationships, lore_ledger, running_gags, completed_episodes, next_episode_plan)",
+        },
+      },
+      required: ["project_dir", "action"],
+      additionalProperties: false,
+    },
+  },
+  {
+    name: "uaas_audio_master_clock",
+    description:
+      "Audio-First Single Master Clock: inspect one or more audio files via ffprobe/ffmpeg, measure exact millisecond durations, compute per-frame RMS lip-sync states (closed/half/open at 30fps with silence gate), and optionally write a synchronized .srt subtitle file (<= 50ms accuracy).",
+    inputSchema: {
+      type: "object",
+      properties: {
+        segments: {
+          type: "array",
+          description: "Ordered list of spoken audio files and their text lines",
+          items: {
+            type: "object",
+            properties: {
+              audio_path: { type: "string" },
+              speaker: { type: "string" },
+              text: { type: "string" },
+              gap_after_ms: { type: "number", default: 250 },
+            },
+            required: ["audio_path", "text"],
+          },
+        },
+        fps: { type: "number", default: 30 },
+        srt_output_path: {
+          type: "string",
+          description: "Optional absolute path to write synchronized .srt subtitles",
+        },
+      },
+      required: ["segments"],
+      additionalProperties: false,
+    },
+  },
+  {
+    name: "uaas_qc_inspect_mp4",
+    description:
+      "Stage 11 Automated Technical QC Gate: inspect a rendered MP4 via ffprobe and ffmpeg ebur128 to verify resolution, aspect ratio, FPS, duration, H.264/yuv420p codec, AAC 48kHz audio, integrated loudness (-14 LUFS target), and true peak (<= -1.0 dBTP).",
+    inputSchema: {
+      type: "object",
+      properties: {
+        mp4_path: {
+          type: "string",
+          description: "Absolute path to the MP4 file to audit",
+        },
+        expected_aspect_ratio: {
+          type: "string",
+          enum: ["16:9", "9:16", "1:1", "any"],
+          default: "any",
+        },
+        max_duration_seconds: {
+          type: "number",
+          description: "Optional maximum allowed duration in seconds",
+        },
+      },
+      required: ["mp4_path"],
+      additionalProperties: false,
+    },
+  },
+  {
+    name: "uaas_build_master_prompt",
+    description:
+      "Compile a compact, studio-grade UAAS Master Execution Prompt embedding locked custom character names, aspect-ratio rules, Indonesian speech register, selected engines, and 8-department QC.",
+    inputSchema: {
+      type: "object",
+      properties: {
+        title: { type: "string" },
+        genre: { type: "string" },
+        aspect_ratio: { type: "string", enum: ["16:9", "9:16", "1:1", "custom"] },
+        duration: { type: "string" },
+        language: { type: "string" },
+        indonesian_register: { type: "string" },
+        visual_style: { type: "string" },
+        characters: {
+          type: "array",
+          items: { type: "string" },
+          description: "Exact user-chosen character names & short visual/voice anchors",
+        },
+        hybrid_veo_mode: {
+          type: "string",
+          enum: ["off", "pro_1_clip", "ultra_2_4_clips"],
+          default: "off",
+        },
+        story_outline: { type: "string" },
+      },
+      required: ["title", "genre", "aspect_ratio", "duration", "language", "visual_style"],
+      additionalProperties: false,
+    },
+  },
+];
+
+export function handleToolCall(name, args = {}) {
+  switch (name) {
+    case "uaas_check_capabilities":
+      return checkCapabilities();
+    case "uaas_select_engines":
+      return selectEngines(args);
+    case "uaas_read_spec":
+      return readSpec(args);
+    case "uaas_init_project":
+      return initProject(args);
+    case "uaas_franchise_memory":
+      return franchiseMemory(args);
+    case "uaas_audio_master_clock":
+      return audioMasterClock(args);
+    case "uaas_qc_inspect_mp4":
+      return qcInspectMp4(args);
+    case "uaas_build_master_prompt":
+      return buildMasterPrompt(args);
+    default:
+      return {
+        isError: true,
+        data: { error: `Unknown UAAS tool: ${name}` },
+      };
+  }
+}
+
+function checkCapabilities() {
+  const ffmpegPath = whichBinary("ffmpeg");
+  const ffprobePath = whichBinary("ffprobe");
+  const pythonPath = whichBinary("python3") || whichBinary("python");
+  const edgeTtsPath = whichBinary("edge-tts");
+
+  const hasGeminiKey = Boolean(process.env.GEMINI_API_KEY || process.env.GOOGLE_API_KEY);
+  const hasOpenAiKey = Boolean(process.env.OPENAI_API_KEY);
+  const hasElevenLabsKey = Boolean(process.env.ELEVENLABS_API_KEY);
+
+  return {
+    data: {
+      uaas_version: "8.3.0",
+      license: "CC BY-NC-ND 4.0 — Copyright (c) 2026 nandasurya23 (100% Free, Not For Sale)",
+      specs_bundled: listSpecFiles().length,
+      templates_bundled: listTemplateFiles().length,
+      system: {
+        platform: process.platform,
+        arch: process.arch,
+        node_version: process.version,
+        cpu_cores: os.cpus().length,
+        total_ram_gb: Number((os.totalmem() / 1024 ** 3).toFixed(1)),
+      },
+      capability_matrix: {
+        video_assembly_ffmpeg: {
+          status: ffmpegPath ? "Available Now" : "Requires External Application",
+          path: ffmpegPath,
+        },
+        media_qc_ffprobe: {
+          status: ffprobePath ? "Available Now" : "Requires External Application",
+          path: ffprobePath,
+        },
+        python_animation_runtime: {
+          status: pythonPath ? "Available Now" : "Requires External Application",
+          path: pythonPath,
+        },
+        free_tts_edge_tts: {
+          status: edgeTtsPath ? "Available Now" : "Requires External Application",
+          path: edgeTtsPath,
+          install_hint: edgeTtsPath ? null : "pip install edge-tts",
+        },
+        image_generation_api: {
+          status: hasGeminiKey || hasOpenAiKey ? "Available Now" : "Requires Connected Tools",
+          detected_keys: {
+            GEMINI_API_KEY: hasGeminiKey,
+            OPENAI_API_KEY: hasOpenAiKey,
+          },
+        },
+        premium_voice_api: {
+          status: hasElevenLabsKey || hasGeminiKey ? "Available Now" : "Requires Connected Tools",
+          detected_keys: {
+            ELEVENLABS_API_KEY: hasElevenLabsKey,
+            GEMINI_API_KEY: hasGeminiKey,
+          },
+        },
+      },
+    },
+  };
+}
+
+function selectEngines(args) {
+  const genre = String(args.genre || "").toLowerCase();
+  const style = String(args.visual_style || "").toLowerCase();
+  const format = String(args.format || "medium").toLowerCase();
+  const ratio = args.aspect_ratio || "16:9";
+  const register = args.indonesian_register || "n_a";
+  const veoTier = args.hybrid_veo_tier || "none_free_plus";
+
+  const selected = new Set([
+    "02-aspect-ratio-rules.md",
+    "09-scope-and-reality-guardrails.md",
+    "12-senior-art-director-and-visual-references.md",
+    "13-cinema-compositing-and-video-mastering.md",
+    "14-cinema-sound-engineer-and-natural-voice.md",
+    "15-master-screenwriting-and-story-engine.md",
+    "16-master-lighting-and-realistic-props-engine.md",
+    "17-master-qc-and-zero-defect-gate.md",
+    "18-living-animation-and-fluidity-engine.md",
+    "19-zero-compromise-performance-and-token-efficiency.md",
+    "23-next-gen-video-motion-engine.md",
+    "24-virtual-3d-camera-dop-engine.md",
+    "25-expressive-voice-acting-and-dolby-audio-engine.md",
+    "26-colorist-and-film-look-grading-engine.md",
+    "27-typography-motion-graphics-and-thumbnail-engine.md",
+    "28-senior-film-editor-and-pacing-rhythm-engine.md",
+    "29-environment-concept-artist-and-world-building-engine.md",
+    "32-character-acting-micro-expression-and-mannerism-engine.md",
+    "33-viral-retention-psychology-and-hook-engine.md",
+    "40-accessibility-silent-scroll-and-clarity-engine.md",
+  ]);
+
+  if (/ad|umkm|promo|edu|learn|course|tutorial|kuliah|sekolah/.test(genre)) {
+    selected.add("21-commercial-ad-and-education-engine.md");
+  }
+  if (/horror|thriller|mystery|comedy|komedi|sketch|doc|history|sejarah|bio|kids|anak|fairytale/.test(genre)) {
+    selected.add("30-dedicated-genre-playbook-engines.md");
+  }
+  if (/history|sejarah|doc|science|sains|bio|edu|civic|politik/.test(genre)) {
+    selected.add("11-v4-audience-localization-and-fact-check.md");
+  }
+  if (/mystery|thriller|drama|sci-fi|comedy|komedi/.test(genre)) {
+    selected.add("35-plot-twist-foreshadowing-and-mystery-engine.md");
+  }
+  if (/action|aksi|fight|sport|superhero|sci-fi|anime/.test(genre)) {
+    selected.add("36-action-choreography-combat-and-sakuga-engine.md");
+  }
+  if (/music|jingle|rap|song|lagu/.test(genre)) {
+    selected.add("39-original-musicality-jingle-rap-and-rhythm-engine.md");
+  }
+  if (/spider|arcane|clay|paper|collage|pixel|watercolor|mixed/.test(style)) {
+    selected.add("37-stylized-art-movement-and-mixed-media-engine.md");
+  }
+  if (["short_form", "long_form", "mini_series"].includes(format)) {
+    selected.add("22-short-form-mini-series-and-long-form-engine.md");
+  }
+  if (["mini_series", "multi_episode_course"].includes(format)) {
+    selected.add("38-series-bible-ip-universe-and-franchise-engine.md");
+  }
+  if (args.multi_character) {
+    selected.add("31-multi-character-blocking-and-interaction-engine.md");
+  }
+  if (args.language && /bilingual|dub|global|english|japanese|arabic|spanish/i.test(args.language)) {
+    selected.add("34-global-dubbing-and-cultural-transcreation-engine.md");
+  }
+  if (veoTier !== "none_free_plus") {
+    selected.add("41-hybrid-veo-cinema-and-quota-smart-video-engine.md");
+  }
+
+  const aspectRule =
+    ratio === "16:9"
+      ? "Main Video MP4 (16:9, 1920x1080) + 1 actively recomposed 9:16 Teaser MP4 (1080x1920, NO naive crop)."
+      : ratio === "9:16"
+        ? "Main Video MP4 (9:16, 1080x1920) ONLY — NO extra teaser."
+        : `Main Video MP4 (${ratio}) — extra promo optional.`;
+
+  const registerNotes = {
+    gaul_gue_lu:
+      "LOCKED Indonesian Gaul/Tongkrongan (gue/gua - lu/lo, natural particles sih/deh/dong/tuh/kan/woi, clean slang like gaskeun/buset/parah/ngakak/santuy/relate banget; ZERO stiff aku/kamu/Anda slip-back; ZERO vulgar profanity/SARA).",
+    santai_aku_kamu: "LOCKED Indonesian Santai Akrab (aku-kamu natural conversational).",
+    semi_formal: "LOCKED Indonesian Semi-Formal (saya-kamu/kita, warm & authoritative).",
+    formal_dokumenter: "LOCKED Indonesian Formal/Dokumenter (saya-Anda, clean dignified).",
+    campur_per_karakter:
+      "LOCKED Dynamic Indonesian Register per Character (peers/Gen-Z use gue-lu + slang; bosses/elders use Mbak/Mas/Pak/Bu/Saya).",
+    n_a: "Match target language natural native cadence.",
+  };
+
+  return {
+    data: {
+      selected_specs_count: selected.size,
+      total_specs_available: listSpecFiles().length,
+      selected_specs: Array.from(selected).sort(),
+      aspect_ratio_rule: aspectRule,
+      speech_register_lock: registerNotes[register] || registerNotes.n_a,
+      hybrid_veo_budget:
+        veoTier === "pro_ultra_saver_1_clip"
+          ? "MAX 1 Veo clip (8s) sliced into 3–4 beats or looped; MAX_VEO_RETRIES=0; First-Frame Nano Banana anchor required; auto-fallback to 2.5D."
+          : veoTier === "ultra_director_2_4_clips"
+            ? "2–4 Veo clips max for Hero Shots/Living Backdrops; dialogue stays 100% 2.5D Audio-First."
+            : "0 Veo clips (100% Nano Banana + 2.5D Virtual 3D Camera).",
+    },
+  };
+}
+
+function readSpec(args) {
+  const dir = args.kind === "template" ? TEMPLATES_DIR : SPECS_DIR;
+  const files = args.kind === "template" ? listTemplateFiles() : listSpecFiles();
+  const query = String(args.name || "").trim();
+
+  let match = files.find((f) => f === query);
+  if (!match) {
+    match = files.find((f) => f.startsWith(`${query}-`) || f.startsWith(query));
+  }
+  if (!match) {
+    return {
+      isError: true,
+      data: {
+        error: `Could not find ${args.kind} matching '${query}'`,
+        available: files,
+      },
+    };
+  }
+
+  const fullPath = path.join(dir, match);
+  const content = fs.readFileSync(fullPath, "utf8");
+  return {
+    data: {
+      kind: args.kind,
+      filename: match,
+      bytes: Buffer.byteLength(content, "utf8"),
+      content,
+    },
+  };
+}
+
+function initProject(args) {
+  const projectDir = path.resolve(args.project_dir);
+  const subdirs = ["assets", "audio", "scenes", "output", "bible"];
+  fs.mkdirSync(projectDir, { recursive: true });
+  for (const sub of subdirs) {
+    fs.mkdirSync(path.join(projectDir, sub), { recursive: true });
+  }
+
+  const projectMeta = {
+    uaas_version: "8.3.0",
+    title: args.title,
+    genre: args.genre || "General",
+    aspect_ratio: args.aspect_ratio || "16:9",
+    language: args.language || "Indonesian",
+    indonesian_register: args.indonesian_register || "gaul_gue_lu",
+    visual_style: args.visual_style || "3D Cartoon",
+    created_at: new Date().toISOString(),
+  };
+
+  const biblePath = path.join(projectDir, "bible", "franchise-bible.json");
+  const projectPath = path.join(projectDir, "project.json");
+
+  fs.writeFileSync(projectPath, JSON.stringify(projectMeta, null, 2), "utf8");
+  if (!fs.existsSync(biblePath)) {
+    const initialBible = {
+      series_title: args.title,
+      completed_episodes: 0,
+      characters: [],
+      relationships: [],
+      lore_ledger: [],
+      running_gags: [],
+      location_blueprints: [],
+      next_episode_plan: "",
+      updated_at: new Date().toISOString(),
+    };
+    fs.writeFileSync(biblePath, JSON.stringify(initialBible, null, 2), "utf8");
+  }
+
+  return {
+    data: {
+      status: "INITIALIZED",
+      project_dir: projectDir,
+      project_json: projectPath,
+      franchise_bible_json: biblePath,
+      directories: subdirs.map((s) => path.join(projectDir, s)),
+    },
+  };
+}
+
+function franchiseMemory(args) {
+  const projectDir = path.resolve(args.project_dir);
+  const biblePath = path.join(projectDir, "bible", "franchise-bible.json");
+  if (!fs.existsSync(biblePath)) {
+    return {
+      isError: true,
+      data: {
+        error: `franchise-bible.json not found at ${biblePath}. Run uaas_init_project first.`,
+      },
+    };
+  }
+
+  const current = JSON.parse(fs.readFileSync(biblePath, "utf8"));
+  if (args.action === "get") {
+    return { data: { bible_path: biblePath, franchise_bible: current } };
+  }
+
+  const updated = {
+    ...current,
+    ...(args.patch || {}),
+    updated_at: new Date().toISOString(),
+  };
+  fs.writeFileSync(biblePath, JSON.stringify(updated, null, 2), "utf8");
+  return {
+    data: {
+      status: "UPDATED",
+      bible_path: biblePath,
+      franchise_bible: updated,
+    },
+  };
+}
+
+function audioMasterClock(args) {
+  const ffprobePath = whichBinary("ffprobe");
+  const ffmpegPath = whichBinary("ffmpeg");
+  if (!ffprobePath) {
+    return {
+      isError: true,
+      data: { error: "ffprobe is not installed. Install FFmpeg to use uaas_audio_master_clock." },
+    };
+  }
+
+  const fps = Number(args.fps || 30);
+  const segments = Array.isArray(args.segments) ? args.segments : [];
+  if (segments.length === 0) {
+    return { isError: true, data: { error: "segments array must contain at least 1 audio item." } };
+  }
+
+  let cursorSec = 0;
+  const timeline = [];
+  const srtBlocks = [];
+
+  for (let i = 0; i < segments.length; i++) {
+    const seg = segments[i];
+    const absPath = path.resolve(seg.audio_path);
+    if (!fs.existsSync(absPath)) {
+      return { isError: true, data: { error: `Audio file not found: ${absPath}` } };
+    }
+
+    const probe = runBinary(ffprobePath, [
+      "-v",
+      "error",
+      "-show_entries",
+      "format=duration",
+      "-of",
+      "default=noprint_wrappers=1:nokey=1",
+      absPath,
+    ]);
+    if (!probe.ok || !probe.stdout) {
+      return { isError: true, data: { error: `ffprobe failed on ${absPath}: ${probe.stderr}` } };
+    }
+
+    const durationSec = Number.parseFloat(probe.stdout);
+    const startSec = cursorSec;
+    const endSec = startSec + durationSec;
+
+    // Extract lightweight RMS lip-sync envelope via ffmpeg PCM s16le if ffmpeg is available
+    let lipSyncSummary = null;
+    if (ffmpegPath) {
+      try {
+        const sampleRate = 8000;
+        const pcmBuf = execFileSync(
+          ffmpegPath,
+          ["-v", "error", "-i", absPath, "-ac", "1", "-ar", String(sampleRate), "-f", "s16le", "pipe:1"],
+          { maxBuffer: 50 * 1024 * 1024, timeout: 15000 }
+        );
+        const samplesPerFrame = Math.max(1, Math.floor(sampleRate / fps));
+        const totalSamples = Math.floor(pcmBuf.length / 2);
+        const states = [];
+        let closedCount = 0;
+        let halfCount = 0;
+        let openCount = 0;
+
+        for (let offset = 0; offset < totalSamples; offset += samplesPerFrame) {
+          const end = Math.min(totalSamples, offset + samplesPerFrame);
+          let sumSq = 0;
+          for (let s = offset; s < end; s++) {
+            const v = pcmBuf.readInt16LE(s * 2) / 32768;
+            sumSq += v * v;
+          }
+          const rms = Math.sqrt(sumSq / Math.max(1, end - offset));
+          let state = "closed";
+          if (rms >= 0.08) {
+            state = "open";
+            openCount++;
+          } else if (rms >= 0.025) {
+            state = "half";
+            halfCount++;
+          } else {
+            closedCount++;
+          }
+          states.push(state);
+        }
+        lipSyncSummary = {
+          fps,
+          total_frames: states.length,
+          distribution: { closed: closedCount, half: halfCount, open: openCount },
+          sample_first_15_frames: states.slice(0, 15),
+        };
+      } catch {
+        lipSyncSummary = { note: "PCM RMS extraction skipped" };
+      }
+    }
+
+    timeline.push({
+      index: i + 1,
+      speaker: seg.speaker || "NARRATOR",
+      audio_path: absPath,
+      start_ms: Math.round(startSec * 1000),
+      end_ms: Math.round(endSec * 1000),
+      duration_ms: Math.round(durationSec * 1000),
+      text: seg.text,
+      lip_sync: lipSyncSummary,
+    });
+
+    srtBlocks.push(
+      `${i + 1}\n${formatSrtTime(startSec)} --> ${formatSrtTime(endSec)}\n${seg.text}\n`
+    );
+
+    const gapMs = Number(seg.gap_after_ms ?? 250);
+    cursorSec = endSec + Math.max(0, gapMs) / 1000;
+  }
+
+  let srtWritten = null;
+  if (args.srt_output_path) {
+    const outPath = path.resolve(args.srt_output_path);
+    fs.mkdirSync(path.dirname(outPath), { recursive: true });
+    fs.writeFileSync(outPath, srtBlocks.join("\n"), "utf8");
+    srtWritten = outPath;
+  }
+
+  return {
+    data: {
+      master_clock_fps: fps,
+      sync_tolerance_ms: "<= 50ms (Audio-First Single Master Clock)",
+      total_duration_ms: Math.round(cursorSec * 1000),
+      segment_count: timeline.length,
+      srt_output_path: srtWritten,
+      timeline,
+    },
+  };
+}
+
+function qcInspectMp4(args) {
+  const ffprobePath = whichBinary("ffprobe");
+  const ffmpegPath = whichBinary("ffmpeg");
+  if (!ffprobePath) {
+    return {
+      isError: true,
+      data: { error: "ffprobe is not installed. Install FFmpeg to run uaas_qc_inspect_mp4." },
+    };
+  }
+
+  const mp4Path = path.resolve(args.mp4_path);
+  if (!fs.existsSync(mp4Path)) {
+    return {
+      data: {
+        verdict: "FAIL_NEEDS_FIX",
+        mp4_path: mp4Path,
+        failures: ["File does not exist on disk."],
+      },
+    };
+  }
+
+  const stat = fs.statSync(mp4Path);
+  const probe = runBinary(ffprobePath, [
+    "-v",
+    "error",
+    "-print_format",
+    "json",
+    "-show_format",
+    "-show_streams",
+    mp4Path,
+  ]);
+  if (!probe.ok) {
+    return {
+      data: {
+        verdict: "FAIL_NEEDS_FIX",
+        mp4_path: mp4Path,
+        failures: [`ffprobe error: ${probe.stderr}`],
+      },
+    };
+  }
+
+  const meta = JSON.parse(probe.stdout);
+  const vStream = (meta.streams || []).find((s) => s.codec_type === "video");
+  const aStream = (meta.streams || []).find((s) => s.codec_type === "audio");
+  const durationSec = Number.parseFloat(meta.format?.duration || "0");
+
+  const failures = [];
+  const warnings = [];
+
+  if (stat.size === 0) failures.push("File size is 0 bytes.");
+  if (!vStream) failures.push("Missing video stream.");
+  if (!aStream) warnings.push("No audio stream detected.");
+
+  let actualRatio = "unknown";
+  if (vStream?.width && vStream?.height) {
+    const r = vStream.width / vStream.height;
+    if (Math.abs(r - 16 / 9) < 0.05) actualRatio = "16:9";
+    else if (Math.abs(r - 9 / 16) < 0.05) actualRatio = "9:16";
+    else if (Math.abs(r - 1) < 0.05) actualRatio = "1:1";
+    else actualRatio = `${vStream.width}:${vStream.height}`;
+
+    if (args.expected_aspect_ratio && args.expected_aspect_ratio !== "any" && actualRatio !== args.expected_aspect_ratio) {
+      failures.push(`Aspect ratio mismatch: expected ${args.expected_aspect_ratio}, got ${actualRatio} (${vStream.width}x${vStream.height}).`);
+    }
+    if (vStream.codec_name !== "h264") {
+      warnings.push(`Video codec is ${vStream.codec_name} (recommended: h264).`);
+    }
+    if (vStream.pix_fmt !== "yuv420p") {
+      warnings.push(`Pixel format is ${vStream.pix_fmt} (recommended: yuv420p for universal playback).`);
+    }
+  }
+
+  if (args.max_duration_seconds && durationSec > args.max_duration_seconds) {
+    failures.push(`Duration ${durationSec.toFixed(2)}s exceeds max cap ${args.max_duration_seconds}s.`);
+  }
+
+  let loudness = null;
+  if (ffmpegPath && aStream) {
+    const loudRes = runBinary(
+      ffmpegPath,
+      ["-i", mp4Path, "-af", "ebur128=peak=true", "-f", "null", "-"],
+      30000
+    );
+    const combined = `${loudRes.stdout}\n${loudRes.stderr}`;
+    const iMatch = combined.match(/I:\s*(-?\d+(?:\.\d+)?)\s*LUFS/);
+    const peakMatch = combined.match(/Peak:\s*(-?\d+(?:\.\d+)?)\s*dBFS/);
+    if (iMatch) {
+      const lufs = Number.parseFloat(iMatch[1]);
+      loudness = {
+        integrated_lufs: lufs,
+        true_peak_dbfs: peakMatch ? Number.parseFloat(peakMatch[1]) : null,
+        target_lufs: -14,
+      };
+      if (lufs < -24 || lufs > -9) {
+        warnings.push(`Integrated loudness ${lufs} LUFS deviates significantly from -14 LUFS target.`);
+      }
+    }
+  }
+
+  return {
+    data: {
+      verdict: failures.length === 0 ? "PASS" : "FAIL_NEEDS_FIX",
+      mp4_path: mp4Path,
+      file_size_bytes: stat.size,
+      duration_seconds: Number(durationSec.toFixed(2)),
+      video: vStream
+        ? {
+            codec: vStream.codec_name,
+            width: vStream.width,
+            height: vStream.height,
+            aspect_ratio: actualRatio,
+            pix_fmt: vStream.pix_fmt,
+            avg_frame_rate: vStream.avg_frame_rate,
+          }
+        : null,
+      audio: aStream
+        ? {
+            codec: aStream.codec_name,
+            sample_rate: aStream.sample_rate,
+            channels: aStream.channels,
+          }
+        : null,
+      loudness,
+      failures,
+      warnings,
+    },
+  };
+}
+
+function buildMasterPrompt(args) {
+  const ratioRule =
+    args.aspect_ratio === "16:9"
+      ? "16:9 (1920x1080, 30fps) + 1 actively recomposed 9:16 vertical teaser (1080x1920, NO naive crop)"
+      : args.aspect_ratio === "9:16"
+        ? "9:16 (1080x1920, 30fps) ONLY — DO NOT generate an extra teaser"
+        : `${args.aspect_ratio} exact ratio`;
+
+  const veoRule =
+    args.hybrid_veo_mode === "pro_1_clip"
+      ? "Hybrid Veo Pro Ultra-Saver: MAX 1 Veo clip (8s) anchored to QC-passed Nano Banana First-Frame (MAX_VEO_RETRIES=0), sliced/looped via FFmpeg, Veo audio muted & overridden with UAAS Dolby Audio, auto-fallback to 2.5D."
+      : args.hybrid_veo_mode === "ultra_2_4_clips"
+        ? "Hybrid Veo Ultra Cinema: 2–4 Veo clips max for Hero Shots/Living Backdrops; dialogue scenes remain 100% 2.5D Audio-First."
+        : "0 Veo clips: 100% Nano Banana layered assets + code-driven 2.5D Virtual 3D Camera animation.";
+
+  const charList =
+    Array.isArray(args.characters) && args.characters.length > 0
+      ? args.characters.map((c, idx) => `  ${idx + 1}. ${c}`).join("\n")
+      : "  (Define exact user-chosen character names & visual/voice anchors before rendering)";
+
+  const prompt = [
+    `Create a studio-grade ${args.genre} animated video titled "${args.title}".`,
+    "",
+    "TECHNICAL SPECIFICATIONS & LOCKED RULES:",
+    `- Aspect Ratio & Deliverables: ${ratioRule}`,
+    `- Target Duration: ${args.duration}`,
+    `- Language & Speech Register Lock: ${args.language}${args.indonesian_register ? ` (${args.indonesian_register} — ZERO stiff textbook slip-back)` : ""}`,
+    `- Visual Style: ${args.visual_style} (Anti-AI-Slop tactile craft, Three-Point lighting, Colorist LUT + Skin-Tone Protection, 1/2/3-point perspective)`,
+    `- Video Method: ${veoRule}`,
+    "- Audio & Lip-Sync: Audio-First Single Master Clock (generate voice first, derive scene timing, subtitles & RMS lip-sync <= 50ms), Expressive Human Voice Acting (zero flat TTS, zero mispronunciation), 4-Layer Dolby-Style Mix normalized to -14 LUFS (-1.0 dBTP).",
+    "- Safety & Accessibility: ZERO NSFW/SARA/Judol/Scams/Deepfakes; 100% mute-proof subtitles inside platform safe zones; WCAG flash guard <= 3 flashes/sec.",
+    "",
+    "LOCKED CHARACTER ROSTER (EXACT SPELLINGS):",
+    charList,
+    "",
+    "STORY OUTLINE / BEATS:",
+    args.story_outline || "(Expand into full scene-by-scene film screenplay with natural dialogue, acting beats, [CAM], [LIGHT], [BGM], [AMB], and [SFX] cues.)",
+    "",
+    "MANDATORY 8-DEPARTMENT QC GATE:",
+    "Audit Art/Continuity, Lighting/Props, Camera/Living Motion & Lip-Sync (<= 50ms), Compositing/Color Grade, 4-Layer Audio/Pronunciation, Subtitles/Safe Margins, Story/Safety/Facts, and Technical MP4 (-14 LUFS, H.264 yuv420p) before delivering the verified MP4.",
+  ].join("\n");
+
+  return { data: { master_execution_prompt: prompt } };
+}

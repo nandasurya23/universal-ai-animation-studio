@@ -1,0 +1,42 @@
+{
+  "name": "uaas-mcp",
+  "version": "8.3.0",
+  "description": "Universal AI Animation Studio (UAAS) MCP Server for Antigravity, Claude Desktop, Claude Code, and OpenAI Codex CLI — 41 studio specifications, Franchise IP Memory, Audio-First Lip-Sync Master Clock, and FFmpeg/ffprobe MP4 QC Gate.",
+  "type": "module",
+  "license": "SEE LICENSE IN LICENSE",
+  "author": "nandasurya23",
+  "homepage": "https://github.com/nandasurya23/universal-ai-animation-studio#readme",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/nandasurya23/universal-ai-animation-studio.git"
+  },
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "ai-animation",
+    "antigravity",
+    "claude",
+    "codex",
+    "uaas",
+    "video-production",
+    "ffmpeg"
+  ],
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "bin": {
+    "uaas-mcp": "./mcp-server/bin/uaas-mcp.js"
+  },
+  "files": [
+    "mcp-server/bin/",
+    "mcp-server/src/",
+    "shared/",
+    "LICENSE",
+    "README.md"
+  ],
+  "scripts": {
+    "start": "node ./mcp-server/bin/uaas-mcp.js",
+    "test:mcp": "node ./mcp-server/test/smoke.test.mjs",
+    "validate": "python3 ./validation/validate_uaas.py"
+  }
+}

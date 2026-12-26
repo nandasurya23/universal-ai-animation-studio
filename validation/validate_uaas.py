@@ -102,6 +102,7 @@ EXPECTED_DOCS = [
     "docs/architecture.md",
     "docs/gemini-compatibility.md",
     "docs/antigravity-setup.md",
+    "docs/mcp-setup.md",
     "docs/production-workflow.md",
     "docs/limitations.md",
 ]
@@ -434,6 +435,15 @@ def main() -> int:
     )
 
     # 6. Validate Documentation Existence & Links
+    mcp_ok = (
+        (ROOT / "package.json").exists()
+        and (ROOT / "mcp-server" / "bin" / "uaas-mcp.js").exists()
+        and (ROOT / "mcp-server" / "src" / "server.js").exists()
+        and (ROOT / "mcp-server" / "src" / "tools.js").exists()
+        and (ROOT / "mcp-server" / "test" / "smoke.test.mjs").exists()
+    )
+    record("UAAS MCP Server Package (Antigravity, Claude, Codex)", mcp_ok, "Verified package.json + mcp-server/ CLI, server, tools & smoke test")
+
     for doc in EXPECTED_DOCS:
         d_path = ROOT / doc
         record(f"Documentation Exists ({doc})", d_path.exists(), doc)

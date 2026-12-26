@@ -1,0 +1,166 @@
+/**
+ * End-to-end stdio JSON-RPC 2.0 smoke test for uaas-mcp.
+ * Spawns mcp-server/bin/uaas-mcp.js and exercises all core MCP methods and tools.
+ */
+
+import assert from "node:assert/strict";
+import { execFileSync, spawn } from "node:child_process";
+import fs from "node:fs";
+import os from "node:os";
+import path from "node:path";
+import readline from "node:readline";
+import { fileURLToPath } from "node:url";
+
+const __filename = fileURLToPath(import.meta.url);
+const __dirname = path.dirname(__filename);
+const REPO_ROOT = path.resolve(__dirname, "..", "..");
+const BIN_PATH = path.join(REPO_ROOT, "mcp-server", "bin", "uaas-mcp.js");
+
+const child = spawn(process.execPath, [BIN_PATH], {
+  stdio: ["pipe", "pipe", "pipe"],
+});
+
+const rl = readline.createInterface({ input: child.stdout });
+const pending = new Map();
+let nextId = 1;
+
+rl.on("line", (line) => {
+  const msg = JSON.parse(line);
+  if (msg.id && pending.has(msg.id)) {
+    const { resolve } = pending.get(msg.id);
+    pending.delete(msg.id);
+    resolve(msg);
+  }
+});
+
+function rpc(method, params = {}) {
+  const id = nextId++;
+  return new Promise((resolve, reject) => {
+    const timer = setTimeout(() => reject(new Error(`Timeout waiting for ${method}`)), 15000);
+    pending.set(id, {
+      resolve: (msg) => {
+        clearTimeout(timer);
+        resolve(msg);
+      },
+    });
+    child.stdin.write(`${JSON.stringify({ jsonrpc: "2.0", id, method, params })}\n`);
+  });
+}
+
+const tmpDir = fs.mkdtempSync(path.join(os.tmpdir(), "uaas-mcp-test-"));
+
+try {
+  // 1. initialize
+  const initRes = await rpc("initialize", { protocolVersion: "2024-11-05" });
+  assert.equal(initRes.result.serverInfo.name, "uaas-mcp");
+  assert.ok(initRes.result.capabilities.tools);
+  assert.ok(initRes.result.capabilities.resources);
+  assert.ok(initRes.result.capabilities.prompts);
+
+  // 2. tools/list
+  const toolsRes = await rpc("tools/list");
+  assert.equal(toolsRes.result.tools.length, 8);
+
+  // 3. resources/list (41 specs + 11 templates = 52)
+  const resourcesRes = await rpc("resources/list");
+  assert.equal(resourcesRes.result.resources.length, 52);
+
+  // 4. prompts/list
+  const promptsRes = await rpc("prompts/list");
+  assert.equal(promptsRes.result.prompts.length, 3);
+
+  // 5. uaas_check_capabilities
+  const capRes = await rpc("tools/call", { name: "uaas_check_capabilities", arguments: {} });
+  const capData = JSON.parse(capRes.result.content[0].text);
+  assert.equal(capData.specs_bundled, 41);
+  assert.equal(capData.templates_bundled, 11);
+
+  // 6. uaas_select_engines (Indonesian Gaul Gue-Lu + Pro Hybrid Veo)
+  const selRes = await rpc("tools/call", {
+    name: "uaas_select_engines",
+    arguments: {
+      genre: "comedy",
+      visual_style: "3d_cartoon",
+      format: "short_form",
+      aspect_ratio: "16:9",
+      language: "Indonesian",
+      indonesian_register: "gaul_gue_lu",
+      multi_character: true,
+      hybrid_veo_tier: "pro_ultra_saver_1_clip",
+    },
+  });
+  const selData = JSON.parse(selRes.result.content[0].text);
+  assert.ok(selData.selected_specs.includes("31-multi-character-blocking-and-interaction-engine.md"));
+  assert.ok(selData.selected_specs.includes("41-hybrid-veo-cinema-and-quota-smart-video-engine.md"));
+  assert.ok(selData.speech_register_lock.includes("gue/gua"));
+
+  // 7. uaas_init_project & uaas_franchise_memory
+  const projDir = path.join(tmpDir, "demo-series");
+  const initProjRes = await rpc("tools/call", {
+    name: "uaas_init_project",
+    arguments: { project_dir: projDir, title: "Drama Dev Ep 1", genre: "comedy" },
+  });
+  assert.equal(JSON.parse(initProjRes.result.content[0].text).status, "INITIALIZED");
+
+  const memUpdate = await rpc("tools/call", {
+    name: "uaas_franchise_memory",
+    arguments: {
+      project_dir: projDir,
+      action: "update",
+      patch: { completed_episodes: 1, characters: ["Rio (Junior Full AI)"] },
+    },
+  });
+  assert.equal(JSON.parse(memUpdate.result.content[0].text).franchise_bible.completed_episodes, 1);
+
+  // 8. Real FFmpeg Audio Master Clock & MP4 QC test (if ffmpeg is installed)
+  if (capData.capability_matrix.video_assembly_ffmpeg.status === "Available Now") {
+    const wavPath = path.join(tmpDir, "line1.wav");
+    const srtPath = path.join(tmpDir, "out.srt");
+    const mp4Path = path.join(tmpDir, "sample_16x9.mp4");
+
+    execFileSync("ffmpeg", [
+      "-v", "error", "-y",
+      "-f", "lavfi", "-i", "sine=frequency=440:duration=1.2",
+      wavPath,
+    ]);
+
+    const clockRes = await rpc("tools/call", {
+      name: "uaas_audio_master_clock",
+      arguments: {
+        segments: [{ audio_path: wavPath, speaker: "Rio", text: "Buset, kelar 5 detik doang bro!" }],
+        fps: 30,
+        srt_output_path: srtPath,
+      },
+    });
+    const clockData = JSON.parse(clockRes.result.content[0].text);
+    assert.equal(clockData.segment_count, 1);
+    assert.ok(fs.existsSync(srtPath));
+    assert.ok(clockData.timeline[0].lip_sync.total_frames >= 30);
+
+    execFileSync("ffmpeg", [
+      "-v", "error", "-y",
+      "-f", "lavfi", "-i", "color=c=navy:s=1920x1080:d=1.2:r=30",
+      "-i", wavPath,
+      "-c:v", "libx264", "-pix_fmt", "yuv420p", "-c:a", "aac", "-ar", "48000",
+      "-shortest", mp4Path,
+    ]);
+
+    const qcRes = await rpc("tools/call", {
+      name: "uaas_qc_inspect_mp4",
+      arguments: {
+        mp4_path: mp4Path,
+        expected_aspect_ratio: "16:9",
+        max_duration_seconds: 10,
+      },
+    });
+    const qcData = JSON.parse(qcRes.result.content[0].text);
+    assert.equal(qcData.verdict, "PASS");
+    assert.equal(qcData.video.aspect_ratio, "16:9");
+  }
+
+  console.log("UAAS MCP Smoke Test: PASS (all protocol, tool, resource, prompt, audio-clock & MP4 QC checks passed)");
+} finally {
+  child.stdin.end();
+  child.kill();
+  fs.rmSync(tmpDir, { recursive: true, force: true });
+}
