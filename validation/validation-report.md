@@ -1,6 +1,6 @@
 # UAAS Validation Report
 
-- **Generated:** 2026-12-26 15:23:56 UTC
+- **Generated:** 2026-12-26 15:26:58 UTC
 - **Overall Status:** `PASS`
 - **Total Checks:** 101 (`101` passed, `0` failed)
 
@@ -42,7 +42,7 @@
 | Skill Sections (publishing-studio) | `PASS` | All 8 required sections present |
 | Skill Shared Refs (publishing-studio) | `PASS` | Verified 7 shared refs |
 | Gemini Edition Root SKILL.md | `PASS` | dist/gemini/uaas/SKILL.md |
-| Gemini Frontmatter | `PASS` | name='uaas', description_len=904 |
+| Gemini Frontmatter | `PASS` | name='uaas', description_len=946 |
 | Gemini SKILL.md Links | `PASS` | All 56 relative links resolve |
 | Gemini v8.0 Complete 40-Spec Killer Studio (10 New Killer Engines + Full Antigravity Sync) | `PASS` | Verified v8.0 Complete 40-Spec Studio across Gemini Edition & Antigravity Edition |
 | Gemini Script-Free Check | `PASS` | Zero scripts or executable files found in dist/gemini/uaas/ |

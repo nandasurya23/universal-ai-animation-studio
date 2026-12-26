@@ -43,7 +43,7 @@ Write every scene in clean, film-proper screenplay format inside the Master Exec
 ## 5. Four-Track Script Text Precision (Zero Overlap, Zero Clutter)
 
 Separate and craft all four text types intentionally:
-1. **Spoken Dialogue:** Short, rhythmic, conversational, easy to speak aloud in one natural breath.
+1. **Spoken Dialogue:** Short, rhythmic, conversational, easy to speak aloud in one natural breath. Strictly obey the locked **Speech Register** — for Indonesian `Gue–Lu / Gaul` projects, write authentic everyday slang (*gue/gua, lu/lo, nih, sih, dong, woi, buset, gaskeun, ngakak, parah, relate banget*) and NEVER slip back into stiff *"aku/kamu"* or textbook *"Anda"* (unless a specific character is intentionally formal in a Dynamic Register cast).
 2. **Voice-Over Narration:** Complements and deepens the visuals — **never** redundantly narrates what the viewer can already plainly see.
 3. **On-Screen Kinetic Text / Title Cards:** Ultra-concise **3–5 punchy keywords max** per card (never paragraphs on screen).
 4. **Subtitles / Captions:** Exact match to spoken words, zero typos, strict `42` chars/line (`16:9`) or `28` chars/line (`9:16`) safe-zone compliance.

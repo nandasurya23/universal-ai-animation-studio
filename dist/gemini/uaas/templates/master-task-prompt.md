@@ -1,4 +1,4 @@
-# Master Execution Prompt Template v8.0 (Complete 40-Spec Killer Studio: Blocking + Acting + Retention + Global Dubbing + Plot-Twist + Sakuga + Mixed-Media + Franchise IP + Musicality + Accessibility + 8-Dept QC)
+# Master Execution Prompt Template v8.1 (Complete 40-Spec Killer Studio + Indonesian Gaul/Gue-Lu Natural Register Lock)
 
 > **Instructions for UAAS in Tab Chat:**  
 > 1. Write the entire generated prompt in the **natural language of the target video** (Bahasa Indonesia, English, other language, or clearly tagged Bilingual).  
@@ -20,8 +20,8 @@ TECHNICAL SPECIFICATIONS & MANDATORY RULES:
   - [If 16:9: Also produce 1 companion 9:16 vertical teaser MP4 (1080x1920) actively recomposed for vertical viewing — NEVER a naive center-crop.]
   - [If 9:16: Produce ONLY the 9:16 main video MP4 — do NOT create an extra teaser. Optional: make ending seamlessly loopable back to 0:00 if requested.]
 - Duration & Age-Tiered Pacing Budget: [exact target duration & max cap] (calibrated to audience: Kids ~100–115 wpm / Teens-Social ~135–145 wpm / Adults-Pro ~125–135 wpm, with natural 0.3–0.8s reaction holds; [Optional: Dynamic Music-Beat Sync on cuts & pop-ups]).
-- Language, Cultural Localization & Subtitle Style:
-  - Spoken Audio (Narration & Dialogue): [exact language + natural cultural idioms/register — never stiff literal translation].
+- Language, Speech Register, Cultural Localization & Subtitle Style:
+  - Spoken Audio (Narration & Dialogue): [exact language + LOCKED SPEECH REGISTER — e.g., Bahasa Indonesia Gaul/Tongkrongan (`gue/gua – lu/lo`, partikel natural `sih/deh/dong/tuh/kan/woi`, bahasa gaul santai seperti `gaskeun/buset/parah/ngakak/santuy/relate banget` yang tetap bersih tanpa kata kasar/SARA) OR Santai Akrab (`aku–kamu`) OR Semi-Formal OR Formal OR Campur Natural per Karakter (teman pakai `gue–lu`, atasan/senior pakai `Mbak/Mas/Saya`). ZERO slip-back to stiff textbook phrasing.]
   - Subtitles & On-Screen Text: [exact language — same as audio or bilingual; Kinetic Style Preset: Viral Karaoke Highlight / Cinema Clean / Comic Speech Bubble / Edu Lower-Third; max ~42 chars/line for 16:9 or max ~28 chars/line for 9:16; strict safe margins; Optional: 2–3s Visual Flashcards for key educational terms].
 - Cinema Sound Engineer 4-Layer Audio, Expressive Human Voice Acting & Dolby-Style Mix:
   1. Layer 1 — Expressive Human Voice Acting, Emotion & Zero Mispronunciation: [Narration + distinct locked vocal fingerprints per character. Perform like real dubbing actors — genuine crying/sobbing/voice-break, 3-level anger scaling, 4-type natural laughter & smiling voice, fear/panic/airy whispers/sharp gasps, sighs/fatigue, natural speech imperfections/interruptions, physical-action vocal effort, mid-sentence emotional shifts, and explicit pronunciation cues (ZERO misread words, ZERO flat TTS). Match acoustic space/reverb per location + warm analog vocal saturation.]

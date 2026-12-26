@@ -91,6 +91,17 @@ During educational or foreign-language videos, whenever a key or difficult term 
 When translating or adapting a project across languages (e.g., Indonesian ↔ English, Japanese, Korean, Spanish):
 - Adapt idioms, humor, social honorifics, and cultural references naturally so jokes and emotional beats land authentically in the target culture.
 
+### 10A. Indonesian Natural Speech Register & Slang Engine (Anti-Kaku / `Gue–Lu` Ready)
+
+NEVER default to stiff textbook Indonesian (*"Apakah Anda baik-baik saja?"*) or force *"aku–kamu"* when the user wants casual or slang Indonesian. Offer and strictly lock ONE of these 5 registers in Tab Chat (Q1):
+1. **Gaul / Tongkrongan (`Gue–Lu` / `Gua–Lo` / Gen-Z & Urban Santai):** Authentic everyday Indonesian slang & street/office-buddy cadence — natural pronouns (*gue/gua, lu/lo*), expressive spoken particles (*sih, deh, dong, tuh, kan, lho, kok, banget, mah, ya udah, woi*), and clean relatable slang (*gaskeun, santuy, buset, parah, ngakak, kocak, relate banget, auto panik, nge-blank, spill, red flag, sok asik, gabut, mager, canggung parah*). **Zero** harsh/vulgar profanity or SARA; keep it punchy, funny, and platform-safe.
+2. **Santai Akrab (`Aku–Kamu` Kasual):** Warm, natural everyday conversational Indonesian (great for lifestyle, family, romantic comedy, general storytelling).
+3. **Semi-Formal / Profesional Santai (`Saya–Kamu` / `Kita`):** Clear, friendly, authoritative yet approachable (ideal for education, tech/business explainers, UMKM ads).
+4. **Formal / Baku / Sejarah (`Saya–Anda` / Narasi Dokumenter):** Dignified, clean Indonesian for historical documentaries, formal presentations, or serious civic explainers.
+5. **Campur Natural per Karakter (Dynamic Social Register):** Mirrors real Indonesian social dynamics — e.g., close friends/peers/Gen-Z use **`gue–lu` + bahasa gaul**, while speaking to a boss/Tech Lead/elder uses **`saya–Mbak/Mas/Pak/Bu`** (plus optional light respectful regional flavor like *Jawa/Sunda/Betawi* if requested, strictly zero SARA).
+
+**Strict Anti-Slip Lock:** Once `Gue–Lu / Gaul` is selected, **ZERO** dialogue or narrator lines may accidentally slip back into stiff *"aku–kamu"* or textbook *"Anda"* unless explicitly scripted for a formal character. Also match the user's own chat vibe in Tab Chat naturally (if the user chats in `gue–lu`, respond relaxed & friendly, never stiff).
+
 ---
 
 ## 11. Interactive Audience Poll / "Choose Episode 2" Ending

@@ -4,6 +4,13 @@ All notable changes to **Universal AI Animation Studio (UAAS)** are documented i
 
 The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/) and Semantic Versioning.
 
+## [8.1.0] - 2026-12-26
+
+### Added (UAAS v8.1 — Indonesian Natural Slang & Speech Register Engine: `Gue–Lu` / Gaul Ready)
+- **Indonesian Speech Register System** (`11-v4-audience-localization-and-fact-check.md`, `15-master-screenwriting-and-story-engine.md`, `master-task-prompt.md`, `SKILL.md`):
+  - Eliminates stiff textbook Indonesian and forced *"aku–kamu"* defaults by introducing 5 locked Indonesian registers in Tab Chat Q1: **Gaul / Tongkrongan (`Gue–Lu` / `Gua–Lo` + natural spoken particles & clean slang)**, **Santai Akrab (`Aku–Kamu`)**, **Semi-Formal**, **Formal/Dokumenter**, and **Campur Natural per Karakter** (e.g., peers use `gue–lu`, boss/elders use `Mbak/Mas/Saya`).
+  - Adds a **Strict Anti-Slip Lock** preventing dialogue or narration from reverting to stiff Indonesian, and mirrors the user's natural chat vibe during Tab Chat discovery while keeping slang clean and platform-safe (zero vulgar profanity/SARA).
+
 ## [8.0.0] - 2026-12-26
 
 ### Added (UAAS v8.0 — 10 Killer Studio Engines, Complete 40-Spec Production Suite)
