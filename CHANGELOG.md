@@ -4,6 +4,15 @@ All notable changes to **Universal AI Animation Studio (UAAS)** are documented i
 
 The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/) and Semantic Versioning.
 
+## [5.0.0] - 2026-12-26
+
+### Added & Upgraded (Gemini Edition `@uaas` v5.0 — Master Living Animation & Fluidity Engine)
+- **Living Animation & Fluidity Engine Specification** (`shared/production-specification/18-living-animation-and-fluidity-engine.md` synced to `dist/gemini/uaas/references/`):
+  - **Organic Arcs & Spring-Damper Physics:** Eliminates rigid straight-line robotic body movement in favor of curved arcs and cushioned spring-damper settles.
+  - **Staggered / Offset Timing:** Enforces 2–5 frame hierarchical cascades (eyes lead → head +3f → shoulders +5f → hair/clothing/props settle last).
+  - **Asymmetric Micro-Life & Non-Looping Randomization:** Randomized 2.2–5.5s blink intervals (+ occasional double-blinks), emotion-driven breathing cadence, and subtle human micro-fidgets.
+  - **Smear Frames, Emotional Posture & Ghibli-Style Living World Ambience:** 1–2 smear/motion-trail frames on fast moves, full-body emotional posture/weight shifts, and subtle living environment motion (swaying curtains, curling steam, drifting dust/leaves).
+
 ## [4.9.0] - 2026-12-26
 
 ### Added & Upgraded (Gemini Edition `@uaas` v4.9 — Master 8-Department Zero-Defect QC Release Gate)

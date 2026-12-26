@@ -68,6 +68,7 @@ EXPECTED_SPECS = [
     "15-master-screenwriting-and-story-engine.md",
     "16-master-lighting-and-realistic-props-engine.md",
     "17-master-qc-and-zero-defect-gate.md",
+    "18-living-animation-and-fluidity-engine.md",
 ]
 
 EXPECTED_DOCS = [
@@ -264,6 +265,7 @@ def main() -> int:
             and "Eye-Trace" in g_content
             and "Three-Point Film Lighting" in g_content
             and "8-Department Zero-Defect QC Release Gate" in g_content
+            and "Master Living Animation & Fluidity Engine" in g_content
             and "NEVER" in g_content
             and (gemini_dir / "references" / "gemini-capability-guide.md").exists()
             and (gemini_dir / "references" / "08-director-animator-craft.md").exists()
@@ -276,12 +278,13 @@ def main() -> int:
             and (gemini_dir / "references" / "15-master-screenwriting-and-story-engine.md").exists()
             and (gemini_dir / "references" / "16-master-lighting-and-realistic-props-engine.md").exists()
             and (gemini_dir / "references" / "17-master-qc-and-zero-defect-gate.md").exists()
+            and (gemini_dir / "references" / "18-living-animation-and-fluidity-engine.md").exists()
             and (gemini_dir / "templates" / "master-task-prompt.md").exists()
         )
         record(
-            "Gemini v4.9 Complete Zero-Defect Film-Grade Studio",
+            "Gemini v5.0 Complete Living Animation & Zero-Defect Film Studio",
             honesty_ok,
-            "Verified v4.9 8-Department Zero-Defect QC Gate + all Film-Grade Engines (Screenplay, Lighting, Props, Camera, Art, Video, Audio & Safety)",
+            "Verified v5.0 Living Animation Engine, 8-Department Zero-Defect QC Gate + all Film-Grade Engines (Screenplay, Lighting, Props, Camera, Art, Video, Audio & Safety)",
         )
 
     # Check zero executable scripts in Gemini Edition
