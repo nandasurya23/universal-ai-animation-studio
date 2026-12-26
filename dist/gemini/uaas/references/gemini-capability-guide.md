@@ -1,6 +1,6 @@
-# Gemini Chat-to-Task Guide v8.2 (Complete 41-Spec Killer Animation Studio + Optional Hybrid Veo Ultra-Quota-Saver)
+# Gemini Chat-to-Task Guide v8.4 (Complete 42-Spec Studio: 100 Visual Styles + Live Progress Tracker 10%→100% + Hybrid Veo Ultra-Quota-Saver)
 
-This guide defines how **UAAS (`@uaas` v8.2)** operates natively inside **Gemini Apps** across **Tab Chat** and **Tab Task** — uniting all **41 studio specifications**, including optional **Hybrid Veo Cinema & Ultra-Quota-Saver Mode** for Gemini Pro/Ultra (`MAX 1 Veo clip/video` sliced into 3–4 shots, optical-flow stretch, seamless living backdrop loops, First-Frame Nano Banana anchor, `0` wasted retries, automatic fallback to 2.5D) while keeping **Gemini Free/Plus** 100% safe on zero-Veo Nano Banana 2.5D animation — 100% inside Gemini with zero third-party apps.
+This guide defines how **UAAS (`@uaas` v8.4)** operates natively inside **Gemini Apps** across **Tab Chat** and **Tab Task** — uniting all **42 studio specifications**, including **100 Distinct Visual Styles across 10 categories**, **Mandatory Live Progress Milestone Tracker (`10% → 100%`)** during Tab Task execution (zero raw code leak), optional **Hybrid Veo Cinema & Ultra-Quota-Saver Mode** for Gemini Pro/Ultra (`MAX 1 Veo clip/video`), and **Indonesian Gaul/Gue–Lu Natural Register** while keeping **Gemini Free/Plus** 100% safe on zero-Veo Nano Banana 2.5D animation — 100% inside Gemini with zero third-party apps.
 
 ---
 

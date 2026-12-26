@@ -321,7 +321,7 @@ function checkCapabilities() {
 
   return {
     data: {
-      uaas_version: "8.3.0",
+      uaas_version: "8.4.0",
       license: "CC BY-NC-ND 4.0 — Copyright (c) 2026 nandasurya23 (100% Free, Not For Sale)",
       specs_bundled: listSpecFiles().length,
       templates_bundled: listTemplateFiles().length,
@@ -398,6 +398,7 @@ function selectEngines(args) {
     "32-character-acting-micro-expression-and-mannerism-engine.md",
     "33-viral-retention-psychology-and-hook-engine.md",
     "40-accessibility-silent-scroll-and-clarity-engine.md",
+    "42-100-visual-styles-and-live-progress-tracker.md",
   ]);
 
   if (/ad|umkm|promo|edu|learn|course|tutorial|kuliah|sekolah/.test(genre)) {
@@ -875,6 +876,7 @@ function buildMasterPrompt(args) {
     `- Video Method: ${veoRule}`,
     "- Audio & Lip-Sync: Audio-First Single Master Clock (generate voice first, derive scene timing, subtitles & RMS lip-sync <= 50ms), Expressive Human Voice Acting (zero flat TTS, zero mispronunciation), 4-Layer Dolby-Style Mix normalized to -14 LUFS (-1.0 dBTP).",
     "- Safety & Accessibility: ZERO NSFW/SARA/Judol/Scams/Deepfakes; 100% mute-proof subtitles inside platform safe zones; WCAG flash guard <= 3 flashes/sec.",
+    "- Live Progress Tracker (MANDATORY): Display 1-line human-readable progress updates ([10%] Audio Clock -> [25%] Visual Assets -> [40%] 2.5D/3D Camera & Lip-Sync -> [55%] Stage-1 QC -> [75%] Parallel Render & Color Grade -> [88%] 4-Layer Audio & Subtitles -> [95%] Stage-2 QC -> [100%] Final MP4) with ZERO raw code leaks.",
     "",
     "LOCKED CHARACTER ROSTER (EXACT SPELLINGS):",
     charList,

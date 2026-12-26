@@ -1,4 +1,4 @@
-# Master Execution Prompt Template v8.2 (Complete 41-Spec Killer Studio + Optional Hybrid Veo Ultra-Quota-Saver + Indonesian Gaul/Gue-Lu Register)
+# Master Execution Prompt Template v8.4 (42-Spec Studio: 100 Visual Styles + Live Progress Tracker 10%→100% + Hybrid Veo + Indonesian Gaul Register)
 
 > **Instructions for UAAS in Tab Chat:**  
 > 1. Write the entire generated prompt in the **natural language of the target video** (Bahasa Indonesia, English, other language, or clearly tagged Bilingual).  
@@ -29,7 +29,16 @@ TECHNICAL SPECIFICATIONS & MANDATORY RULES:
   3. Layer 3 — Continuous Environmental Ambience & Room Tone (-26 to -32 dB): [Immersive location ambience + subtle room-tone bed eliminating dead air.]
   4. Layer 4 — 3D Binaural Spatial SFX, 3-Part Cinema Hits & Open-Source Audio (-6 to -3 dB):
      - [3D stereo-panned SFX & distance depth (low-pass + reverb tail when far → crisp dry when close), 3-part cinema impacts (Sub-Bass + Mid Punch + High Tail), grounded micro-foley, and CC0 open-source audio references (Freesound CC0, Pixabay, Mixkit, OpenGameArt) where available. Run automated zero-click/zero-pop (5ms crossfades) & zero-overlap scanner.]
-- ABSOLUTE PROHIBITIONS:
+- ABSOLUTE PROHIBITIONS & LIVE PROGRESS TRACKER (10% → 100%):
+  - **LIVE PROGRESS TRACKER (MANDATORY):** Throughout execution, display ONE concise, human-readable 1-line progress update (in the user's language, ZERO raw code or logs!) at each milestone so the user knows exactly what is running and how far along it is:
+    - `[10%] Stage 1/8 — Audio-First Master Clock (Voice, Dialogue & ms Timing)...`
+    - `[25%] Stage 2/8 — Layered Visual Assets (Characters, Expressions, Sets & Props)...`
+    - `[40%] Stage 3/8 — 2.5D Motion, Virtual 3D Camera, RMS Lip-Sync & Particles...`
+    - `[55%] Stage 4/8 — Stage-1 Pre-Render QC (Assets, Custom Names, Spelling & Safe Margins)...`
+    - `[75%] Stage 5/8 — Parallel Scene Render + Colorist LUT + VFX...`
+    - `[88%] Stage 6/8 — 4-Layer Dolby Audio Mix (-14 LUFS), BGM, SFX & Synced Subtitles...`
+    - `[95%] Stage 7/8 — Stage-2 Post-Render QC (0:00 → End Audit + Auto-Fix)...`
+    - `[100%] Stage 8/8 — Complete! Delivering Verified Final MP4 (+ 9:16 Teaser if 16:9).`
   1. [Default Free/Plus Mode: Do NOT use AI video generation models (such as Veo); use 100% Nano Banana layered assets + code-driven 2.5D/3D animation. / Optional Hybrid Veo Pro/Ultra Mode ONLY if user selected it: Use AT MOST 1 Veo clip (Pro Ultra-Saver) or 2–4 clips (Ultra) strictly for non-dialogue cinematic Hero Shots/Living Backdrops anchored to a QC-passed Nano Banana First-Frame (`MAX_VEO_RETRIES = 0`), slice 1 clip into 3–4 B-roll beats or `0.6x–0.75x` slow-mo/seamless loop via FFmpeg, mute Veo audio and override with UAAS Dolby audio, match color/grain seamlessly, and auto-fallback to 2.5D if Veo is unavailable or quota-limited.]
   2. Do NOT send raw code folders, raw scripts, project files, or code snippets to the user as the final output.
   3. Do NOT instruct the user to perform any manual steps or use any third-party external apps (no installing packages, no running scripts, no manual audio/video merging, no external rendering). Execute the entire pipeline — visual assets, animation, voice acting, music, SFX, full-scope automatic QC, and final MP4 rendering — 100% automatically end-to-end.

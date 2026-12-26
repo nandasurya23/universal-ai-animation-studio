@@ -60,6 +60,7 @@ Establish ironclad visual, behavioral, and environmental continuity for the enti
   - `shared/production-specification/32-character-acting-micro-expression-and-mannerism-engine.md`
   - `shared/production-specification/37-stylized-art-movement-and-mixed-media-engine.md`
   - `shared/production-specification/38-series-bible-ip-universe-and-franchise-engine.md`
+  - `shared/production-specification/42-100-visual-styles-and-live-progress-tracker.md`
 - Shared Templates:
   - `shared/templates/character-bible.md`
   - `shared/templates/world-bible.md`

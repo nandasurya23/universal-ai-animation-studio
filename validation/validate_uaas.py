@@ -92,6 +92,7 @@ EXPECTED_SPECS = [
     "39-original-musicality-jingle-rap-and-rhythm-engine.md",
     "40-accessibility-silent-scroll-and-clarity-engine.md",
     "41-hybrid-veo-cinema-and-quota-smart-video-engine.md",
+    "42-100-visual-styles-and-live-progress-tracker.md",
 ]
 
 EXPECTED_DOCS = [
@@ -313,6 +314,7 @@ def main() -> int:
             and "Original Musicality, Jingle, Rap & Rhythmic Storytelling Engine" in g_content
             and "Accessibility, Silent-Scroll & Multi-Device Clarity Engine" in g_content
             and "Hybrid Veo Cinema & Ultra-Quota-Saver AI Video Engine" in g_content
+            and "100 Visual Styles Library & Live Progress Tracker" in g_content
             and "NEVER" in g_content
             and (gemini_dir / "references" / "gemini-capability-guide.md").exists()
             and (gemini_dir / "references" / "08-director-animator-craft.md").exists()
@@ -349,12 +351,13 @@ def main() -> int:
             and (gemini_dir / "references" / "39-original-musicality-jingle-rap-and-rhythm-engine.md").exists()
             and (gemini_dir / "references" / "40-accessibility-silent-scroll-and-clarity-engine.md").exists()
             and (gemini_dir / "references" / "41-hybrid-veo-cinema-and-quota-smart-video-engine.md").exists()
+            and (gemini_dir / "references" / "42-100-visual-styles-and-live-progress-tracker.md").exists()
             and (gemini_dir / "templates" / "master-task-prompt.md").exists()
         )
         record(
-            "Gemini v8.2 Complete 41-Spec Studio (Hybrid Veo Ultra-Quota-Saver + Indonesian Gaul Register + 10 Killer Engines)",
+            "Gemini v8.4 Complete 42-Spec Studio (100 Visual Styles + Live Progress Tracker 10%->100% + Hybrid Veo + MCP)",
             honesty_ok,
-            "Verified v8.2 Complete 41-Spec Studio across Gemini Edition & Antigravity Edition",
+            "Verified v8.4 Complete 42-Spec Studio across Gemini Edition, Antigravity Edition & MCP Server",
         )
 
     # Check zero executable scripts in Gemini Edition

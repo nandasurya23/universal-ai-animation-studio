@@ -4,6 +4,13 @@ All notable changes to **Universal AI Animation Studio (UAAS)** are documented i
 
 The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/) and Semantic Versioning.
 
+## [8.4.0] - 2026-12-27
+
+### Added (100 Distinct Visual Styles Library + Live Tab-Task Progress Tracker `10% → 100%`)
+- **100 Visual Styles Library & Live Progress Tracker** (`42-100-visual-styles-and-live-progress-tracker.md`, synced across Gemini Edition `uaas.zip`, Antigravity Skills, and `uaas-mcp` v8.4.0):
+  - **100 Distinct Visual Styles** organized cleanly into **10 intuitive categories × 10 styles** (3D/CGI, Anime/Manga, 2D/Comic/Pop Art, Painterly/Fine Art, Paper/Craft/Stop-Motion, Whiteboard/Infographic, Retro/Pixel/Gaming, Noir/Horror/Dark Cinema, Sci-Fi/Abstract, and Cultural/Nusantara/Hybrid Mixed-Media) — loaded on-demand to keep Tab Chat token-efficient.
+  - **Mandatory Live Progress Milestone Tracker (`10% → 100%`):** Embeds an 8-milestone single-line human-readable progress tracker (`[10%]` Audio Clock → `[25%]` Layered Assets → `[40%]` 2.5D/3D Motion & Lip-Sync → `[55%]` Stage-1 QC → `[75%]` Parallel Render & Color Grade → `[88%]` 4-Layer Dolby Audio & Subtitles → `[95%]` Stage-2 QC → `[100%]` Final MP4) inside every Master Execution Prompt while strictly preventing raw code or log leaks.
+
 ## [8.3.0] - 2026-12-26
 
 ### Added (UAAS MCP Server for Antigravity, Claude Desktop, Claude Code & OpenAI Codex CLI)
