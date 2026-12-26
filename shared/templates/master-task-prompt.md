@@ -1,4 +1,4 @@
-# Master Execution Prompt Template v4.4 (Senior Art Direction + Cinema Compositing/Mastering + Full Screenplay + Fact-Verified Lock + Pro Cameraman/DoP + 4-Layer SFX + Surgeon Mode)
+# Master Execution Prompt Template v4.5 (Senior Art Direction + Cinema Compositing + Natural Voice & Spatial Audio + Full Screenplay + Fact-Verified Lock + Surgeon Mode)
 
 > **Instructions for UAAS in Tab Chat:**  
 > 1. Write the entire generated prompt in the **natural language of the target video** (Bahasa Indonesia, English, other language, or clearly tagged Bilingual).  
@@ -23,13 +23,13 @@ TECHNICAL SPECIFICATIONS & MANDATORY RULES:
 - Language, Cultural Localization & Subtitle Style:
   - Spoken Audio (Narration & Dialogue): [exact language + natural cultural idioms/register — never stiff literal translation].
   - Subtitles & On-Screen Text: [exact language — same as audio or bilingual; Kinetic Style Preset: Viral Karaoke Highlight / Cinema Clean / Comic Speech Bubble / Edu Lower-Third; max ~42 chars/line for 16:9 or max ~28 chars/line for 9:16; strict safe margins; Optional: 2–3s Visual Flashcards for key educational terms].
-- Studio-Grade 4-Layer Audio, Voice Acting & Genre SFX:
-  1. Layer 1 — Voice Acting & Natural Human Dialogue: [Narration style + distinct, locked voice profile for every recurring character. Perform naturally like a real film — with human cadence, spontaneous reactions, subtext, and inline [emotion/pause] direction tags. NEVER sound robotic, flat, or monotonous.]
-  2. Layer 2 — Dynamic Genre Backsound (Score): [Genre-matched evolving score — e.g., dark horror drone & eerie strings / upbeat quirky comedy groove / emotional piano swell / epic action synth — rising and falling with story tension, smoothly ducked under every spoken line, with 0.5–1.0s Silence-as-a-Weapon drops before punchlines/jumpscares/twists and J-Cut/L-Cut audio bridges.]
-  3. Layer 3 — Continuous Environmental Ambience: [Immersive world ambience matching each location — e.g., howling night wind, flickering lamp hum, rain on glass, cafe murmur, office hum, distant footsteps.]
-  4. Layer 4 — Precision Spot SFX & Genre Micro-SFX:
-     - [Genre signature SFX — e.g., Horror jumpscare stings, screech, accelerating heartbeat, creaking door, heavy breathing / Comedy record scratch, crickets, boing, anime gasp / Action braaam, whoosh, impact boom / Education crisp UI pop & chime]
-     - [Character living-detail SFX synchronized to exact on-screen actions]
+- Cinema Sound Engineer 4-Layer Audio, Natural Human Voice & Spatial SFX:
+  1. Layer 1 — Natural Human Voice, Breath & Zero Mispronunciation: [Narration style + distinct, locked voice profile for every recurring character. Perform like real human actors — include natural micro-breaths, sighs, soft chuckles, hesitations, emotional pitch shifts, and crystal-clear pronunciation (provide explicit pronunciation cues for acronyms/names/loanwords so ZERO words are mispronounced). Match acoustic space/reverb to each location (room, hallway, phone EQ, inner thought).]
+  2. Layer 2 — Dynamic Genre Backsound (Score & Precision Mixing): [Genre-matched evolving score smoothly ducked to -18 to -22 dB under vocals with 300Hz–3kHz vocal EQ carve, rising smoothly during pauses, with 0.5–1.0s Silence-as-a-Weapon drops before punchlines/jumpscares/twists and J-Cut/L-Cut audio bridges.]
+  3. Layer 3 — Continuous Environmental Ambience (-26 to -30 dB): [Immersive world ambience matching each location.]
+  4. Layer 4 — Direction-Matched Spatial SFX, Foley & Open-Source Audio (-6 to -3 dB):
+     - [Stereo-panned SFX & distance depth following exact on-screen action and movement direction; grounded micro-foley (footsteps, chair creaks, cup taps, paper rustle); source royalty-free/CC0 open-source audio references (Freesound CC0, Pixabay, Mixkit, OpenGameArt) where available.]
+     - [Genre signature SFX & living character-action SFX cues]
 - ABSOLUTE PROHIBITIONS:
   1. [If using layered asset + code-driven animation: Do NOT use AI video generation models (such as Veo or other AI video generators). / If user explicitly requested AI-generated video, specify their chosen method instead.]
   2. Do NOT send raw code folders, raw scripts, project files, or code snippets to the user as the final output.
@@ -61,7 +61,7 @@ Before exporting the final MP4 (and after EVERY user revision), perform a comple
 1. ALL Visual Assets, Art Direction & ALL Scenes QC (Not 1 Sample Frame): Verify EVERY character, EVERY multi-angle/action pose, EVERY expression/mouth/blink layer, EVERY background, EVERY prop, and EVERY cutaway across ALL scenes — sharp, crisp, proportional, unified natural texture & motivated lighting between characters and backgrounds (ZERO waxy/plastic AI look, ZERO same-face drift, ZERO sticker-on-photo mismatch), zero z-index overlap, zero broken crops, zero placeholders, and 180-degree spatial & eye-line continuity.
 2. ALL Key Frames, Pro Cameraman & Transitions QC: Audit opening hook, every act/scene transition, climax/punchlines, reaction holds, and closing — ensure zero static holds > 3 seconds, zero freeze/black frames, smooth organic camera easing (no stiff linear robotic motion or dizzying jitter), varied non-monotonous shots, proper headroom/lead room, and alive listening acting.
 3. ALL Text, Font, Factual Accuracy, Name Spelling & Subtitle QC (Full Timeline): Audit EVERY subtitle line, flashcard, and on-screen pop-up from start to finish — proportional readable typography matching the chosen Subtitle Kinetic Preset, exact spelling of every locked character name, 100% factual accuracy of all historical/scientific dates, names, and numbers (if factual/history project), strict char-per-line limit (42 for 16:9 / 28 for 9:16), safe margins respected, strong contrast, zero overlap with faces.
-4. ALL Audio Tracks QC (0:00 to End): Verify EVERY narration line, EVERY character voice (consistent vocal identity & emotion pacing across all scenes), BGM ducking under every spoken line, Silence-as-a-Weapon & J/L-cut smoothness, micro-SFX timing, and zero accidental silence, cut-off dialogue, noise, or clipping.
+4. ALL 4 Audio Layers, Pronunciation & Spatial Mix QC (0:00 to End): Verify EVERY narration line and character voice for natural human breathing, crystal-clear articulation (ZERO mispronounced words/acronyms), consistent vocal identity & acoustic space/reverb per location, smooth transparent BGM ducking (-18 to -22 dB under vocals, no harsh pumping), balanced stereo spatial SFX/foley matching on-screen direction, Silence-as-a-Weapon & J/L-cut smoothness, and zero clicks, pops, accidental silence, or clipping.
 5. Technical File & Multi-Revision Regression QC: Verify exact aspect ratio, resolution, FPS, max duration compliance, and corruption-free MP4 playback from start to finish (plus recomposed 9:16 teaser if Main Video is 16:9). On any user revision, run a FULL regression check across all downstream scenes, audio sync, and subtitles — never check only the edited segment.
 
 CONCEPT, COLOR SCRIPT, REFERENCE DNA, BRAND LOCK & LOCKED CHARACTER ANCHORS:

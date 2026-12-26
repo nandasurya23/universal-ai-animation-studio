@@ -4,6 +4,14 @@ All notable changes to **Universal AI Animation Studio (UAAS)** are documented i
 
 The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/) and Semantic Versioning.
 
+## [4.5.0] - 2026-12-26
+
+### Added & Upgraded (Gemini Edition `@uaas` v4.5 — Cinema Sound Engineer, Natural Human Voice & Open-Source Audio Engine)
+- **Cinema Sound Engineer & Natural Voice Specification** (`shared/production-specification/14-cinema-sound-engineer-and-natural-voice.md` synced to `dist/gemini/uaas/references/`):
+  - **Natural Human Voice & Zero Mispronunciation:** Mandates realistic human breathing, sighs, soft chuckles, hesitations, and explicit pronunciation cues for acronyms/names/loanwords (ID & EN).
+  - **Direction-Matched Spatial SFX & Open-Source Audio:** Adds stereo panning & distance depth synced to on-screen motion, micro-foley, acoustic space/reverb matching (room, hallway, phone EQ, inner monologue), and royalty-free/CC0 open-source audio sourcing (Freesound CC0, Pixabay Audio, Mixkit, OpenGameArt, Wikimedia Commons).
+  - **Precision Mixing Hierarchy & Sound QC:** Locks mixing hierarchy (`-14 LUFS` lead vocals, `-6 to -3 dB` key SFX, `-18 to -22 dB` ducked BGM with `300Hz–3kHz` vocal carve, `-26 to -30 dB` ambience) and adds full-scope pronunciation, reverb, and stereo balance QC.
+
 ## [4.4.0] - 2026-12-26
 
 ### Added & Upgraded (Gemini Edition `@uaas` v4.4 — Cinema Compositing & Video Mastering Engine)

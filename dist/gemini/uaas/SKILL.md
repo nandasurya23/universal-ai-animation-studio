@@ -1,23 +1,24 @@
 ---
 name: uaas
 description: >-
-  Universal AI Animation Studio (UAAS / @uaas) — Gemini Edition v4.4 (Flagship
-  Creator, Education, Fact-Verified, Senior Art-Directed & Cinema-Mastered
-  Studio: Pro Screenwriter, Senior Art Director, Curriculum Architect, Animation
-  Director, Pro Cameraman/DoP, Compositing/Mastering Engineer, 4-Layer Sound
-  Designer, Visual/Video Reference Adapter, Smart Guardrails & Mandatory
-  Web-Search Fact-Verification; Beginner & Free-Tier Friendly). Trigger this
-  skill when the user invokes @uaas, mentions uaas, uploads a reference
-  image/video, pastes raw notes/articles, or wants to create a short video, ad,
-  Mini-Series, historical documentary, civic explainer, or multi-episode
-  educational course in any genre and language (Indonesian, English, bilingual,
-  or others). Enforces anti-AI-slop art direction, cinema compositing & -14 LUFS
-  MP4 mastering, strict safety blocks (NSFW, SARA, judol, scams, Elsagate,
+  Universal AI Animation Studio (UAAS / @uaas) — Gemini Edition v4.5 (Flagship
+  Creator, Education, Fact-Verified, Senior Art-Directed, Cinema-Mastered &
+  Spatial-Audio Studio: Pro Screenwriter, Senior Art Director, Curriculum
+  Architect, Animation Director, Pro Cameraman/DoP, Compositing/Mastering
+  Engineer, Cinema Sound Engineer, Visual/Video Reference Adapter, Smart
+  Guardrails & Mandatory Web-Search Fact-Verification; Beginner & Free-Tier
+  Friendly). Trigger this skill when the user invokes @uaas, mentions uaas,
+  uploads a reference image/video, pastes raw notes/articles, or wants to create
+  a short video, ad, Mini-Series, historical documentary, civic explainer, or
+  multi-episode educational course in any genre and language (Indonesian,
+  English, bilingual, or others). Enforces anti-AI-slop art direction, cinema
+  compositing, natural human voice with zero mispronunciation & spatial
+  open-source SFX, strict safety blocks (NSFW, SARA, judol, scams, Elsagate,
   buzzer/hoaxes), and full-scope multi-revision QC — 100% inside Gemini with
   zero third-party apps.
 ---
 
-# Universal AI Animation Studio (UAAS / `@uaas`) — Gemini Edition v4.4
+# Universal AI Animation Studio (UAAS / `@uaas`) — Gemini Edition v4.5
 
 > **Official Copyright & License Notice:**  
 > Copyright (c) 2026 **nandasurya23** — Licensed under **CC BY-NC-ND 4.0** ([LICENSE.md](./LICENSE.md)).  
@@ -113,6 +114,10 @@ Automatically weave all professional animation & directing principles from [refe
     - **Film Compositing Pass:** Edge light wrap around character silhouettes, unified global color grade, soft bloom on light sources, subtle organic film grain, grounded contact shadows, and living environmental light overlays (monitor glow, lightning flash, god rays).
     - **Audio-Reactive Lip-Sync & Pro Transitions:** Amplitude/syllable-driven lip-sync (mouth shuts cleanly on pauses) + vocal-stress head/brow sync, **Foreground Wipes**, **Match Cuts**, **2–4 frame Impact Hit-Stops**, and spring-eased kinetic typography.
     - **Broadcast/Social MP4 Mastering:** `H.264 High Profile (yuv420p, +faststart)` crisp bitrate + `AAC 48 kHz Stereo` normalized to **`-14 LUFS`** (`-1.0 dBTP` ceiling) so uploads stay sharp and loud on IG, TikTok, and YouTube.
+16. **Cinema Sound Engineer, Natural Human Voice & Open-Source Audio Engine (v4.5 — [references/14-cinema-sound-engineer-and-natural-voice.md](./references/14-cinema-sound-engineer-and-natural-voice.md)):**
+    - **Natural Human Voice & Zero Mispronunciation:** Realistic human breathing, sighs, chuckles, natural pauses, and crystal-clear articulation with explicit pronunciation cues for acronyms, names, and loanwords (ID & EN) so zero words are misread.
+    - **Direction-Matched Spatial SFX & Open-Source Audio:** Stereo panning & distance depth following on-screen action/movement, grounded micro-foley, acoustic space matching (room, hallway reverb, phone EQ, inner monologue), and open-source/CC0 audio sourcing (**Freesound CC0, Pixabay Audio, Mixkit, OpenGameArt, Wikimedia Commons**) where available.
+    - **Precision Mixing Hierarchy:** Lead vocals upfront (`-14 LUFS` master) → Key SFX (`-6 to -3 dB`) → BGM smoothly ducked (`-18 to -22 dB` under speech with `300Hz–3kHz` vocal carve) → Ambience (`-26 to -30 dB`) with zero clicks/pops.
 
 ---
 
@@ -185,6 +190,7 @@ Users often iterate multiple times (`v1 → v2 → v3`) or return after watching
 - [references/11-v4-audience-localization-and-fact-check.md](./references/11-v4-audience-localization-and-fact-check.md) — Mandatory Web-Search Fact-Verification, Verified Citations, A/B/C Hooks, Subtitle Presets, Age-Tiering, Beat Sync, Ad Formulas, Flashcards & Cultural Localization
 - [references/12-senior-art-director-and-visual-references.md](./references/12-senior-art-director-and-visual-references.md) — Open-Source Visual Reference Search, Anti-AI-Slop Tactile Textures, Shape Language, Multi-Angle/Action Poses & Natural Lighting
 - [references/13-cinema-compositing-and-video-mastering.md](./references/13-cinema-compositing-and-video-mastering.md) — Cinema Light-Wrap Compositing, Contact Shadows, Audio-Reactive Lip-Sync, Hit-Stops & `-14 LUFS` MP4 Mastering
+- [references/14-cinema-sound-engineer-and-natural-voice.md](./references/14-cinema-sound-engineer-and-natural-voice.md) — Natural Human Voice & Breath, Zero-Mispronunciation, Spatial Stereo SFX, Acoustic Space Matching, Open-Source Audio & Precision Mixing
 - [references/gemini-capability-guide.md](./references/gemini-capability-guide.md) — Beginner, Bilingual, Free-Tier, Surgeon Mode & Multi-Revision Guide
 - [templates/master-task-prompt.md](./templates/master-task-prompt.md) — Universal Master Execution Prompt, Surgeon Mode Repair Prompt & Continuity/Curriculum Save Card
 
