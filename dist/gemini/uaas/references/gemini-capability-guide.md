@@ -1,6 +1,6 @@
-# Gemini Chat-to-Task Guide v8.4 (Complete 42-Spec Studio: 100 Visual Styles + Live Progress Tracker 10%→100% + Hybrid Veo Ultra-Quota-Saver)
+# Gemini Chat-to-Task Guide v9.0 (Infinite Imagination & Fantasy Edition — Complete 52-Spec Studio)
 
-This guide defines how **UAAS (`@uaas` v8.4)** operates natively inside **Gemini Apps** across **Tab Chat** and **Tab Task** — uniting all **42 studio specifications**, including **100 Distinct Visual Styles across 10 categories**, **Mandatory Live Progress Milestone Tracker (`10% → 100%`)** during Tab Task execution (zero raw code leak), optional **Hybrid Veo Cinema & Ultra-Quota-Saver Mode** for Gemini Pro/Ultra (`MAX 1 Veo clip/video`), and **Indonesian Gaul/Gue–Lu Natural Register** while keeping **Gemini Free/Plus** 100% safe on zero-Veo Nano Banana 2.5D animation — 100% inside Gemini with zero third-party apps.
+This guide defines how **UAAS (`@uaas` v9.0)** operates natively inside **Gemini Apps** across **Tab Chat** and **Tab Task** — uniting all **52 studio specifications**, including the **10-Engine Infinite Imagination & Fantasy Suite** (Non-Human Creatures/Mecha, Magic/Elemental VFX, Colossal Scale, Dreamlogic/Multiverse, Mythology/Universe Lore, Wild-Idea Illusion Director, Movie Trailer/Anime OP, Sci-Fi HUD, Vehicle/Space Physics, Philosophical Allegory), **100 Visual Styles**, **Live Progress Tracker (`10% → 100%`)**, **Indonesian Gaul/Gue–Lu Register**, and optional **Hybrid Veo Ultra-Quota-Saver Mode** — 100% inside Gemini with zero third-party apps.
 
 ---
 

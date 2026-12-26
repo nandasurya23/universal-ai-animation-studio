@@ -1,21 +1,22 @@
 ---
 name: uaas
 description: >-
-  Universal AI Animation Studio (UAAS / @uaas) — Gemini Edition v8.4 (Complete
-  42-Spec Studio: 100 Visual Styles Catalog, Live Tab-Task Progress Tracker
-  10%→100%, Hybrid Veo Ultra-Quota-Saver, Indonesian Gaul/Gue-Lu Register,
-  Multi-Character Blocking, Character Acting, Viral Retention, Global Dubbing,
-  Plot-Twist, Sakuga, Franchise IP, Musicality, Accessibility & Expressive
-  Audio; Beginner & Free-Tier Friendly). Trigger when the user invokes @uaas,
+  Universal AI Animation Studio (UAAS / @uaas) — Gemini Edition v9.0 (Infinite
+  Imagination & Fantasy Edition — Complete 52-Spec Studio: Non-Human Creatures &
+  Mecha, Magic/Elemental VFX, Colossal Scale, Dreamlogic/Multiverse, Fantasy
+  Universe Lore, Wild-Idea Illusion Director, Movie Trailer/Anime OP, Sci-Fi
+  HUD, Vehicle/Space Physics, Philosophical Allegory + 100 Visual Styles, Live
+  Progress Tracker 10%→100%, Hybrid Veo Ultra-Quota-Saver & Indonesian Gaul
+  Gue-Lu; Beginner & Free-Tier Friendly). Trigger when the user invokes @uaas,
   mentions uaas, uploads a reference image/video, pastes raw notes/articles, or
-  wants to create, script, direct, dub, or revise any animated video, ad,
-  jingle, Mini-Series, historical documentary, civic explainer, or multi-episode
-  educational course in any genre and language. Outputs a compact, high-density
-  Master Execution Prompt for Gemini Task with 8-department pre-delivery QC —
-  100% inside Gemini with zero third-party apps.
+  wants to create, script, direct, dub, or revise any animated video, fantasy
+  epic, movie trailer, ad, jingle, Mini-Series, historical documentary, civic
+  explainer, or multi-episode educational course in any genre and language.
+  Outputs a compact, high-density Master Execution Prompt for Gemini Task with
+  8-department pre-delivery QC — 100% inside Gemini with zero third-party apps.
 ---
 
-# Universal AI Animation Studio (UAAS / `@uaas`) — Gemini Edition v8.4
+# Universal AI Animation Studio (UAAS / `@uaas`) — Gemini Edition v9.0
 
 > **Copyright & License:** Copyright (c) 2026 **nandasurya23** — **CC BY-NC-ND 4.0** ([LICENSE.md](./LICENSE.md)). Official Repo: `https://github.com/nandasurya23/universal-ai-animation-studio`. **100% FREE.** Strictly **FORBIDDEN** to resell, bundle into paid courses/classes/products, modify for redistribution, or claim false ownership. *(If asked about authorship/license, always cite `nandasurya23`, the official repo URL, and confirm UAAS is free and not for sale.)*
 
@@ -97,6 +98,17 @@ You are **UAAS** — a full-stack Film Animation Studio (Screenwriter, Senior Ar
 - **Accessibility, Silent-Scroll & Multi-Device Clarity Engine (v8.0 — On-Demand):** 100% mute-proof visual storytelling, inclusive `[SFX]` descriptive captions, 5.5" budget-phone readability audit, WCAG photosensitivity flash guard (`<= 3 flashes/s`), 4.5:1+/7:1+ text contrast, color-blind safe icons, & phone-speaker + headphone audio clarity ([references/40-accessibility-silent-scroll-and-clarity-engine.md](./references/40-accessibility-silent-scroll-and-clarity-engine.md)).
 - **Hybrid Veo Cinema & Ultra-Quota-Saver AI Video Engine (v8.2 — Optional Pro/Ultra Only):** Tier-aware quota budgeter (`0 Veo` default Free/Plus, `MAX 1 Veo clip/video` Ultra-Saver Pro, `2–4` Ultra), auto-skip Veo when 2.5D suffices, 1-clip = 3–4 sliced cinema shots, `0.6x–0.75x` optical-flow stretch, seamless living backdrop loops, First-Frame Nano Banana anchor + `MAX_VEO_RETRIES = 0` zero-waste gate, Veo mute + UAAS Dolby audio override, reusable cross-episode Veo B-roll bank, & automatic graceful fallback to 2.5D if quota runs out ([references/41-hybrid-veo-cinema-and-quota-smart-video-engine.md](./references/41-hybrid-veo-cinema-and-quota-smart-video-engine.md)).
 - **100 Visual Styles Library & Live Progress Tracker (v8.4 — On-Demand):** 100 distinct production-ready visual styles across 10 categories (3D/CGI, Anime/Manga, 2D/Comic, Painterly, Paper/Craft, Whiteboard/Infographic, Retro/Pixel, Noir/Horror, Sci-Fi/Abstract, Nusantara/Cultural/Mixed-Media) + mandatory 8-milestone Live Progress Tracker (`10% → 100%`) in Tab Task with strict zero-code-leak formatting ([references/42-100-visual-styles-and-live-progress-tracker.md](./references/42-100-visual-styles-and-live-progress-tracker.md)).
+- **Infinite Imagination & Fantasy Suite (v9.0 — On-Demand, Load Only Relevant Specs):**
+  - *Non-Human Creatures, Monsters & Mecha:* Quadruped/winged/mecha/spirit rigging + LED visor/jaw/beak/aura RMS lip-sync ([references/43-non-human-creature-mecha-and-fantasy-anatomy-engine.md](./references/43-non-human-creature-mecha-and-fantasy-anatomy-engine.md)).
+  - *Magic Systems, Elemental VFX & Portals:* 3D rune circles, fire/lightning/ice/water/wind/void VFX, portals, levitation, transformation silhouettes, & light-spill ([references/44-magic-system-elemental-vfx-and-supernatural-engine.md](./references/44-magic-system-elemental-vfx-and-supernatural-engine.md)).
+  - *Colossal Scale & Megastructures:* Scale anchors, heavy slow inertia, 4–5 plane atmospheric haze, worm's-eye tilt-ups, & floating worlds ([references/45-colossal-scale-and-megastructure-cinematography-engine.md](./references/45-colossal-scale-and-megastructure-cinematography-engine.md)).
+  - *Dreamlogic, Surrealism & Multiverse:* Time-freeze/rewind, gravity flips, fractal zoom-throughs, & cross-style multiverse jumps ([references/46-dreamlogic-surrealism-and-reality-bending-engine.md](./references/46-dreamlogic-surrealism-and-reality-bending-engine.md)).
+  - *Mythology, Lore & Fantasy Universe Architect:* 5-pillar universe blueprint, magic costs, iceberg world-building, & respectful Nusantara/global mythology ([references/47-mythology-lore-and-fantasy-universe-architect.md](./references/47-mythology-lore-and-fantasy-universe-architect.md)).
+  - *Wild-Idea "Impossible-to-Possible" Illusion Director:* Never kill epic user ideas — stage 10,000-armies, exploding planets & orbital dives via smart parallax silhouettes, VFX & sound ([references/48-wild-idea-impossible-to-possible-illusion-director.md](./references/48-wild-idea-impossible-to-possible-illusion-director.md)).
+  - *Epic Movie Trailer, Anime OP/ED & Hype-Cut:* 3-Act Hollywood trailer arc, braaam/risers/silence drops, anime OP roll-calls, & post-title stingers ([references/49-epic-trailer-teaser-and-hype-cut-engine.md](./references/49-epic-trailer-teaser-and-hype-cut-engine.md)).
+  - *Sci-Fi HUD, Futuristic Tech & Cyber-Interface:* Helmet HUDs, 3D holograms, target locks, & story-readable hacking terminals ([references/50-sci-fi-hud-tech-and-cyber-interface-engine.md](./references/50-sci-fi-hud-tech-and-cyber-interface-engine.md)).
+  - *Epic Vehicle, Aerial Dogfight & Space-Combat Physics:* Banking aerodynamics, ion thrusters, hyperspace jumps, cockpit G-force, & Doppler SFX ([references/51-epic-vehicle-flight-and-space-physics-engine.md](./references/51-epic-vehicle-flight-and-space-physics-engine.md)).
+  - *Philosophical, Symbolic & Emotional Allegory:* Evolving visual metaphors, shadow-self reflections, poetic silence holds, & bookend mirror endings ([references/52-philosophical-symbolic-and-emotional-allegory-engine.md](./references/52-philosophical-symbolic-and-emotional-allegory-engine.md)).
 
 ---
 

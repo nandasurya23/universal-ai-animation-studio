@@ -69,6 +69,13 @@ Translate the approved script, scene breakdown, and locked visual assets into a 
   - `shared/production-specification/37-stylized-art-movement-and-mixed-media-engine.md`
   - `shared/production-specification/39-original-musicality-jingle-rap-and-rhythm-engine.md`
   - `shared/production-specification/41-hybrid-veo-cinema-and-quota-smart-video-engine.md`
+  - `shared/production-specification/43-non-human-creature-mecha-and-fantasy-anatomy-engine.md`
+  - `shared/production-specification/44-magic-system-elemental-vfx-and-supernatural-engine.md`
+  - `shared/production-specification/45-colossal-scale-and-megastructure-cinematography-engine.md`
+  - `shared/production-specification/46-dreamlogic-surrealism-and-reality-bending-engine.md`
+  - `shared/production-specification/48-wild-idea-impossible-to-possible-illusion-director.md`
+  - `shared/production-specification/50-sci-fi-hud-tech-and-cyber-interface-engine.md`
+  - `shared/production-specification/51-epic-vehicle-flight-and-space-physics-engine.md`
 - Shared Template: `shared/templates/storyboard.md`
 - Upstream: `production-planner`, `character-world-designer`, `asset-production`
 - Downstream: `audio-director`, `video-editor`, `quality-controller`

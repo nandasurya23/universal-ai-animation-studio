@@ -93,6 +93,16 @@ EXPECTED_SPECS = [
     "40-accessibility-silent-scroll-and-clarity-engine.md",
     "41-hybrid-veo-cinema-and-quota-smart-video-engine.md",
     "42-100-visual-styles-and-live-progress-tracker.md",
+    "43-non-human-creature-mecha-and-fantasy-anatomy-engine.md",
+    "44-magic-system-elemental-vfx-and-supernatural-engine.md",
+    "45-colossal-scale-and-megastructure-cinematography-engine.md",
+    "46-dreamlogic-surrealism-and-reality-bending-engine.md",
+    "47-mythology-lore-and-fantasy-universe-architect.md",
+    "48-wild-idea-impossible-to-possible-illusion-director.md",
+    "49-epic-trailer-teaser-and-hype-cut-engine.md",
+    "50-sci-fi-hud-tech-and-cyber-interface-engine.md",
+    "51-epic-vehicle-flight-and-space-physics-engine.md",
+    "52-philosophical-symbolic-and-emotional-allegory-engine.md",
 ]
 
 EXPECTED_DOCS = [
@@ -315,6 +325,7 @@ def main() -> int:
             and "Accessibility, Silent-Scroll & Multi-Device Clarity Engine" in g_content
             and "Hybrid Veo Cinema & Ultra-Quota-Saver AI Video Engine" in g_content
             and "100 Visual Styles Library & Live Progress Tracker" in g_content
+            and "Infinite Imagination & Fantasy Suite" in g_content
             and "NEVER" in g_content
             and (gemini_dir / "references" / "gemini-capability-guide.md").exists()
             and (gemini_dir / "references" / "08-director-animator-craft.md").exists()
@@ -352,12 +363,22 @@ def main() -> int:
             and (gemini_dir / "references" / "40-accessibility-silent-scroll-and-clarity-engine.md").exists()
             and (gemini_dir / "references" / "41-hybrid-veo-cinema-and-quota-smart-video-engine.md").exists()
             and (gemini_dir / "references" / "42-100-visual-styles-and-live-progress-tracker.md").exists()
+            and (gemini_dir / "references" / "43-non-human-creature-mecha-and-fantasy-anatomy-engine.md").exists()
+            and (gemini_dir / "references" / "44-magic-system-elemental-vfx-and-supernatural-engine.md").exists()
+            and (gemini_dir / "references" / "45-colossal-scale-and-megastructure-cinematography-engine.md").exists()
+            and (gemini_dir / "references" / "46-dreamlogic-surrealism-and-reality-bending-engine.md").exists()
+            and (gemini_dir / "references" / "47-mythology-lore-and-fantasy-universe-architect.md").exists()
+            and (gemini_dir / "references" / "48-wild-idea-impossible-to-possible-illusion-director.md").exists()
+            and (gemini_dir / "references" / "49-epic-trailer-teaser-and-hype-cut-engine.md").exists()
+            and (gemini_dir / "references" / "50-sci-fi-hud-tech-and-cyber-interface-engine.md").exists()
+            and (gemini_dir / "references" / "51-epic-vehicle-flight-and-space-physics-engine.md").exists()
+            and (gemini_dir / "references" / "52-philosophical-symbolic-and-emotional-allegory-engine.md").exists()
             and (gemini_dir / "templates" / "master-task-prompt.md").exists()
         )
         record(
-            "Gemini v8.4 Complete 42-Spec Studio (100 Visual Styles + Live Progress Tracker 10%->100% + Hybrid Veo + MCP)",
+            "Gemini v9.0 Infinite Imagination & Fantasy Edition (Complete 52-Spec Studio + 100 Visual Styles + MCP)",
             honesty_ok,
-            "Verified v8.4 Complete 42-Spec Studio across Gemini Edition, Antigravity Edition & MCP Server",
+            "Verified v9.0 Complete 52-Spec Studio across Gemini Edition, Antigravity Edition & MCP Server",
         )
 
     # Check zero executable scripts in Gemini Edition

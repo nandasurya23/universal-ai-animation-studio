@@ -321,7 +321,7 @@ function checkCapabilities() {
 
   return {
     data: {
-      uaas_version: "8.4.0",
+      uaas_version: "9.0.0",
       license: "CC BY-NC-ND 4.0 — Copyright (c) 2026 nandasurya23 (100% Free, Not For Sale)",
       specs_bundled: listSpecFiles().length,
       templates_bundled: listTemplateFiles().length,
@@ -436,6 +436,27 @@ function selectEngines(args) {
   }
   if (veoTier !== "none_free_plus") {
     selected.add("41-hybrid-veo-cinema-and-quota-smart-video-engine.md");
+  }
+  if (/fantasy|fantasi|magic|sihir|dragon|naga|monster|mecha|robot|myth|mitologi|epic|epik/.test(genre)) {
+    selected.add("43-non-human-creature-mecha-and-fantasy-anatomy-engine.md");
+    selected.add("44-magic-system-elemental-vfx-and-supernatural-engine.md");
+    selected.add("45-colossal-scale-and-megastructure-cinematography-engine.md");
+    selected.add("47-mythology-lore-and-fantasy-universe-architect.md");
+    selected.add("48-wild-idea-impossible-to-possible-illusion-director.md");
+  }
+  if (/dream|mimpi|surreal|multiverse|time|waktu/.test(genre)) {
+    selected.add("46-dreamlogic-surrealism-and-reality-bending-engine.md");
+    selected.add("48-wild-idea-impossible-to-possible-illusion-director.md");
+  }
+  if (/trailer|teaser|hype|opening|anime op/.test(genre)) {
+    selected.add("49-epic-trailer-teaser-and-hype-cut-engine.md");
+  }
+  if (/sci-fi|scifi|cyber|space|luar angkasa|mecha|futuristic|tech/.test(genre)) {
+    selected.add("50-sci-fi-hud-tech-and-cyber-interface-engine.md");
+    selected.add("51-epic-vehicle-flight-and-space-physics-engine.md");
+  }
+  if (/philosoph|filosofi|poetic|puisi|allegory|emotional|sedih|drama/.test(genre)) {
+    selected.add("52-philosophical-symbolic-and-emotional-allegory-engine.md");
   }
 
   const aspectRule =

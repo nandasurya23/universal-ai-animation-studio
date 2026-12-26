@@ -1,7 +1,7 @@
 {
   "name": "uaas-mcp",
-  "version": "8.4.0",
-  "description": "Universal AI Animation Studio (UAAS) MCP Server for Antigravity, Claude Desktop, Claude Code, and OpenAI Codex CLI — 42 studio specifications, 100 Visual Styles, Live Progress Tracker, Franchise IP Memory, Audio-First Lip-Sync Master Clock, and FFmpeg/ffprobe MP4 QC Gate.",
+  "version": "9.0.0",
+  "description": "Universal AI Animation Studio (UAAS v9.0 — Infinite Imagination & Fantasy Edition) MCP Server for Antigravity, Claude Desktop, Claude Code, and OpenAI Codex CLI — 52 studio specifications, 100 Visual Styles, Live Progress Tracker, Franchise IP Memory, Audio-First Lip-Sync Master Clock, and FFmpeg/ffprobe MP4 QC Gate.",
   "type": "module",
   "license": "SEE LICENSE IN LICENSE",
   "author": "nandasurya23",

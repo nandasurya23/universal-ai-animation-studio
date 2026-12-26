@@ -76,6 +76,9 @@ Assemble all verified visual shots, graphics, audio stems, and subtitles into th
   - `shared/production-specification/33-viral-retention-psychology-and-hook-engine.md`
   - `shared/production-specification/34-global-dubbing-and-cultural-transcreation-engine.md`
   - `shared/production-specification/40-accessibility-silent-scroll-and-clarity-engine.md`
+  - `shared/production-specification/46-dreamlogic-surrealism-and-reality-bending-engine.md`
+  - `shared/production-specification/49-epic-trailer-teaser-and-hype-cut-engine.md`
+  - `shared/production-specification/52-philosophical-symbolic-and-emotional-allegory-engine.md`
 - Upstream: `animation-director`, `audio-director`, `asset-production`
 - Downstream: `quality-controller`, `studio-orchestrator`
 

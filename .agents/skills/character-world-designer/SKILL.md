@@ -61,6 +61,9 @@ Establish ironclad visual, behavioral, and environmental continuity for the enti
   - `shared/production-specification/37-stylized-art-movement-and-mixed-media-engine.md`
   - `shared/production-specification/38-series-bible-ip-universe-and-franchise-engine.md`
   - `shared/production-specification/42-100-visual-styles-and-live-progress-tracker.md`
+  - `shared/production-specification/43-non-human-creature-mecha-and-fantasy-anatomy-engine.md`
+  - `shared/production-specification/45-colossal-scale-and-megastructure-cinematography-engine.md`
+  - `shared/production-specification/47-mythology-lore-and-fantasy-universe-architect.md`
 - Shared Templates:
   - `shared/templates/character-bible.md`
   - `shared/templates/world-bible.md`

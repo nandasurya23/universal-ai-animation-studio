@@ -76,6 +76,10 @@ Guide the user through **Creative Chat Mode** (Stages 1–3: Creative Discovery,
   - `shared/production-specification/35-plot-twist-foreshadowing-and-mystery-engine.md`
   - `shared/production-specification/38-series-bible-ip-universe-and-franchise-engine.md`
   - `shared/production-specification/39-original-musicality-jingle-rap-and-rhythm-engine.md`
+  - `shared/production-specification/47-mythology-lore-and-fantasy-universe-architect.md`
+  - `shared/production-specification/48-wild-idea-impossible-to-possible-illusion-director.md`
+  - `shared/production-specification/49-epic-trailer-teaser-and-hype-cut-engine.md`
+  - `shared/production-specification/52-philosophical-symbolic-and-emotional-allegory-engine.md`
 - Shared Template: `shared/templates/script.md`
 - Upstream: `studio-orchestrator`
 - Downstream: `production-planner`
