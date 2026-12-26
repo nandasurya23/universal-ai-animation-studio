@@ -13,7 +13,7 @@ import {
 
 export const SERVER_INFO = {
   name: "uaas-mcp",
-  version: "11.1.0",
+  version: "11.2.0",
 };
 
 const PROMPTS = [
@@ -58,7 +58,7 @@ function sendError(id, code, message, data) {
   sendMessage({ jsonrpc: "2.0", id, error });
 }
 
-function handleRequest(req) {
+async function handleRequest(req) {
   const { id, method, params = {} } = req;
 
   // Notifications have no id and expect no response
@@ -94,7 +94,7 @@ function handleRequest(req) {
     case "tools/call": {
       const toolName = params.name;
       const toolArgs = params.arguments || {};
-      const outcome = handleToolCall(toolName, toolArgs);
+      const outcome = await handleToolCall(toolName, toolArgs);
       sendResult(id, {
         content: [
           {
@@ -132,7 +132,7 @@ function handleRequest(req) {
         sendError(id, -32602, `Unsupported resource URI: ${uri}`);
         return;
       }
-      const outcome = handleToolCall("uaas_read_spec", {
+      const outcome = await handleToolCall("uaas_read_spec", {
         kind: specMatch ? "spec" : "template",
         name: specMatch ? specMatch[1] : tplMatch[1],
       });
@@ -226,7 +226,9 @@ export function startMcpServer() {
     if (!trimmed) return;
     try {
       const parsed = JSON.parse(trimmed);
-      handleRequest(parsed);
+      Promise.resolve(handleRequest(parsed)).catch((err) => {
+        sendError(parsed?.id ?? null, -32603, "Internal error", String(err?.message || err));
+      });
     } catch (err) {
       sendError(null, -32700, "Parse error", String(err?.message || err));
     }

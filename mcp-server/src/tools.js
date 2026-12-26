@@ -333,9 +333,60 @@ export const TOOL_DEFINITIONS = [
       additionalProperties: false,
     },
   },
+  {
+    name: "uaas_gemini_tts",
+    description:
+      "Generate expressive, natural human voice acting (crying, laughing, angry, whispering, Indonesian Gaul Gue-Lu, Seiyuu shouts, or 2-speaker multi-speaker dialogue) via Gemini TTS API using GEMINI_API_KEY, and save directly as a broadcast-ready .wav file for Audio-First Master Clock lip-sync.",
+    inputSchema: {
+      type: "object",
+      properties: {
+        text: {
+          type: "string",
+          description: "Spoken script line(s). For 2-speaker dialogue, prefix lines with 'Speaker1: ...\\nSpeaker2: ...'.",
+        },
+        acting_direction: {
+          type: "string",
+          description: "Natural-language voice acting instruction (e.g., 'Speak in relaxed Jakarta Indonesian slang, slightly panicked with a nervous chuckle and natural breath pause').",
+        },
+        output_wav_path: {
+          type: "string",
+          description: "Absolute path to save the generated .wav file",
+        },
+        voice_name: {
+          type: "string",
+          default: "Puck",
+          description: "Single-speaker Gemini prebuilt voice (e.g., Puck, Kore, Charon, Fenrir, Aoede, Zephyr, Algieba, Callirrhoe)",
+        },
+        speakers: {
+          type: "array",
+          description: "Optional 2-speaker multi-speaker config (overrides single voice_name)",
+          items: {
+            type: "object",
+            properties: {
+              speaker: { type: "string" },
+              voice_name: { type: "string" },
+            },
+            required: ["speaker", "voice_name"],
+          },
+        },
+        model: {
+          type: "string",
+          default: "gemini-2.5-flash-preview-tts",
+          description: "Gemini TTS model ID (e.g., gemini-2.5-flash-preview-tts or gemini-3.8-flash-tts)",
+        },
+        dry_run: {
+          type: "boolean",
+          default: false,
+          description: "If true, build and return the exact request payload summary without calling the network API",
+        },
+      },
+      required: ["text", "output_wav_path"],
+      additionalProperties: false,
+    },
+  },
 ];
 
-export function handleToolCall(name, args = {}) {
+export async function handleToolCall(name, args = {}) {
   switch (name) {
     case "uaas_check_capabilities":
       return checkCapabilities();
@@ -355,6 +406,8 @@ export function handleToolCall(name, args = {}) {
       return buildMasterPrompt(args);
     case "uaas_blender_render":
       return blenderRender(args);
+    case "uaas_gemini_tts":
+      return await geminiTts(args);
     default:
       return {
         isError: true,
@@ -376,7 +429,7 @@ function checkCapabilities() {
 
   return {
     data: {
-      uaas_version: "11.1.0",
+      uaas_version: "11.2.0",
       license: "CC BY-NC-ND 4.0 — Copyright (c) 2026 nandasurya23 (100% Free, Not For Sale)",
       specs_bundled: listSpecFiles().length,
       templates_bundled: listTemplateFiles().length,
@@ -1075,4 +1128,144 @@ function blenderRender(args) {
       stderr_tail: res.stderr.slice(-1200),
     },
   };
+}
+
+function wrapPcmAsWav(pcmBuffer, sampleRate = 24000, channels = 1, bitsPerSample = 16) {
+  const byteRate = (sampleRate * channels * bitsPerSample) / 8;
+  const blockAlign = (channels * bitsPerSample) / 8;
+  const header = Buffer.alloc(44);
+  header.write("RIFF", 0);
+  header.writeUInt32LE(36 + pcmBuffer.length, 4);
+  header.write("WAVE", 8);
+  header.write("fmt ", 12);
+  header.writeUInt32LE(16, 16);
+  header.writeUInt16LE(1, 20); // PCM
+  header.writeUInt16LE(channels, 22);
+  header.writeUInt32LE(sampleRate, 24);
+  header.writeUInt32LE(byteRate, 28);
+  header.writeUInt16LE(blockAlign, 32);
+  header.writeUInt16LE(bitsPerSample, 34);
+  header.write("data", 36);
+  header.writeUInt32LE(pcmBuffer.length, 40);
+  return Buffer.concat([header, pcmBuffer]);
+}
+
+async function geminiTts(args) {
+  const apiKey = process.env.GEMINI_API_KEY || process.env.GOOGLE_API_KEY;
+  const outPath = path.resolve(args.output_wav_path);
+  const model = args.model || "gemini-2.5-flash-preview-tts";
+  const promptText = args.acting_direction
+    ? `${args.acting_direction}:\n${args.text}`
+    : args.text;
+
+  const isMultiSpeaker = Array.isArray(args.speakers) && args.speakers.length === 2;
+  const speechConfig = isMultiSpeaker
+    ? {
+        multiSpeakerVoiceConfig: {
+          speakerVoiceConfigs: args.speakers.map((s) => ({
+            speaker: s.speaker,
+            voiceConfig: {
+              prebuiltVoiceConfig: { voiceName: s.voice_name },
+            },
+          })),
+        },
+      }
+    : {
+        voiceConfig: {
+          prebuiltVoiceConfig: { voiceName: args.voice_name || "Puck" },
+        },
+      };
+
+  const payload = {
+    contents: [{ role: "user", parts: [{ text: promptText }] }],
+    generationConfig: {
+      responseModalities: ["AUDIO"],
+      speechConfig,
+    },
+  };
+
+  if (args.dry_run) {
+    return {
+      data: {
+        status: "DRY_RUN",
+        model,
+        mode: isMultiSpeaker ? "multi_speaker" : "single_speaker",
+        api_key_detected: Boolean(apiKey),
+        output_wav_path: outPath,
+        payload,
+      },
+    };
+  }
+
+  if (!apiKey) {
+    return {
+      isError: true,
+      data: {
+        error: "GEMINI_API_KEY is not set in MCP env. Add GEMINI_API_KEY to ~/.gemini/config/mcp_config.json or claude_desktop_config.json.",
+      },
+    };
+  }
+
+  const endpoint = `https://generativelanguage.googleapis.com/v1beta/models/${encodeURIComponent(model)}:generateContent`;
+  try {
+    const resp = await fetch(endpoint, {
+      method: "POST",
+      headers: {
+        "Content-Type": "application/json",
+        "x-goog-api-key": apiKey,
+      },
+      body: JSON.stringify(payload),
+    });
+
+    const json = await resp.json();
+    if (!resp.ok) {
+      return {
+        isError: true,
+        data: {
+          status: "API_ERROR",
+          http_status: resp.status,
+          model,
+          error: json?.error?.message || JSON.stringify(json),
+        },
+      };
+    }
+
+    const parts = json?.candidates?.[0]?.content?.parts || [];
+    const audioPart = parts.find((p) => p?.inlineData?.data);
+    if (!audioPart) {
+      return {
+        isError: true,
+        data: { status: "NO_AUDIO_RETURNED", model, response_preview: JSON.stringify(json).slice(0, 600) },
+      };
+    }
+
+    const mime = String(audioPart.inlineData.mimeType || "audio/L16;codec=pcm;rate=24000");
+    const rawBuf = Buffer.from(audioPart.inlineData.data, "base64");
+    let finalBuf = rawBuf;
+
+    if (/pcm|L16/i.test(mime)) {
+      const rateMatch = mime.match(/rate=(\d+)/i);
+      const sampleRate = rateMatch ? Number.parseInt(rateMatch[1], 10) : 24000;
+      finalBuf = wrapPcmAsWav(rawBuf, sampleRate, 1, 16);
+    }
+
+    fs.mkdirSync(path.dirname(outPath), { recursive: true });
+    fs.writeFileSync(outPath, finalBuf);
+
+    return {
+      data: {
+        status: "AUDIO_GENERATED",
+        model,
+        mode: isMultiSpeaker ? "multi_speaker" : "single_speaker",
+        mime_type: mime,
+        output_wav_path: outPath,
+        file_size_bytes: finalBuf.length,
+      },
+    };
+  } catch (err) {
+    return {
+      isError: true,
+      data: { status: "NETWORK_ERROR", model, error: String(err?.message || err) },
+    };
+  }
 }

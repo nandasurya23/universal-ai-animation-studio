@@ -59,7 +59,7 @@ try {
 
   // 2. tools/list
   const toolsRes = await rpc("tools/list");
-  assert.equal(toolsRes.result.tools.length, 9);
+  assert.equal(toolsRes.result.tools.length, 10);
 
   // 3. resources/list (69 specs + 11 templates = 80)
   const resourcesRes = await rpc("resources/list");
@@ -122,6 +122,21 @@ try {
     },
   });
   assert.equal(JSON.parse(blenderDry.result.content[0].text).status, "DRY_RUN");
+
+  // 7C. uaas_gemini_tts dry_run
+  const ttsDry = await rpc("tools/call", {
+    name: "uaas_gemini_tts",
+    arguments: {
+      text: "Woi bro, seriusan lu baru kelar lima detik doang?!",
+      acting_direction: "Speak in relaxed Jakarta Indonesian slang with a surprised chuckle",
+      output_wav_path: path.join(tmpDir, "gemini_line1.wav"),
+      voice_name: "Puck",
+      dry_run: true,
+    },
+  });
+  const ttsDryData = JSON.parse(ttsDry.result.content[0].text);
+  assert.equal(ttsDryData.status, "DRY_RUN");
+  assert.equal(ttsDryData.mode, "single_speaker");
 
   // 8. Real FFmpeg Audio Master Clock & MP4 QC test (if ffmpeg is installed)
   if (capData.capability_matrix.video_assembly_ffmpeg.status === "Available Now") {

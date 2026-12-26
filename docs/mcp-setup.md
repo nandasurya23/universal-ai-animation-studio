@@ -138,6 +138,7 @@ codex mcp list
 | `uaas_qc_inspect_mp4` | Stage 11 Technical QC Gate: audits any MP4 via `ffprobe` + `ffmpeg ebur128` (resolution, aspect ratio, H.264/yuv420p, AAC 48kHz, `-14 LUFS` loudness, true peak, duration cap). |
 | `uaas_build_master_prompt` | Compiles a compact, studio-grade UAAS Master Execution Prompt with locked character names, speech register, and 8-department QC. |
 | `uaas_blender_render` | Executes headless **Blender 2.5D/3D EEVEE** Python scripts (`blender --background --python ...`) to animate Nano Banana layered assets with real 3D cameras, optical bokeh, volumetric lighting, and 3D particles (auto-detects `/Applications/Blender.app` on macOS). |
+| `uaas_gemini_tts` | Calls the **Gemini Expressive TTS API** (single-speaker or 2-speaker multi-speaker with natural-language acting directions like crying, laughing, whispering, or Indonesian `gue–lu` slang) using `GEMINI_API_KEY` and saves a broadcast-ready `.wav` file directly for `uaas_audio_master_clock`. |
 
 ### 52 MCP Resources & 3 Prompts
 - **Resources:** All 41 specifications (`uaas://specs/<file>`) and 11 templates (`uaas://templates/<file>`).

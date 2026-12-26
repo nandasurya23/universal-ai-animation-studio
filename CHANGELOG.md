@@ -4,6 +4,13 @@ All notable changes to **Universal AI Animation Studio (UAAS)** are documented i
 
 The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/) and Semantic Versioning.
 
+## [11.2.0] - 2026-12-27
+
+### Added (MCP Tool #10: `uaas_gemini_tts` — Expressive Gemini Human Voice Acting & Multi-Speaker TTS)
+- **Zero-Dependency Gemini Expressive TTS Tool (`uaas_gemini_tts` in `mcp-server/src/tools.js`):**
+  - Eliminates robotic/stiff `edge-tts` delivery by calling the Gemini TTS REST API directly using `GEMINI_API_KEY` from MCP `env`.
+  - Supports natural-language **acting directions** (crying, laughing, whispering, shouting, Indonesian `gue–lu` slang), both **single-speaker** (`Puck`, `Kore`, `Charon`, `Fenrir`, `Aoede`, `Zephyr`, etc.) and **2-speaker multi-speaker dialogue**, automatic raw 24kHz PCM → `.wav` RIFF header wrapping, and `dry_run` test mode.
+
 ## [11.1.0] - 2026-12-27
 
 ### Added (Engine #69: Blender 2.5D EEVEE Cinema Stage + `uaas_blender_render` MCP Tool)
