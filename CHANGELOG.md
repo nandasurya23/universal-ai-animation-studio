@@ -4,6 +4,13 @@ All notable changes to **Universal AI Animation Studio (UAAS)** are documented i
 
 The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/) and Semantic Versioning.
 
+## [7.1.0] - 2026-12-26
+
+### Added (Gemini Edition `@uaas` v7.1 — 30-Feature Colorist Grading, Typography/Thumbnail & Senior Film Editor Suite)
+- **Colorist & Film-Look Grading Engine** (`26-colorist-and-film-look-grading-engine.md`): 8 cinema film-stock/LUT presets (Teal & Orange, Ghibli Warm Pastel, A24 Muted, Horror Cold Emerald, Cyberpunk Neon, Kodak 35mm, Noir B&W, Clean Commercial Pop), skin-tone vector protection, shot-to-shot white-balance/exposure lock, emotional color arc, highlight roll-off & filmic halation, deep shadow separation, 60-30-10 color harmony, aerial perspective depth, organic moving film grain/vignette, and color-blind/mobile-screen contrast guard.
+- **Typography, Motion Graphics & Thumbnail Psychology Engine** (`27-typography-motion-graphics-and-thumbnail-engine.md`): High-CTR `0:00` auto-cover/thumbnail psychology, genre-matched 2-font pairing, Netflix-style documentary lower-thirds, beat-synced kinetic typography, animated data/timeline/comparison cards, smart `14–17 chars/s` subtitle reading-speed lock, TikTok/Reels/Shorts/YouTube UI safe-zone guard, text-behind-subject/mask opening titles, clean end-screen CTA layout, and anti-clutter one-focal-text QC.
+- **Senior Film Editor & Pacing Rhythm Engine** (`28-senior-film-editor-and-pacing-rhythm-engine.md`): Walter Murch's Rule of Six cut priority, eye-trace cut continuity, millisecond comedic beat timing (`200–450ms` pause → punchline → `0.8–1.5s` reaction hold), tension accelerating cross-cutting, action-to-action match cuts, advanced J-Cut/L-Cut conversational flow, beat-synced montage compression, `1.2–2.5s` emotional breathing holds, anti-retention-drop pattern interrupts, and cold-open/mic-drop ending cuts.
+
 ## [7.0.0] - 2026-12-26
 
 ### Added (Gemini Edition `@uaas` v7.0 — 40-Feature Next-Gen Video, Virtual 3D Camera & Expressive Voice/Dolby Audio Suite)

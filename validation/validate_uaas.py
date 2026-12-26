@@ -76,6 +76,9 @@ EXPECTED_SPECS = [
     "23-next-gen-video-motion-engine.md",
     "24-virtual-3d-camera-dop-engine.md",
     "25-expressive-voice-acting-and-dolby-audio-engine.md",
+    "26-colorist-and-film-look-grading-engine.md",
+    "27-typography-motion-graphics-and-thumbnail-engine.md",
+    "28-senior-film-editor-and-pacing-rhythm-engine.md",
 ]
 
 EXPECTED_DOCS = [
@@ -280,6 +283,9 @@ def main() -> int:
             and "Next-Gen 2.5D Video Motion & Rigging Engine" in g_content
             and "Virtual 3D Camera & Master Cinematography Engine" in g_content
             and "Expressive Human Voice Acting & Dolby-Style Audio Engine" in g_content
+            and "Colorist & Film-Look Grading Engine" in g_content
+            and "Typography, Motion Graphics & Thumbnail Psychology Engine" in g_content
+            and "Senior Film Editor & Pacing Rhythm Engine" in g_content
             and "NEVER" in g_content
             and (gemini_dir / "references" / "gemini-capability-guide.md").exists()
             and (gemini_dir / "references" / "08-director-animator-craft.md").exists()
@@ -300,12 +306,15 @@ def main() -> int:
             and (gemini_dir / "references" / "23-next-gen-video-motion-engine.md").exists()
             and (gemini_dir / "references" / "24-virtual-3d-camera-dop-engine.md").exists()
             and (gemini_dir / "references" / "25-expressive-voice-acting-and-dolby-audio-engine.md").exists()
+            and (gemini_dir / "references" / "26-colorist-and-film-look-grading-engine.md").exists()
+            and (gemini_dir / "references" / "27-typography-motion-graphics-and-thumbnail-engine.md").exists()
+            and (gemini_dir / "references" / "28-senior-film-editor-and-pacing-rhythm-engine.md").exists()
             and (gemini_dir / "templates" / "master-task-prompt.md").exists()
         )
         record(
-            "Gemini v7.0 Next-Gen Video, Virtual 3D Camera & Expressive Audio Studio",
+            "Gemini v7.1 Colorist, Typography, Film Editor & Next-Gen Video/Camera/Audio Studio",
             honesty_ok,
-            "Verified v7.0 40-Feature Next-Gen Video/Camera/Expressive Audio Engines, Audio-First Lip-Sync, Format Mastery & 8-Dept QC",
+            "Verified v7.1 Colorist Grading, Typography/Thumbnail, Senior Film Editor, Next-Gen Video/Camera/Expressive Audio & 8-Dept QC",
         )
 
     # Check zero executable scripts in Gemini Edition
