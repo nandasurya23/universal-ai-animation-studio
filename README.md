@@ -100,6 +100,10 @@ python3 validation/validate_uaas.py
 
 ---
 
-## License
+## License & Copyright
 
-Released under the [MIT License](./LICENSE).
+**Copyright (c) 2026 nandasurya23.** Licensed under **CC BY-NC-ND 4.0** — see [LICENSE](./LICENSE).
+
+- **100% FREE to use** (and you may freely publish & monetize the **videos** you create with UAAS).
+- **STRICTLY PROHIBITED** to sell, resell, bundle into paid courses/classes/memberships, modify for redistribution, or claim ownership of the UAAS Skill files.
+- Official source: https://github.com/nandasurya23/universal-ai-animation-studio

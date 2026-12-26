@@ -4,6 +4,13 @@ All notable changes to **Universal AI Animation Studio (UAAS)** are documented i
 
 The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/) and Semantic Versioning.
 
+## [4.2.1] - 2026-12-26
+
+### Changed (Licensing & Copyright Protection)
+- Replaced `MIT` with strict **CC BY-NC-ND 4.0** (`LICENSE` & bundled `dist/gemini/uaas/LICENSE.md`) under `Copyright (c) 2026 nandasurya23`.
+- Explicitly prohibits reselling, bundling into paid courses/classes/memberships, modifying for redistribution, or claiming false ownership of UAAS, while clarifying that users retain full rights to publish and monetize videos created with UAAS.
+- Embedded official ownership & free-source notice directly inside `dist/gemini/uaas/SKILL.md` and `dist/gemini/uaas.zip`.
+
 ## [4.2.0] - 2026-12-26
 
 ### Added (Gemini Edition `@uaas` v4.2 — Full Public Safety, Anti-Judol/Scam & Creator Civility Filters)
