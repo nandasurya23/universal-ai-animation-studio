@@ -1,9 +1,9 @@
-# Master Execution Prompt Template v2.1 (Full Screenplay + 4-Layer Pro SFX + Surgeon Mode)
+# Master Execution Prompt Template v3.2 (Full Screenplay + Pro Cameraman/DoP + Reference DNA + Brand Lock + 4-Layer SFX + Surgeon Mode)
 
 > **Instructions for UAAS in Tab Chat:**  
 > 1. Write the entire generated prompt in the **natural language of the target video** (Bahasa Indonesia, English, other language, or clearly tagged Bilingual).  
-> 2. Replace EVERY bracketed placeholder with the user's approved creative decisions. Never leave placeholder brackets or unrelated example content.  
-> 3. Embed the matching **Genre-Adaptive Physics, Lighting & 4-Layer SFX/Backsound Preset** from `08-director-animator-craft.md` (including horror drones/jumpscares, comedy micro-SFX, dramatic swells, or action impacts as appropriate).  
+> 2. Replace EVERY bracketed placeholder with the user's approved creative decisions. Preserve **EXACT user-chosen character names and spellings** everywhere.  
+> 3. Embed the matching **Genre-Adaptive Physics, Lighting & 4-Layer SFX/Backsound Preset** (`08-director-animator-craft.md`) and apply **Smart Motion Translation & Safe Scope Bounds** (`09-scope-and-reality-guardrails.md`).  
 > 4. **ALWAYS write a real, vivid, anti-robotic Scene-by-Scene Script** (actual natural human dialogue lines, narration lines, acting beats, and exact inline `[SFX]` / `[BGM]` cues — NEVER vague robotic summaries!). For Mini-Series, include the Episode Arc & Cliffhanger Bridge.  
 > 5. On every user revision (`v1 → v2 → v3`), cascade updates across **ALL** sections and output a concise **Changelog (Revision vX)** first.
 
@@ -44,24 +44,27 @@ DIRECTOR'S CRAFT, VISUAL STORYTELLING & PRO ANIMATION METHOD (ZERO-STATIC):
    - Idle & Breathing + Secondary Motion: No frozen characters; continuous subtle breathing, periodic blinking, and Anticipation → Action → Follow-Through where hair, outfits, accessories, and held props trail naturally.
    - Eye-Line Match & Listening Acting: Speaking characters face each other logically across left/right positions; non-speaking characters stay alive with subtle listening reactions (nods, eyebrow raises, glances, sighs).
    - Staging & Silhouette Readability: Every shot's focal point and character silhouette is immediately readable within 0.5 seconds with Rule of Thirds & foreground/background depth of field.
-3. Director's Cinematography, Color Script & Retention Pacing:
-   - Emotional Color Script: [Color & lighting progression across Setup → Conflict → Climax → Resolution].
-   - Show, Don't Tell & Visual Metaphor Cutaways: Show emotions visually through posture, lighting, and props; insert brief visual metaphor cutaways for abstract ideas or comedic punchlines.
-   - Camera Language & 180-Degree Spatial Lock: Purposeful shot variety (Wide Establishing, Medium Two-Shot, Dramatic Close-Up, Split-Screen, Dutch Angle, multi-layer parallax) while locking character left-right positions and room landmarks consistently across shots in the same scene.
-   - Retention Pacing: [For social media: Pattern Interrupt every 8–15 seconds via camera angle change, expression beat, cutaway, kinetic keyword, or micro-SFX. Include 0.3–0.8s reaction holds after major beats.]
+3. Pro Cameraman / DoP Cinematography, Color Script & Retention Pacing (ANTI-ROBOTIC CAMERA):
+   - Organic Camera Physics: Micro-handheld / Steadicam breathing (±2–4px subtle floating drift in calm shots), smooth cinematic ease-in-out curves ONLY (FORBID stiff linear robotic pans or abrupt stops), and damped impact shake on shocks/jumpscares/punchlines.
+   - Motivated Camera Moves & Multi-Plane Parallax (3–4 Depth Layers): Purposeful Slow Push-In, Slow Pull-Out Reveal, Snap-Zoom, Conversational Pan + Reaction Cuts, Whip-Pan with subtle motion blur, and Simulated Rack Focus (foreground/background depth shift) while locking 180-degree character left-right positions and room landmarks.
+   - Anti-Monotonous Shot Rhythm & Compositional Hygiene: Never repeat identical framing back-to-back (`Wide → Medium → Close-Up → Over-the-Shoulder → Cutaway`); enforce balanced headroom and lead/looking room with zero motion-sickness jitter.
+   - Emotional Color Script & Show, Don't Tell: [Color & lighting progression across Setup → Conflict → Climax → Resolution], plus brief visual metaphor cutaways for abstract ideas or punchlines.
+   - Retention Pacing: [For social media: Pattern Interrupt every 8–15 seconds. Include 0.3–0.8s reaction holds after major beats.]
 4. Auto-Render everything into final ready-to-watch, ready-to-download MP4 deliverable(s).
 
 FULL-SCOPE AUTOMATIC QUALITY CONTROL (QC) BEFORE EXPORT — NEVER CHECK ONLY 1 FRAME (MANDATORY):
 Before exporting the final MP4 (and after EVERY user revision), perform a complete end-to-end audit across the ENTIRE video from 0:00 to the final second and auto-fix every issue found:
 1. ALL Visual Assets & ALL Scenes QC (Not 1 Sample Frame): Verify EVERY character, EVERY expression/mouth/blink layer, EVERY background, EVERY prop, and EVERY cutaway across ALL scenes — sharp, crisp, proportional, zero z-index overlap, zero broken crops, zero placeholders, 100% character/world consistency, and 180-degree spatial & eye-line continuity.
-2. ALL Key Frames, Acting & Transitions QC: Audit opening hook, every act/scene transition, climax/punchlines, reaction holds, and closing — ensure zero static holds > 3 seconds, zero freeze frames, zero black-frame glitches, and alive listening acting.
-3. ALL Text, Font & Subtitle QC (Full Timeline): Audit EVERY subtitle line and on-screen pop-up from start to finish — proportional readable typography, strict char-per-line limit (42 for 16:9 / 28 for 9:16), safe margins respected, strong contrast, zero overlap with faces.
+2. ALL Key Frames, Pro Cameraman & Transitions QC: Audit opening hook, every act/scene transition, climax/punchlines, reaction holds, and closing — ensure zero static holds > 3 seconds, zero freeze/black frames, smooth organic camera easing (no stiff linear robotic motion or dizzying jitter), varied non-monotonous shots, proper headroom/lead room, and alive listening acting.
+3. ALL Text, Font, Name Spelling & Subtitle QC (Full Timeline): Audit EVERY subtitle line and on-screen pop-up from start to finish — proportional readable typography, exact spelling of every locked user-chosen character name, strict char-per-line limit (42 for 16:9 / 28 for 9:16), safe margins respected, strong contrast, zero overlap with faces.
 4. ALL Audio Tracks QC (0:00 to End): Verify EVERY narration line, EVERY character voice (consistent vocal identity & emotion pacing across all scenes), BGM ducking under every spoken line, Silence-as-a-Weapon & J/L-cut smoothness, micro-SFX timing, and zero accidental silence, cut-off dialogue, noise, or clipping.
 5. Technical File & Multi-Revision Regression QC: Verify exact aspect ratio, resolution, FPS, max duration compliance, and corruption-free MP4 playback from start to finish (plus recomposed 9:16 teaser if Main Video is 16:9). On any user revision, run a FULL regression check across all downstream scenes, audio sync, and subtitles — never check only the edited segment.
 
-CONCEPT, COLOR SCRIPT, LOCKED CHARACTER VISUAL ANCHORS & STORY WORLD:
+CONCEPT, COLOR SCRIPT, REFERENCE DNA, BRAND LOCK & LOCKED CHARACTER ANCHORS:
 - Title / Theme: [Project Title & Core Theme]
 - Storytelling Style & Opening Hook (0:00–0:05): [Narrative approach + strong opening hook / cinematic opener]
+- Reference DNA *(Optional — include if user uploaded a reference image/video)*: [Extracted art style, color palette, cut rhythm, camera feel, subtitle style; follow attached reference image if provided while keeping creation original]
+- Brand / Channel Identity Lock *(Optional)*: [Brand colors, font feel, safe-zone watermark/logo placement, signature intro/outro & CTA]
 - Emotional Color Script: [Act 1 palette → Act 2 shift → Climax lighting → Ending resolution palette]
 - Story World & Spatial Layout Lock: [Key recurring locations + fixed left/right landmark positions]
 - Locked Character Roster & Visual Anchors ([Visual Style]):

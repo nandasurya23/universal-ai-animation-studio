@@ -59,6 +59,8 @@ EXPECTED_SPECS = [
     "06-quality-control-and-delivery.md",
     "07-platform-support.md",
     "08-director-animator-craft.md",
+    "09-scope-and-reality-guardrails.md",
+    "10-creator-workflows-and-references.md",
 ]
 
 EXPECTED_DOCS = [
@@ -241,15 +243,19 @@ def main() -> int:
             and "Tab Task" in g_content
             and "Surgeon Mode" in g_content
             and "180-Degree" in g_content
+            and "Exact Custom Character Name Lock" in g_content
+            and "Reference Deconstructor" in g_content
             and "NEVER" in g_content
             and (gemini_dir / "references" / "gemini-capability-guide.md").exists()
             and (gemini_dir / "references" / "08-director-animator-craft.md").exists()
+            and (gemini_dir / "references" / "09-scope-and-reality-guardrails.md").exists()
+            and (gemini_dir / "references" / "10-creator-workflows-and-references.md").exists()
             and (gemini_dir / "templates" / "master-task-prompt.md").exists()
         )
         record(
-            "Gemini v2.0 Pro Director & Chat-to-Task Workflow",
+            "Gemini v3.2 Creator Studio, Reference Adapter & Guardrails Workflow",
             honesty_ok,
-            "Verified v2.0 Pro Director craft, Surgeon Mode, and Chat-to-Task workflow with zero third-party app instructions",
+            "Verified v3.2 Reference Adapter, Creator Workflows, Pro Cameraman/DoP, Guardrails, Custom Names, and Surgeon Mode",
         )
 
     # Check zero executable scripts in Gemini Edition

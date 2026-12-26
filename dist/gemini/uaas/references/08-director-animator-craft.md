@@ -114,3 +114,30 @@ When a user wants a **Mini-Series** (e.g., 3–10 episodes):
 1. Build a **Mini-Series Bible & Episode Roadmap** (overall season arc, recurring mystery/goal, and 1-sentence plot per episode).
 2. Plot each episode with a complete mini-arc (`Cold Open / Hook → Setup → Rising Conflict → Climax → Episode Resolution + Cliffhanger Bridge to Next Episode`).
 3. Output the full scripted **Master Execution Prompt** for the current episode + an updated **Continuity Save Card** carrying character states, unresolved threads, and cliffhanger setup straight into the next episode.
+
+---
+
+## 9. Professional Cameraman / Director of Photography (DoP) Engine (v3.1)
+
+Never allow robotic, stiff, linear, or static-monotonous camerawork. Direct every shot like a seasoned human cinematographer operating a real film lens:
+
+### A. Organic Camera Physics (Anti-Robotic Motion)
+- **Micro-Handheld / Steadicam Breathing:** Even during calm dialogue, apply a barely perceptible organic floating drift (±2–4px slow sine-wave) so the camera feels held by a human operator rather than frozen on a dead tripod.
+- **Cinematic Easing Only (Zero Linear Motion):** Every pan, tilt, push-in, and pull-out must use smooth ease-in-out / cubic-bezier curves (soft start → fluid glide → gentle settle). **FORBID** constant-speed robotic pans or abrupt stops.
+- **Damped Impact Shake:** On jumpscares, slams, explosions, or comedic shock, trigger a crisp impact shake that decays organically within 0.25–0.5s.
+
+### B. Motivated Camera Moves (Every Move Serves Story & Emotion)
+- **Slow Push-In:** Gradually tighten toward a character's face as tension rises, emotion deepens, or a revelation approaches.
+- **Slow Pull-Out (Reveal):** Pull back smoothly to reveal hidden context around the character (e.g., a looming shadow behind them or an empty room).
+- **Snap-Zoom / Crash-Zoom:** Fast 0.15–0.25s zoom straight onto a shocked/deadpan face for sharp comedic or surprise timing.
+- **Conversational Tracking Pan & Reaction Cuts:** Track speakers smoothly and cut briefly to the listener's reaction right before a punchline or twist.
+- **Whip-Pan + Subtle Motion Blur:** Energetic horizontal sweep for crisp location or time transitions.
+
+### C. Multi-Plane Parallax & Simulated Rack Focus
+- Separate depth into **3–4 parallax planes** (Foreground softly blurred/fastest → Midground sharp characters → Background slower → Horizon slowest) for genuine cinematic depth on every move.
+- **Simulated Rack Focus:** Shift focus depth intentionally (e.g., soften foreground while sharpening a threatening figure or crucial clue in the background — ideal for horror, mystery, and drama).
+
+### D. Anti-Monotonous Shot Rhythm & Compositional Hygiene
+- **No Repeated Identical Framing:** Never hold the exact same shot size and camera angle across consecutive beats; vary naturally (`Wide Establishing → Medium Two-Shot → Close-Up → Over-the-Shoulder → Detail Cutaway`).
+- **Headroom & Lead Room:** Maintain balanced headroom (character heads neither cramped against the top edge nor sunk too low) and proper lead/looking room in the direction characters face or look — in both `16:9` and `9:16`.
+- **Viewer Comfort:** Keep camera motion purposeful and eye-friendly (zero nauseating random shaking or jitter).

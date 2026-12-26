@@ -4,6 +4,36 @@ All notable changes to **Universal AI Animation Studio (UAAS)** are documented i
 
 The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/) and Semantic Versioning.
 
+## [3.2.0] - 2026-12-26
+
+### Added & Upgraded (Gemini Edition `@uaas` v3.2 — Creator Studio & Visual/Video Reference Adapter)
+- **Creator Workflows & Reference Adapter Specification** (`shared/production-specification/10-creator-workflows-and-references.md` synced to `dist/gemini/uaas/references/`):
+  - **Visual & Video Reference Deconstructor:** Accepts uploaded reference images or videos in Tab Chat, extracts Reference DNA (art style, color palette, cut rhythm, camera moves, typography, audio energy), applies engine-reality & originality guardrails, embeds Reference DNA into the Master Prompt, and reminds users to attach key reference images in Tab Task.
+  - **Raw Content Adapter:** Converts pasted articles, class notes, slides, threads, or product briefs into vivid film-like animated stories.
+  - **Brand & Channel Identity Lock:** Optional brand colors, typography feel, safe-zone logo/watermark, mascot, and standard CTA carried into Master Prompts and Continuity Save Cards.
+  - **Story Doctor:** Optional 4-point pre-render story audit (3s Hook, Conflict, Peak/Twist, Ending Payoff) to save Free-Tier quota before running Tab Task.
+  - **Multi-Clip Repurpose Mode:** Generates 3 standalone recomposed `9:16` Master Prompts from a long `16:9` video's top moments.
+
+## [3.1.0] - 2026-12-26
+
+### Added & Upgraded (Gemini Edition `@uaas` v3.1 — Pro Cameraman / Director of Photography Engine)
+- **Pro Cameraman / DoP Craft** (`08-director-animator-craft.md`, `SKILL.md`, `master-task-prompt.md`):
+  - **Organic Camera Physics:** Micro-handheld / Steadicam breathing (±2–4px subtle drift), strict cinematic ease-in-out curves (forbids linear robotic pans/stops), and damped impact shake.
+  - **Motivated Camera Moves:** Slow Push-In, Slow Pull-Out Reveal, Snap-Zoom / Crash-Zoom, Conversational Tracking Pan + Reaction Cuts, and Whip-Pan with subtle motion blur.
+  - **Multi-Plane Parallax (3–4 Depth Layers) & Simulated Rack Focus** for authentic film-lens depth.
+  - **Anti-Monotonous Shot Rhythm & Compositional Hygiene:** Prohibits repeating identical framing back-to-back; enforces balanced headroom, lead/looking room, and viewer comfort (zero motion-sickness jitter).
+  - **Cameraman QC Audit:** Added explicit camera smoothness, shot variety, and headroom/lead-room checks to the Full-Scope QC checklist.
+
+## [3.0.0] - 2026-12-26
+
+### Added & Upgraded (Gemini Edition `@uaas` v3.0 — Smart Guardrails & Custom Character Name Lock)
+- **Scope & Reality Guardrails Specification** (`shared/production-specification/09-scope-and-reality-guardrails.md` synced to `dist/gemini/uaas/references/`):
+  - **Honest Capability Notice + Auto-Translate:** Clearly explains in Tab Chat that UAAS uses layered assets (Nano Banana) + code-driven animation (not Veo/Sora live-action or 360° real-world physics) and immediately translates wild requests into achievable, epic stylized motion.
+  - **Scope Funnel:** Enforces safe production bounds (`1 Video = 1 Premise`, `1–5` chars short / `≤ 7–8` long, `1–4` locations, `max 15 min` per render or automatic Mini-Series split).
+  - **Smart Motion Translator:** Translates impossible live-action/360° requests (car chases, martial arts fights, massive crowds, storms) into proven code-driven animation techniques.
+  - **Pre-Flight Feasibility Check (Green / Yellow / Red)** & **Safety/Policy Guardrails** to prevent mid-render blocks.
+- **Exact Custom Character Name Lock:** Explicitly asks users during Tab Chat discovery for their own desired character names (plus "choose for me" fallback) and enforces exact spelling across Visual Anchors, Dialogue, Narration, Voice Casting, Subtitles, Full-Scope QC, and Continuity Save Cards.
+
 ## [2.1.0] - 2026-12-26
 
 ### Added & Upgraded (Gemini Edition `@uaas` v2.1 — Pro 4-Layer Sound Design & Cinematic Screenwriting)
