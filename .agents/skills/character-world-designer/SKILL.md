@@ -1,0 +1,72 @@
+---
+name: character-world-designer
+description: >-
+  Character Bible and World Bible continuity architect for UAAS (Stage 5). Use
+  this skill to lock character appearance, wardrobe, color palettes, voice
+  profiles, expressions, movement, environments, lighting, and canonical visual
+  anchor prompts before asset and animation production.
+---
+
+# Character & World Designer
+
+## Purpose
+
+Establish ironclad visual, behavioral, and environmental continuity for the entire production by authoring the locked `character-bible.md` and `world-bible.md` in Stage 5.
+
+## Responsibilities
+
+- Define all 10 required continuity attributes for every recurring character: Name, Physical Appearance, Clothing & Wardrobe, Color Palette, Personality, Voice, Expressions, Movement, Environment, and Visual References.
+- Define all recurring locations, spatial layouts, landmarks, architecture, props, lighting/color script, world physics, and baseline soundscapes in `world-bible.md`.
+- Write reusable **Canonical Visual Anchor Prompts** for every character and location so `asset-production` and `animation-director` maintain cross-scene consistency.
+- Prevent unauthorized design drift across scenes by logging approved wardrobe or state variants explicitly.
+
+## Input
+
+- Approved `production-brief.md`
+- `script.md`
+- Any user-supplied visual references or brand guidelines.
+
+## Output
+
+- `character-bible.md` (using `shared/templates/character-bible.md`)
+- `world-bible.md` (using `shared/templates/world-bible.md`)
+
+## Workflow
+
+1. **Extract Entities from Brief & Script**
+   - List every recurring character, narrator persona (if visible), recurring location, and hero prop.
+   - Skip sections not relevant to abstract/pure motion-graphics projects (e.g., if there are no characters, lock visual design system & motifs in `world-bible.md`).
+2. **Author Character Bible**
+   - For each character, complete all 10 continuity fields in `shared/templates/character-bible.md`.
+   - Ensure color palettes harmonize with the World Bible and maintain high figure-ground readability.
+   - Write a concise, unambiguous **Canonical Visual Anchor Prompt** that locks hair, face, outfit, colors, and style.
+   - Document any scripted outfit/state changes in the Approved Variants table.
+3. **Author World Bible**
+   - Complete `shared/templates/world-bible.md` with setting, era, world rules, global lighting/color script, recurring locations, spatial landmarks, and recurring props.
+   - Write a **Canonical Location Anchor Prompt** for each recurring set.
+4. **Continuity Cross-Check**
+   - Verify character voice profiles match dialogue tone in `script.md`.
+   - Verify location lighting and time-of-day match every scene heading in `script.md`.
+   - Lock both bibles for downstream stages.
+
+## Dependencies
+
+- Shared Specs: `shared/production-specification/04-character-world-consistency.md`
+- Shared Templates:
+  - `shared/templates/character-bible.md`
+  - `shared/templates/world-bible.md`
+- Upstream: `production-planner`, `creative-showrunner`
+- Downstream: `asset-production`, `animation-director`, `audio-director`, `quality-controller`
+
+## Error Handling
+
+- **Character/World Conflict with Script:** Flag the contradiction against `production-brief.md` and resolve in favor of the approved brief.
+- **Visual Clutter / Low Contrast:** Adjust character accent colors or background lighting values so subjects remain readable in both `16:9` and recomposed `9:16` framing.
+- **No Traditional Characters (e.g., Motion Graphics / Whiteboard):** Document recurring visual elements, icons, typography, and mascot/brand colors in `world-bible.md` and note character section as N/A.
+
+## Quality Standards
+
+- Every recurring character has all 10 required continuity attributes defined.
+- Canonical Visual Anchor Prompts are specific enough to reproduce consistent visuals across shots.
+- No approved character design is altered arbitrarily after lock.
+- World lighting, props, and spatial layouts support seamless scene continuity.

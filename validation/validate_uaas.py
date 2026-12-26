@@ -1,0 +1,392 @@
+#!/usr/bin/env python3
+"""Automated validation suite for Universal AI Animation Studio (UAAS)."""
+
+from __future__ import annotations
+
+import os
+import re
+import stat
+import sys
+from datetime import datetime, timezone
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parent.parent
+
+EXPECTED_SKILLS = [
+    "studio-orchestrator",
+    "creative-showrunner",
+    "production-planner",
+    "character-world-designer",
+    "asset-production",
+    "animation-director",
+    "audio-director",
+    "video-editor",
+    "quality-controller",
+    "publishing-studio",
+]
+
+REQUIRED_SKILL_SECTIONS = [
+    "Purpose",
+    "Responsibilities",
+    "Input",
+    "Output",
+    "Workflow",
+    "Dependencies",
+    "Error Handling",
+    "Quality Standards",
+]
+
+EXPECTED_TEMPLATES = [
+    "production-brief.md",
+    "character-bible.md",
+    "world-bible.md",
+    "script.md",
+    "storyboard.md",
+    "scene-breakdown.md",
+    "asset-list.md",
+    "audio-plan.md",
+    "quality-control-report.md",
+    "final-delivery-report.md",
+]
+
+EXPECTED_SPECS = [
+    "01-modes-and-workflow.md",
+    "02-aspect-ratio-rules.md",
+    "03-tool-capability-detection.md",
+    "04-character-world-consistency.md",
+    "05-animation-and-audio-standards.md",
+    "06-quality-control-and-delivery.md",
+    "07-platform-support.md",
+]
+
+EXPECTED_DOCS = [
+    "README.md",
+    "LICENSE",
+    "CONTRIBUTING.md",
+    "CHANGELOG.md",
+    "docs/architecture.md",
+    "docs/gemini-compatibility.md",
+    "docs/antigravity-setup.md",
+    "docs/production-workflow.md",
+    "docs/limitations.md",
+]
+
+PRODUCTION_BRIEF_REQUIRED_FIELDS = [
+    "Project Title",
+    "Concept",
+    "Genre",
+    "Theme",
+    "Target Audience",
+    "Language",
+    "Tone and Mood",
+    "Visual Style",
+    "Animation Technique",
+    "Character Descriptions",
+    "Story World",
+    "Synopsis",
+    "Script",
+    "Dialogue",
+    "Narration",
+    "Scene Breakdown",
+    "Scene Durations",
+    "Camera Direction",
+    "Animation Direction",
+    "Audio Direction",
+    "Subtitles",
+    "Aspect Ratio",
+    "Video Duration",
+    "Target Platform(s)",
+    "Technical Requirements",
+    "Approved Creative Decisions",
+]
+
+CHARACTER_BIBLE_REQUIRED_FIELDS = [
+    "Character Name",
+    "Physical Appearance",
+    "Clothing",
+    "Color Palette",
+    "Personality",
+    "Voice",
+    "Expressions",
+    "Movement",
+    "Environment",
+    "Visual References",
+]
+
+FORBIDDEN_GEMINI_EXTENSIONS = {
+    ".py",
+    ".sh",
+    ".bash",
+    ".zsh",
+    ".js",
+    ".ts",
+    ".mjs",
+    ".cjs",
+    ".rb",
+    ".pl",
+    ".exe",
+    ".bat",
+    ".cmd",
+    ".ps1",
+}
+
+
+def parse_frontmatter(text: str) -> dict[str, str]:
+    match = re.match(r"^---\n(.*?)\n---\n", text, re.DOTALL)
+    if not match:
+        return {}
+    block = match.group(1)
+    result: dict[str, str] = {}
+    current_key: str | None = None
+    for line in block.splitlines():
+        if not line.strip():
+            continue
+        if not line.startswith(" ") and ":" in line:
+            key, val = line.split(":", 1)
+            current_key = key.strip()
+            result[current_key] = val.strip()
+        elif current_key:
+            result[current_key] = (result[current_key] + " " + line.strip()).strip()
+    return result
+
+
+def extract_relative_md_links(text: str) -> list[str]:
+    links = re.findall(r"\[[^\]]+\]\(([^)]+)\)", text)
+    rel_links = []
+    for link in links:
+        if link.startswith(("http://", "https://", "mailto:", "#")):
+            continue
+        clean = link.split("#", 1)[0].strip()
+        if clean:
+            rel_links.append(clean)
+    return rel_links
+
+
+def main() -> int:
+    results: list[tuple[str, str, str]] = []  # (category, status, detail)
+    errors: list[str] = []
+
+    def record(category: str, passed: bool, detail: str) -> None:
+        status = "PASS" if passed else "FAIL"
+        results.append((category, status, detail))
+        if not passed:
+            errors.append(f"[{category}] {detail}")
+
+    # 1. Validate 10 Antigravity Skills
+    skills_dir = ROOT / ".agents" / "skills"
+    found_skills = sorted(p.name for p in skills_dir.iterdir() if p.is_dir()) if skills_dir.exists() else []
+    record(
+        "Antigravity Skills Count",
+        set(found_skills) == set(EXPECTED_SKILLS),
+        f"Expected 10 skills; found {len(found_skills)}: {', '.join(found_skills)}",
+    )
+
+    for skill in EXPECTED_SKILLS:
+        skill_md = skills_dir / skill / "SKILL.md"
+        if not skill_md.exists():
+            record("Antigravity Skill", False, f"Missing {skill_md.relative_to(ROOT)}")
+            continue
+        content = skill_md.read_text(encoding="utf-8")
+        fm = parse_frontmatter(content)
+        fm_ok = fm.get("name") == skill and bool(fm.get("description", "").replace(">-", "").strip())
+        record(
+            f"Skill Frontmatter ({skill})",
+            fm_ok,
+            f"name={fm.get('name')!r}, description_len={len(fm.get('description', ''))}",
+        )
+        missing_sections = [
+            sec for sec in REQUIRED_SKILL_SECTIONS if not re.search(rf"^##\s+{re.escape(sec)}\b", content, re.MULTILINE)
+        ]
+        record(
+            f"Skill Sections ({skill})",
+            not missing_sections,
+            "All 8 required sections present" if not missing_sections else f"Missing: {', '.join(missing_sections)}",
+        )
+        # Check referenced shared/ paths exist
+        shared_refs = re.findall(r"`(shared/[A-Za-z0-9_./-]+\.md)`", content)
+        missing_refs = [ref for ref in shared_refs if not (ROOT / ref).exists()]
+        record(
+            f"Skill Shared Refs ({skill})",
+            not missing_refs,
+            f"Verified {len(shared_refs)} shared refs" if not missing_refs else f"Missing refs: {', '.join(missing_refs)}",
+        )
+
+    # 2. Validate Gemini Edition
+    gemini_dir = ROOT / "dist" / "gemini" / "uaas"
+    gemini_skill = gemini_dir / "SKILL.md"
+    record("Gemini Edition Root SKILL.md", gemini_skill.exists(), str(gemini_skill.relative_to(ROOT)))
+
+    if gemini_skill.exists():
+        g_content = gemini_skill.read_text(encoding="utf-8")
+        g_fm = parse_frontmatter(g_content)
+        g_fm_ok = g_fm.get("name") == "uaas" and bool(
+            g_fm.get("description", "").replace(">-", "").strip()
+        )
+        record(
+            "Gemini Frontmatter",
+            g_fm_ok,
+            f"name={g_fm.get('name')!r}, description_len={len(g_fm.get('description', ''))}",
+        )
+        g_links = extract_relative_md_links(g_content)
+        broken_g_links = [lnk for lnk in g_links if not (gemini_dir / lnk).resolve().exists()]
+        record(
+            "Gemini SKILL.md Links",
+            not broken_g_links,
+            f"All {len(g_links)} relative links resolve" if not broken_g_links else f"Broken: {', '.join(broken_g_links)}",
+        )
+        honesty_ok = (
+            "Distinguish workflow instructions from actual Gemini generation capabilities" in g_content
+            and (gemini_dir / "references" / "gemini-capability-guide.md").exists()
+        )
+        record(
+            "Gemini Capability Honesty",
+            honesty_ok,
+            "Explicitly separates workflow instructions from native Gemini generation capabilities",
+        )
+
+    # Check zero executable scripts in Gemini Edition
+    forbidden_files: list[str] = []
+    exec_bit_files: list[str] = []
+    if gemini_dir.exists():
+        for path in gemini_dir.rglob("*"):
+            if path.is_file():
+                if path.suffix.lower() in FORBIDDEN_GEMINI_EXTENSIONS:
+                    forbidden_files.append(str(path.relative_to(ROOT)))
+                if os.stat(path).st_mode & (stat.S_IXUSR | stat.S_IXGRP | stat.S_IXOTH):
+                    exec_bit_files.append(str(path.relative_to(ROOT)))
+    record(
+        "Gemini Script-Free Check",
+        not forbidden_files and not exec_bit_files,
+        "Zero scripts or executable files found in dist/gemini/uaas/"
+        if not forbidden_files and not exec_bit_files
+        else f"Forbidden: {forbidden_files}, Exec bits: {exec_bit_files}",
+    )
+
+    # 3. Validate Shared Specs & Templates + Byte-for-Byte Parity with Gemini Edition
+    for spec in EXPECTED_SPECS:
+        s_path = ROOT / "shared" / "production-specification" / spec
+        g_path = gemini_dir / "references" / spec
+        parity = s_path.exists() and g_path.exists() and s_path.read_bytes() == g_path.read_bytes()
+        record(f"Spec Parity ({spec})", parity, "Identical between shared/ and Gemini Edition")
+
+    for tpl in EXPECTED_TEMPLATES:
+        s_path = ROOT / "shared" / "templates" / tpl
+        g_path = gemini_dir / "templates" / tpl
+        parity = s_path.exists() and g_path.exists() and s_path.read_bytes() == g_path.read_bytes()
+        record(f"Template Parity ({tpl})", parity, "Identical between shared/ and Gemini Edition")
+
+    # 4. Validate Production Brief 26 fields, Character Bible 10 fields, QC 4 pillars
+    pb_text = (ROOT / "shared" / "templates" / "production-brief.md").read_text(encoding="utf-8")
+    missing_pb = [f for f in PRODUCTION_BRIEF_REQUIRED_FIELDS if f not in pb_text]
+    record(
+        "Production Brief Fields (26)",
+        not missing_pb,
+        "All 26 required fields present" if not missing_pb else f"Missing: {', '.join(missing_pb)}",
+    )
+
+    cb_text = (ROOT / "shared" / "templates" / "character-bible.md").read_text(encoding="utf-8")
+    missing_cb = [f for f in CHARACTER_BIBLE_REQUIRED_FIELDS if f not in cb_text]
+    record(
+        "Character Bible Fields (10)",
+        not missing_cb,
+        "All 10 continuity fields present" if not missing_cb else f"Missing: {', '.join(missing_cb)}",
+    )
+
+    qc_text = (ROOT / "shared" / "templates" / "quality-control-report.md").read_text(encoding="utf-8")
+    qc_pillars_ok = all(
+        p in qc_text
+        for p in ["Story Quality Control", "Visual Quality Control", "Audio Quality Control", "Technical Quality Control"]
+    )
+    record("Quality Control 4 Pillars", qc_pillars_ok, "Story, Visual, Audio, Technical sections verified")
+
+    # 5. Validate Aspect Ratio Rules Consistency across key files
+    aspect_check_files = [
+        ROOT / "shared" / "production-specification" / "02-aspect-ratio-rules.md",
+        ROOT / ".agents" / "skills" / "studio-orchestrator" / "SKILL.md",
+        ROOT / ".agents" / "skills" / "production-planner" / "SKILL.md",
+        ROOT / ".agents" / "skills" / "video-editor" / "SKILL.md",
+        ROOT / ".agents" / "skills" / "quality-controller" / "SKILL.md",
+        gemini_skill,
+    ]
+    aspect_failures: list[str] = []
+    for path in aspect_check_files:
+        txt = path.read_text(encoding="utf-8").lower()
+        if not ("16:9" in txt and "9:16" in txt and "recompos" in txt):
+            aspect_failures.append(str(path.relative_to(ROOT)))
+    record(
+        "Aspect Ratio Policy Consistency",
+        not aspect_failures,
+        f"Verified across {len(aspect_check_files)} core files"
+        if not aspect_failures
+        else f"Incomplete aspect rules in: {', '.join(aspect_failures)}",
+    )
+
+    # 6. Validate Documentation Existence & Links
+    for doc in EXPECTED_DOCS:
+        d_path = ROOT / doc
+        record(f"Documentation Exists ({doc})", d_path.exists(), doc)
+
+    # Write validation report first so README link to validation/validation-report.md resolves
+    report_path = ROOT / "validation" / "validation-report.md"
+    now_str = datetime.now(timezone.utc).strftime("%Y-%m-%d %H:%M:%S UTC")
+
+    # Also check markdown links in README.md and docs/*.md (report will exist right after)
+    doc_md_files = [ROOT / "README.md"] + sorted((ROOT / "docs").glob("*.md"))
+    broken_doc_links: list[str] = []
+    for md_file in doc_md_files:
+        for lnk in extract_relative_md_links(md_file.read_text(encoding="utf-8")):
+            target = (md_file.parent / lnk).resolve()
+            if target == report_path.resolve():
+                continue
+            if not target.exists():
+                broken_doc_links.append(f"{md_file.relative_to(ROOT)} -> {lnk}")
+    record(
+        "Documentation Relative Links",
+        not broken_doc_links,
+        "All relative documentation links resolve"
+        if not broken_doc_links
+        else f"Broken links: {', '.join(broken_doc_links)}",
+    )
+
+    passed_count = sum(1 for _, status, _ in results if status == "PASS")
+    failed_count = sum(1 for _, status, _ in results if status == "FAIL")
+    overall = "PASS" if failed_count == 0 else "FAIL"
+
+    lines = [
+        "# UAAS Validation Report",
+        "",
+        f"- **Generated:** {now_str}",
+        f"- **Overall Status:** `{overall}`",
+        f"- **Total Checks:** {len(results)} (`{passed_count}` passed, `{failed_count}` failed)",
+        "",
+        "---",
+        "",
+        "## Check Results",
+        "",
+        "| Check | Status | Details |",
+        "| :--- | :--- | :--- |",
+    ]
+    for category, status, detail in results:
+        lines.append(f"| {category} | `{status}` | {detail} |")
+
+    lines.append("")
+    if errors:
+        lines.append("## Failures")
+        lines.append("")
+        for err in errors:
+            lines.append(f"- {err}")
+        lines.append("")
+
+    report_path.write_text("\n".join(lines), encoding="utf-8")
+
+    print(f"UAAS Validation: {overall} ({passed_count}/{len(results)} checks passed)")
+    if errors:
+        print("\nFailures:")
+        for err in errors:
+            print(f"  - {err}")
+        return 1
+    return 0
+
+
+if __name__ == "__main__":
+    sys.exit(main())

@@ -1,0 +1,79 @@
+# UAAS Validation Report
+
+- **Generated:** 2026-12-26 04:27:29 UTC
+- **Overall Status:** `PASS`
+- **Total Checks:** 67 (`67` passed, `0` failed)
+
+---
+
+## Check Results
+
+| Check | Status | Details |
+| :--- | :--- | :--- |
+| Antigravity Skills Count | `PASS` | Expected 10 skills; found 10: animation-director, asset-production, audio-director, character-world-designer, creative-showrunner, production-planner, publishing-studio, quality-controller, studio-orchestrator, video-editor |
+| Skill Frontmatter (studio-orchestrator) | `PASS` | name='studio-orchestrator', description_len=332 |
+| Skill Sections (studio-orchestrator) | `PASS` | All 8 required sections present |
+| Skill Shared Refs (studio-orchestrator) | `PASS` | Verified 9 shared refs |
+| Skill Frontmatter (creative-showrunner) | `PASS` | name='creative-showrunner', description_len=313 |
+| Skill Sections (creative-showrunner) | `PASS` | All 8 required sections present |
+| Skill Shared Refs (creative-showrunner) | `PASS` | Verified 6 shared refs |
+| Skill Frontmatter (production-planner) | `PASS` | name='production-planner', description_len=272 |
+| Skill Sections (production-planner) | `PASS` | All 8 required sections present |
+| Skill Shared Refs (production-planner) | `PASS` | Verified 11 shared refs |
+| Skill Frontmatter (character-world-designer) | `PASS` | name='character-world-designer', description_len=284 |
+| Skill Sections (character-world-designer) | `PASS` | All 8 required sections present |
+| Skill Shared Refs (character-world-designer) | `PASS` | Verified 7 shared refs |
+| Skill Frontmatter (asset-production) | `PASS` | name='asset-production', description_len=292 |
+| Skill Sections (asset-production) | `PASS` | All 8 required sections present |
+| Skill Shared Refs (asset-production) | `PASS` | Verified 6 shared refs |
+| Skill Frontmatter (animation-director) | `PASS` | name='animation-director', description_len=300 |
+| Skill Sections (animation-director) | `PASS` | All 8 required sections present |
+| Skill Shared Refs (animation-director) | `PASS` | Verified 7 shared refs |
+| Skill Frontmatter (audio-director) | `PASS` | name='audio-director', description_len=295 |
+| Skill Sections (audio-director) | `PASS` | All 8 required sections present |
+| Skill Shared Refs (audio-director) | `PASS` | Verified 6 shared refs |
+| Skill Frontmatter (video-editor) | `PASS` | name='video-editor', description_len=349 |
+| Skill Sections (video-editor) | `PASS` | All 8 required sections present |
+| Skill Shared Refs (video-editor) | `PASS` | Verified 4 shared refs |
+| Skill Frontmatter (quality-controller) | `PASS` | name='quality-controller', description_len=289 |
+| Skill Sections (quality-controller) | `PASS` | All 8 required sections present |
+| Skill Shared Refs (quality-controller) | `PASS` | Verified 6 shared refs |
+| Skill Frontmatter (publishing-studio) | `PASS` | name='publishing-studio', description_len=358 |
+| Skill Sections (publishing-studio) | `PASS` | All 8 required sections present |
+| Skill Shared Refs (publishing-studio) | `PASS` | Verified 3 shared refs |
+| Gemini Edition Root SKILL.md | `PASS` | dist/gemini/uaas/SKILL.md |
+| Gemini Frontmatter | `PASS` | name='uaas', description_len=598 |
+| Gemini SKILL.md Links | `PASS` | All 38 relative links resolve |
+| Gemini Capability Honesty | `PASS` | Explicitly separates workflow instructions from native Gemini generation capabilities |
+| Gemini Script-Free Check | `PASS` | Zero scripts or executable files found in dist/gemini/uaas/ |
+| Spec Parity (01-modes-and-workflow.md) | `PASS` | Identical between shared/ and Gemini Edition |
+| Spec Parity (02-aspect-ratio-rules.md) | `PASS` | Identical between shared/ and Gemini Edition |
+| Spec Parity (03-tool-capability-detection.md) | `PASS` | Identical between shared/ and Gemini Edition |
+| Spec Parity (04-character-world-consistency.md) | `PASS` | Identical between shared/ and Gemini Edition |
+| Spec Parity (05-animation-and-audio-standards.md) | `PASS` | Identical between shared/ and Gemini Edition |
+| Spec Parity (06-quality-control-and-delivery.md) | `PASS` | Identical between shared/ and Gemini Edition |
+| Spec Parity (07-platform-support.md) | `PASS` | Identical between shared/ and Gemini Edition |
+| Template Parity (production-brief.md) | `PASS` | Identical between shared/ and Gemini Edition |
+| Template Parity (character-bible.md) | `PASS` | Identical between shared/ and Gemini Edition |
+| Template Parity (world-bible.md) | `PASS` | Identical between shared/ and Gemini Edition |
+| Template Parity (script.md) | `PASS` | Identical between shared/ and Gemini Edition |
+| Template Parity (storyboard.md) | `PASS` | Identical between shared/ and Gemini Edition |
+| Template Parity (scene-breakdown.md) | `PASS` | Identical between shared/ and Gemini Edition |
+| Template Parity (asset-list.md) | `PASS` | Identical between shared/ and Gemini Edition |
+| Template Parity (audio-plan.md) | `PASS` | Identical between shared/ and Gemini Edition |
+| Template Parity (quality-control-report.md) | `PASS` | Identical between shared/ and Gemini Edition |
+| Template Parity (final-delivery-report.md) | `PASS` | Identical between shared/ and Gemini Edition |
+| Production Brief Fields (26) | `PASS` | All 26 required fields present |
+| Character Bible Fields (10) | `PASS` | All 10 continuity fields present |
+| Quality Control 4 Pillars | `PASS` | Story, Visual, Audio, Technical sections verified |
+| Aspect Ratio Policy Consistency | `PASS` | Verified across 6 core files |
+| Documentation Exists (README.md) | `PASS` | README.md |
+| Documentation Exists (LICENSE) | `PASS` | LICENSE |
+| Documentation Exists (CONTRIBUTING.md) | `PASS` | CONTRIBUTING.md |
+| Documentation Exists (CHANGELOG.md) | `PASS` | CHANGELOG.md |
+| Documentation Exists (docs/architecture.md) | `PASS` | docs/architecture.md |
+| Documentation Exists (docs/gemini-compatibility.md) | `PASS` | docs/gemini-compatibility.md |
+| Documentation Exists (docs/antigravity-setup.md) | `PASS` | docs/antigravity-setup.md |
+| Documentation Exists (docs/production-workflow.md) | `PASS` | docs/production-workflow.md |
+| Documentation Exists (docs/limitations.md) | `PASS` | docs/limitations.md |
+| Documentation Relative Links | `PASS` | All relative documentation links resolve |

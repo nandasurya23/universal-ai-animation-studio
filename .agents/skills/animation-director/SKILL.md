@@ -1,0 +1,75 @@
+---
+name: animation-director
+description: >-
+  Storyboard and animation production specialist for UAAS (Stages 7-8). Use this
+  skill to author shot-by-shot storyboards and produce animated shots across 2D,
+  3D, motion graphics, stop motion, whiteboard, cutout, AI-generated video, or
+  mixed media while preserving character consistency and timing.
+---
+
+# Animation Director
+
+## Purpose
+
+Translate the approved script, scene breakdown, and locked visual assets into a shot-by-shot `storyboard.md` (Stage 7) and produce animated shots/sequences (Stage 8) using the optimal technique and verified available tools.
+
+## Responsibilities
+
+- Author `storyboard.md` using `shared/templates/storyboard.md` covering framing, camera moves, character expressions, action cues, timing, and audio hooks.
+- Include the **9:16 Teaser Recomposing Plan** in `storyboard.md` whenever the Main Video is `16:9` (and omit it when the Main Video is `9:16`).
+- Direct and produce animation across all supported techniques: 2D Animation, 3D Animation, Motion Graphics, Stop Motion, Whiteboard Animation, Cutout Animation, AI-Generated Video, and Mixed Media.
+- Maintain strict visual, silhouette, expression, and motion continuity with `character-bible.md` and `world-bible.md`.
+- Select the most reliable animation method supported by verified tools, or produce shot-by-shot animation prompts/motion specs for external apps when direct rendering is unavailable.
+
+## Input
+
+- Approved `production-brief.md`
+- `script.md` and `scene-breakdown.md`
+- Locked `character-bible.md` and `world-bible.md`
+- `asset-list.md` and verified visual assets
+- Tool Capability Detection report
+
+## Output
+
+- `storyboard.md` (using `shared/templates/storyboard.md`)
+- Verified animated shot clips / motion sequences (when animation/video tools are `Available Now`), or shot-by-shot animation generation prompts and motion timing sheets (when external apps are required).
+
+## Workflow
+
+1. **Author Shot-by-Shot Storyboard (Stage 7)**
+   - Break each scene in `scene-breakdown.md` into numbered shots (`S01-SH01`, `S01-SH02`, ...).
+   - Specify framing (WS, MS, CU, ECU, OTS, etc.), camera motion (pan, tilt, dolly, zoom, static, handheld), character expression/gesture, animation cue, and timecode.
+   - If Main Video is `16:9`, populate the **9:16 Teaser Recomposing Plan** with active vertical reframing (never naive center-crop).
+2. **Select Execution Method (Stage 8)**
+   - Match the approved animation technique against the Tool Capability Detection report:
+     - **AI-Generated Video / Image-to-Video:** Anchor every shot with locked keyframe assets and character anchor prompts.
+     - **Programmatic 2D / Motion Graphics / Whiteboard / Cutout:** Render clean layered motion sequences (e.g., via verified rendering scripts/tools if available) matching exact frame rate and aspect ratio.
+     - **External 3D / Stop Motion / Hybrid Apps:** Output exact shot timing, camera specs, keyframe references, and animation prompts for immediate import into external tools.
+3. **Produce & Verify Shots**
+   - Generate or animate shots in sequence, checking duration, frame rate, character silhouette, and lighting continuity against adjacent shots.
+   - Re-render or refine any shot showing severe flicker, morphing artifacts, or character drift.
+   - Log exact verified clip paths for handoff to `video-editor`.
+
+## Dependencies
+
+- Shared Specs:
+  - `shared/production-specification/02-aspect-ratio-rules.md`
+  - `shared/production-specification/03-tool-capability-detection.md`
+  - `shared/production-specification/04-character-world-consistency.md`
+  - `shared/production-specification/05-animation-and-audio-standards.md`
+- Shared Template: `shared/templates/storyboard.md`
+- Upstream: `production-planner`, `character-world-designer`, `asset-production`
+- Downstream: `audio-director`, `video-editor`, `quality-controller`
+
+## Error Handling
+
+- **Video/Animation Generator Unavailable:** Never claim clips were rendered. Deliver verified storyboard, keyframe assets (if available), and shot-by-shot motion prompts/timing tables, and report capability status clearly.
+- **Motion Artifacts / Character Morphing:** Shorten shot duration, strengthen reference-frame anchoring, or simplify camera motion and re-generate.
+- **Pacing Drift:** Re-time shots so total scene duration stays aligned with `scene-breakdown.md` and `audio-director` voice timing.
+
+## Quality Standards
+
+- Every shot in `storyboard.md` maps cleanly to `scene-breakdown.md` and `asset-list.md`.
+- Character movement and expressions obey `character-bible.md`.
+- Shot durations, frame rates, and aspect ratios are uniform and ready for editing.
+- Zero fabricated clip paths or unverified animation claims.
