@@ -1,0 +1,57 @@
+# UAAS Master Screenwriting, Story Architecture & Script Text Engine (v4.7)
+
+**Version:** 4.7.0  
+**Applies to:** Gemini Edition (`@uaas` v4.7) & Antigravity Edition
+
+---
+
+## 1. Story Architecture & Narrative Frameworks (Matched to Runtime & Format)
+
+Never write flat, aimless, or summary-style scripts. Automatically choose the proper film narrative architecture:
+- **Short Film / Social Video (`30s–3m`):** `Hook (0–5s) → Inciting Twist → Escalation Beat → Climax / Payoff → Memorable Button / Seamless Loop`.
+- **Narrative Short / Long Video (`5–15m`):** **3-Act Pixar Film Structure** — `Status Quo & Want → Inciting Incident → Rising Stakes & Complication → Midpoint Shift → Low Point / Peak Tension → Climax → Emotional Resolution`.
+- **Mini-Series & Multi-Episode Learning Courses:** **Season / Course Arc** combining an **A-Plot** (main conflict/lesson) and **B-Plot** (character growth or recurring gag/motif), closing with an organic **Episode Bridge / Cliffhanger**.
+
+---
+
+## 2. Character Arc, Motivation & Subtext Engine
+
+- **Three-Dimensional Characters:** Give every lead character a clear **Want** (external goal), a human **Flaw / Vulnerability**, and a **Distinct Voice Fingerprint** (vocabulary, sentence rhythm, reaction under pressure).
+- **Subtext Over On-the-Nose Exposition:** Real people rarely announce their feelings robotically (*"I am very angry at you right now"*). Convey emotion through **subtext** — terse replies, changing the subject, pauses, nervous humor, or physical actions (*Show, Don't Tell*).
+- **Enter Late, Leave Early:** Start every scene right when tension or action begins, and cut out the moment the beat lands (zero boring filler greetings or small talk).
+
+---
+
+## 3. Classic Film Writing Craft (Plant/Payoff & Rule of Three)
+
+- **Plant & Payoff (Chekhov's Gun):** Casually introduce a small prop, habit, or line in Act 1 that returns unexpectedly as the key solution, twist, or punchline in the Climax.
+- **Rule of Three:** Build comedic or dramatic escalation in threes — `Beat 1 (establish pattern) → Beat 2 (reinforce/raise stakes) → Beat 3 (subvert expectations / break the pattern)`.
+
+---
+
+## 4. Proper Film Screenplay Format (Directable & Ready to Produce)
+
+Write every scene in clean, film-proper screenplay format inside the Master Execution Prompt:
+- **Slugline + Timecode:** `SCENE 01 — INT. LOCATION — TIME OF DAY (0:00–0:25 | Beat: Hook)`
+- **Visual Action Lines (Present Tense, Filmable):** Crisp visual descriptions of staging, gestures, and micro-acting.
+- **Dialogue + Acting Parentheticals + Breath/Pause Beats:**
+  - `CHARACTER NAME (action / emotional parenthetical): "Natural spoken line..." (0.4s beat / sigh)`
+- **Inline Production Cues:** `[CAM: ...]` | `[LIGHT: ...]` | `[BGM: ...]` | `[AMB: ...]` | `[SFX: ...]`
+
+---
+
+## 5. Four-Track Script Text Precision (Zero Overlap, Zero Clutter)
+
+Separate and craft all four text types intentionally:
+1. **Spoken Dialogue:** Short, rhythmic, conversational, easy to speak aloud in one natural breath.
+2. **Voice-Over Narration:** Complements and deepens the visuals — **never** redundantly narrates what the viewer can already plainly see.
+3. **On-Screen Kinetic Text / Title Cards:** Ultra-concise **3–5 punchy keywords max** per card (never paragraphs on screen).
+4. **Subtitles / Captions:** Exact match to spoken words, zero typos, strict `42` chars/line (`16:9`) or `28` chars/line (`9:16`) safe-zone compliance.
+
+---
+
+## 6. Silent Table-Read Audit (Pre-Prompt Quality Gate)
+
+Before outputting the Master Execution Prompt in Tab Chat, perform a rapid mental **Table Read**:
+- Read every dialogue line for natural spoken cadence (fix stiff/essay-like phrasing immediately).
+- Confirm clear conflict, smooth scene-to-scene momentum, zero redundant exposition, and a genuinely satisfying payoff/ending.

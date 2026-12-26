@@ -141,3 +141,12 @@ Never allow robotic, stiff, linear, or static-monotonous camerawork. Direct ever
 - **No Repeated Identical Framing:** Never hold the exact same shot size and camera angle across consecutive beats; vary naturally (`Wide Establishing → Medium Two-Shot → Close-Up → Over-the-Shoulder → Detail Cutaway`).
 - **Headroom & Lead Room:** Maintain balanced headroom (character heads neither cramped against the top edge nor sunk too low) and proper lead/looking room in the direction characters face or look — in both `16:9` and `9:16`.
 - **Viewer Comfort:** Keep camera motion purposeful and eye-friendly (zero nauseating random shaking or jitter).
+
+### E. Master Cinematographer / DoP Upgrades (v4.6)
+- **Lens Psychology & Subtle Optical Feel:** Match simulated focal length to emotion — *Wide 24mm feel* for scale, absurd comedy, or claustrophobic horror vs. *Portrait 50–85mm feel* (creamy shallow-depth bokeh) for intimate drama and dialogue, plus subtle natural lens flare on bright light sources.
+- **Emotional Vertical Camera Angles:** Use **Low Angle** (authority, grandeur, threat), **High Angle** (vulnerability, panic, isolation), **Eye-Level** (equal empathy), and **Overhead / Top-Down** (desk layouts, maps, clever reveals).
+- **Format-Aware Camera Blocking (`16:9` vs. `9:16`):**
+  - `16:9` Widescreen: prioritize horizontal tracking pans and side-by-side two-shots.
+  - `9:16` Vertical (Reels/TikTok/Shorts): prioritize **Vertical Tilt (up↔down)**, **Stacked Depth Framing** (Character A foreground-lower, Character B/prop midground-upper), and **Dynamic Speaker Cuts** so subjects are never clipped at mobile screen edges.
+- **"Eye-Trace" Cut Continuity:** Position the focal point of Shot B close to where the viewer's eyes rested at the end of Shot A so cuts feel effortless and never cause eye fatigue.
+- **Genre-Specific Camera Tempo Profile:** *Creeping Slow + subtle fear tremor* (Horror), *Silky Slow Dolly* (Drama), *Snappy Whip & Elastic Snap-Zoom* (Comedy), *Crisp Controlled Slide* (Education/Commercial).

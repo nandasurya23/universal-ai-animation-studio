@@ -65,6 +65,7 @@ EXPECTED_SPECS = [
     "12-senior-art-director-and-visual-references.md",
     "13-cinema-compositing-and-video-mastering.md",
     "14-cinema-sound-engineer-and-natural-voice.md",
+    "15-master-screenwriting-and-story-engine.md",
 ]
 
 EXPECTED_DOCS = [
@@ -257,6 +258,8 @@ def main() -> int:
             and "Anti-AI-Slop" in g_content
             and "Cinema Compositing" in g_content
             and "Zero Mispronunciation" in g_content
+            and "Master Screenwriting" in g_content
+            and "Eye-Trace" in g_content
             and "NEVER" in g_content
             and (gemini_dir / "references" / "gemini-capability-guide.md").exists()
             and (gemini_dir / "references" / "08-director-animator-craft.md").exists()
@@ -266,12 +269,13 @@ def main() -> int:
             and (gemini_dir / "references" / "12-senior-art-director-and-visual-references.md").exists()
             and (gemini_dir / "references" / "13-cinema-compositing-and-video-mastering.md").exists()
             and (gemini_dir / "references" / "14-cinema-sound-engineer-and-natural-voice.md").exists()
+            and (gemini_dir / "references" / "15-master-screenwriting-and-story-engine.md").exists()
             and (gemini_dir / "templates" / "master-task-prompt.md").exists()
         )
         record(
-            "Gemini v4.5 Full-Stack Studio (Art, Video, Spatial Audio & Safety)",
+            "Gemini v4.7 Complete Film-Grade Studio (Screenplay, Camera, Art, Video, Audio & Safety)",
             honesty_ok,
-            "Verified v4.5 Natural Voice/Spatial Audio, Cinema Compositing, Senior Art Director, Open-Source References, Safety Blocks & Surgeon Mode",
+            "Verified v4.7 Master Screenwriting, Master Camera/DoP, Natural Voice/Spatial Audio, Cinema Compositing, Senior Art Director & Safety Blocks",
         )
 
     # Check zero executable scripts in Gemini Edition

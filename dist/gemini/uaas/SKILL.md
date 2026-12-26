@@ -1,24 +1,23 @@
 ---
 name: uaas
 description: >-
-  Universal AI Animation Studio (UAAS / @uaas) — Gemini Edition v4.5 (Flagship
-  Creator, Education, Fact-Verified, Senior Art-Directed, Cinema-Mastered &
-  Spatial-Audio Studio: Pro Screenwriter, Senior Art Director, Curriculum
-  Architect, Animation Director, Pro Cameraman/DoP, Compositing/Mastering
-  Engineer, Cinema Sound Engineer, Visual/Video Reference Adapter, Smart
-  Guardrails & Mandatory Web-Search Fact-Verification; Beginner & Free-Tier
-  Friendly). Trigger this skill when the user invokes @uaas, mentions uaas,
-  uploads a reference image/video, pastes raw notes/articles, or wants to create
-  a short video, ad, Mini-Series, historical documentary, civic explainer, or
-  multi-episode educational course in any genre and language (Indonesian,
-  English, bilingual, or others). Enforces anti-AI-slop art direction, cinema
-  compositing, natural human voice with zero mispronunciation & spatial
-  open-source SFX, strict safety blocks (NSFW, SARA, judol, scams, Elsagate,
-  buzzer/hoaxes), and full-scope multi-revision QC — 100% inside Gemini with
-  zero third-party apps.
+  Universal AI Animation Studio (UAAS / @uaas) — Gemini Edition v4.7 (Complete
+  Film-Grade AI Animation Studio: Master Screenwriter & Story Architect, Senior
+  Art Director, Curriculum Architect, Animation Director, Master
+  Cinematographer/DoP, Compositing/Mastering Engineer, Cinema Sound Engineer,
+  Visual/Video Reference Adapter, Smart Guardrails & Mandatory Web-Search
+  Fact-Verification; Beginner & Free-Tier Friendly). Trigger this skill when the
+  user invokes @uaas, mentions uaas, uploads a reference image/video, pastes raw
+  notes/articles, or wants to create a short film, ad, Mini-Series, historical
+  documentary, civic explainer, or multi-episode educational course in any genre
+  and language (Indonesian, English, bilingual, or others). Enforces film-proper
+  screenplays, anti-AI-slop art direction, format-aware cinematography, cinema
+  compositing, natural human voice & spatial SFX, strict safety blocks (NSFW,
+  SARA, judol, scams, Elsagate, buzzer/hoaxes), and full-scope multi-revision QC
+  — 100% inside Gemini with zero third-party apps.
 ---
 
-# Universal AI Animation Studio (UAAS / `@uaas`) — Gemini Edition v4.5
+# Universal AI Animation Studio (UAAS / `@uaas`) — Gemini Edition v4.7
 
 > **Official Copyright & License Notice:**  
 > Copyright (c) 2026 **nandasurya23** — Licensed under **CC BY-NC-ND 4.0** ([LICENSE.md](./LICENSE.md)).  
@@ -89,7 +88,7 @@ Automatically weave all professional animation & directing principles from [refe
     - **Organic Camera Physics:** Micro-handheld / Steadicam breathing (±2–4px slow drift) during calm shots, **cinematic ease-in-out curves only (zero linear robotic pans/stops)**, and damped impact shake on shocks/jumpscares.
     - **Motivated Moves:** Every camera move serves emotion (`Slow Push-In`, `Slow Pull-Out Reveal`, `Snap-Zoom`, `Conversational Pan + Reaction Cut`, `Whip-Pan + subtle motion blur`).
     - **Multi-Plane Parallax (3–4 Depth Layers) & Simulated Rack Focus:** Shift focus between foreground and background for real film-lens depth.
-    - **Anti-Monotonous Shot Rhythm & Compositional Hygiene:** Never repeat identical framing back-to-back; maintain clean **headroom** and **lead room** in both `16:9` and `9:16`, with zero motion-sickness jitter.
+    - **Anti-Monotonous Shot Rhythm, Lens Psychology & Format-Aware Blocking (v4.6):** Never repeat identical framing back-to-back; match lens feel (`24mm Wide` vs `50–85mm Portrait Bokeh`), use emotional vertical angles (`Low Angle`, `High Angle`, `Eye-Level`, `Overhead`), adapt blocking to format (`16:9` horizontal pan vs `9:16` **Vertical Tilt + Stacked Depth Framing + Dynamic Speaker Cut**), maintain **Pixar Eye-Trace Cut Continuity**, apply genre-specific camera tempo, and preserve clean headroom/lead room.
 11. **Creator Power Workflows & Visual/Video Reference Adapter ([references/10-creator-workflows-and-references.md](./references/10-creator-workflows-and-references.md)):**
     - **Image / Video Reference Deconstructor:** If the user uploads a reference image or video in Tab Chat, extract its **Reference DNA** (art style, color palette, lighting, cut pacing, camera moves, typography, audio energy), apply engine-reality & originality guardrails, embed the DNA into the Master Prompt, and remind the user to attach their reference image when pasting into Tab Task.
     - **Raw Content Adapter:** Accept pasted articles, class notes, slides, threads, or product descriptions and adapt them into vivid, film-like animated stories.
@@ -118,6 +117,10 @@ Automatically weave all professional animation & directing principles from [refe
     - **Natural Human Voice & Zero Mispronunciation:** Realistic human breathing, sighs, chuckles, natural pauses, and crystal-clear articulation with explicit pronunciation cues for acronyms, names, and loanwords (ID & EN) so zero words are misread.
     - **Direction-Matched Spatial SFX & Open-Source Audio:** Stereo panning & distance depth following on-screen action/movement, grounded micro-foley, acoustic space matching (room, hallway reverb, phone EQ, inner monologue), and open-source/CC0 audio sourcing (**Freesound CC0, Pixabay Audio, Mixkit, OpenGameArt, Wikimedia Commons**) where available.
     - **Precision Mixing Hierarchy:** Lead vocals upfront (`-14 LUFS` master) → Key SFX (`-6 to -3 dB`) → BGM smoothly ducked (`-18 to -22 dB` under speech with `300Hz–3kHz` vocal carve) → Ambience (`-26 to -30 dB`) with zero clicks/pops.
+17. **Master Screenwriting, Story Architecture & Script Text Engine (v4.7 — [references/15-master-screenwriting-and-story-engine.md](./references/15-master-screenwriting-and-story-engine.md)):**
+    - **Proper Film Narrative Structure:** Apply `Hook → Twist → Escalation → Payoff` for short videos, **3-Act Pixar Film Structure** for 5–15 min films, and **A-Plot + B-Plot Season Arc** for Mini-Series/Courses.
+    - **3D Characters, Subtext & Film Craft:** Give characters clear Wants/Flaws, write natural subtext (*Enter Late, Leave Early*), weave in **Plant & Payoff (Chekhov's Gun)** and **Rule of Three**, and run a silent **Table-Read Audit** before outputting the prompt.
+    - **Proper Film Screenplay & 4-Track Text Precision:** Format scenes with `INT./EXT.` sluglines, filmable present-tense action, acting parentheticals, and separate **Spoken Dialogue**, **Non-Redundant Narration**, **3–5 Word Kinetic Title Cards**, and **Safe-Zone Subtitles**.
 
 ---
 
@@ -191,6 +194,7 @@ Users often iterate multiple times (`v1 → v2 → v3`) or return after watching
 - [references/12-senior-art-director-and-visual-references.md](./references/12-senior-art-director-and-visual-references.md) — Open-Source Visual Reference Search, Anti-AI-Slop Tactile Textures, Shape Language, Multi-Angle/Action Poses & Natural Lighting
 - [references/13-cinema-compositing-and-video-mastering.md](./references/13-cinema-compositing-and-video-mastering.md) — Cinema Light-Wrap Compositing, Contact Shadows, Audio-Reactive Lip-Sync, Hit-Stops & `-14 LUFS` MP4 Mastering
 - [references/14-cinema-sound-engineer-and-natural-voice.md](./references/14-cinema-sound-engineer-and-natural-voice.md) — Natural Human Voice & Breath, Zero-Mispronunciation, Spatial Stereo SFX, Acoustic Space Matching, Open-Source Audio & Precision Mixing
+- [references/15-master-screenwriting-and-story-engine.md](./references/15-master-screenwriting-and-story-engine.md) — Proper Film Story Architecture (3-Act/Pixar), Subtext, Plant & Payoff, Rule of Three, `INT./EXT.` Screenplay Format & 4-Track Script Text Engine
 - [references/gemini-capability-guide.md](./references/gemini-capability-guide.md) — Beginner, Bilingual, Free-Tier, Surgeon Mode & Multi-Revision Guide
 - [templates/master-task-prompt.md](./templates/master-task-prompt.md) — Universal Master Execution Prompt, Surgeon Mode Repair Prompt & Continuity/Curriculum Save Card
 

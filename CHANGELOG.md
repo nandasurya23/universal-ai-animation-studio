@@ -4,6 +4,14 @@ All notable changes to **Universal AI Animation Studio (UAAS)** are documented i
 
 The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/) and Semantic Versioning.
 
+## [4.7.0] - 2026-12-26
+
+### Added & Upgraded (Gemini Edition `@uaas` v4.6–v4.7 — Master Camera/DoP & Master Screenwriting Engine)
+- **Master Cinematographer / DoP Upgrades (v4.6)** (`08-director-animator-craft.md`, `SKILL.md`, `master-task-prompt.md`):
+  - Added **Lens Psychology** (`24mm Wide` vs `50–85mm Portrait Bokeh`), **Emotional Vertical Angles** (`Low Angle`, `High Angle`, `Eye-Level`, `Overhead`), **Format-Aware Blocking** (`16:9` horizontal pan vs `9:16` Vertical Tilt + Stacked Depth Framing + Dynamic Speaker Cut), **Pixar Eye-Trace Cut Continuity**, and **Genre-Specific Camera Tempo Profiles**.
+- **Master Screenwriting, Story Architecture & Script Text Engine (v4.7)** (`shared/production-specification/15-master-screenwriting-and-story-engine.md` synced to `dist/gemini/uaas/references/`):
+  - Enforces film-proper narrative structures (`Hook-Twist-Payoff`, **3-Act Pixar Story Spine**, and **A-Plot + B-Plot Season Arcs**), 3D character Wants/Flaws, natural **Subtext** (*Enter Late, Leave Early*), **Plant & Payoff (Chekhov's Gun)**, **Rule of Three**, proper `INT./EXT.` film screenplay format, **4-Track Script Text Precision** (Spoken Dialogue, Non-Redundant Narration, 3–5 word Kinetic Cards, Safe-Zone Subtitles), and a pre-prompt **Silent Table-Read Audit**.
+
 ## [4.5.0] - 2026-12-26
 
 ### Added & Upgraded (Gemini Edition `@uaas` v4.5 — Cinema Sound Engineer, Natural Human Voice & Open-Source Audio Engine)

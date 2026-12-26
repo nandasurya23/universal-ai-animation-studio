@@ -1,4 +1,4 @@
-# Master Execution Prompt Template v4.5 (Senior Art Direction + Cinema Compositing + Natural Voice & Spatial Audio + Full Screenplay + Fact-Verified Lock + Surgeon Mode)
+# Master Execution Prompt Template v4.7 (Master Film Screenplay + Master Camera/DoP + Senior Art Direction + Cinema Compositing + Natural Voice & Spatial Audio + Fact-Verified Lock + Surgeon Mode)
 
 > **Instructions for UAAS in Tab Chat:**  
 > 1. Write the entire generated prompt in the **natural language of the target video** (Bahasa Indonesia, English, other language, or clearly tagged Bilingual).  
@@ -51,7 +51,7 @@ DIRECTOR'S CRAFT, SENIOR ART DIRECTION & PRO ANIMATION METHOD (ANTI-AI-SLOP & ZE
    - Organic Camera Physics: Micro-handheld / Steadicam breathing (±2–4px subtle floating drift in calm shots), smooth cinematic ease-in-out curves ONLY (FORBID stiff linear robotic pans or abrupt stops), and damped impact shake on shocks/jumpscares/punchlines.
    - Motivated Camera Moves & Multi-Plane Parallax (3–4 Depth Layers): Purposeful Slow Push-In, Slow Pull-Out Reveal, Snap-Zoom, Conversational Pan + Reaction Cuts, Foreground Wipes, Match Cuts, 2–4 frame Impact Hit-Stops on peak shocks/impacts, and Simulated Rack Focus while locking 180-degree character left-right positions and room landmarks.
    - Cinema Compositing Pass & Contact Shadows: Apply unified Global Color Grade, subtle Edge Light Wrap around characters, Soft Bloom on light sources, subtle organic film grain, Ground Contact Shadows beneath characters/props (anti-floating), living light overlays (monitor glow, lightning, god rays), and spring-eased kinetic typography with crisp contrast backdrops.
-   - Anti-Monotonous Shot Rhythm & Compositional Hygiene: Never repeat identical framing back-to-back (`Wide → Medium → Close-Up → Over-the-Shoulder → Cutaway`); enforce balanced headroom and lead/looking room with zero motion-sickness jitter.
+   - Anti-Monotonous Shot Rhythm, Lens Psychology & Format-Aware Blocking: Never repeat identical framing back-to-back; match lens feel (`24mm Wide` vs `50–85mm Portrait Bokeh`), use emotional vertical angles (`Low Angle`, `High Angle`, `Eye-Level`, `Overhead`), adapt blocking to ratio (`16:9` horizontal pan vs `9:16` Vertical Tilt + Stacked Depth Framing + Dynamic Speaker Cut), preserve Pixar Eye-Trace cut continuity, apply genre-specific camera tempo, and enforce balanced headroom/lead room with zero motion-sickness jitter.
    - Emotional Color Script & Show, Don't Tell: [Color & lighting progression across Setup → Conflict → Climax → Resolution], plus brief visual metaphor cutaways for abstract ideas or punchlines.
    - Retention Pacing: [For social media: Pattern Interrupt every 8–15 seconds. Include 0.3–0.8s reaction holds after major beats.]
 4. Broadcast & Social MP4 Mastering: Auto-render into final ready-to-watch, ready-to-download MP4 (`H.264 High Profile, yuv420p, +faststart`, crisp high-clarity bitrate, `AAC 48 kHz Stereo` normalized to `-14 LUFS` with `-1.0 dBTP` ceiling).
@@ -76,26 +76,28 @@ CONCEPT, COLOR SCRIPT, REFERENCE DNA, BRAND LOCK & LOCKED CHARACTER ANCHORS:
   1. [Character 1 — Name, Role, Visual Anchor (exact hair, face, outfit, colors, accessories), Personality, Locked Voice Profile & Speaking Style]
   2. [Character 2 — ...]
 
-FULL SCREENPLAY, DIALOGUE, NARRATION & SCENE-BY-SCENE PLOT (TOTAL: [Target Duration] | ANTI-ROBOTIC FILM STYLE):
-*(Note: Perform this like a real cinematic film/story — natural human delivery, expressive timing, creative visual flourishes, zero robotic reading. If Mini-Series, include Episode #[X] of [Total] & Cliffhanger Bridge.)*
+FULL FILM SCREENPLAY, STORY ARCHITECTURE & 4-TRACK SCRIPT TEXT (TOTAL: [Target Duration] | FILM-PROPER & ANTI-ROBOTIC):
+*(Note: Follow proper film narrative structure — 3-Act / Pixar Spine / Hook-Twist-Payoff — with Want/Flaw character arcs, natural subtext, Plant & Payoff, Rule of Three, and Enter Late / Leave Early pacing. Keep On-Screen Kinetic Text concise at 3–5 words max; never let narration redundantly describe what is already obvious on screen.)*
 
-- [Optional — Mini-Series / Learning Curriculum Arc]: Series/Course Title: [Title] | Episode [X] of [Total N] | Target Learner/Audience: [Level] | Episode Learning Objective / Core Takeaway: [What viewer understands or feels by the end] | Next Episode Bridge: [Topic of Ep X+1]
+- [Optional — Mini-Series / Learning Curriculum Arc]: Series/Course Title: [Title] | Episode [X] of [Total N] | A-Plot & B-Plot: [Main Conflict / Growth] | Episode Objective / Takeaway: [...] | Next Episode Bridge: [Topic of Ep X+1]
 
-### Scene 1: [Scene Title] ([0:00 – 0:XX] | Beat: Hook / Setup)
-- **Camera & Visual Action (Show, Don't Tell):** [Shot type, camera move, lighting/color mood, character staging, listening reactions, visual cutaway if any]
-- **Backsound & Ambience:** `[BGM: ...]` | `[AMB: ...]`
-- **Narration / Dialogue Script (Natural Human Delivery):**
-  - **NARRATOR** `[vocal emotion/pace]`: "[Exact natural narration line...]"
-  - **CHARACTER 1** `[vocal emotion/action]`: "[Exact natural dialogue line...]" `[SFX: exact sound cue]`
-  - **CHARACTER 2** `[reaction/emotion]`: "[Exact natural reply...]" `[0.5s reaction hold]`
+### SCENE 01 — [INT./EXT. LOCATION — TIME OF DAY] ([0:00 – 0:XX] | Beat: Hook / Setup)
+- **Director & Camera Plan:** `[CAM: Lens feel, Angle (Low/High/Eye-Level), Move & Eye-Trace]` | `[LIGHT: Motivated light source & Color Script]` | `[ON-SCREEN TEXT: 3–5 words max if any]`
+- **Visual Action (Present Tense, Show Don't Tell):** [Concise filmable staging, multi-angle pose, listening reactions, visual cutaway, Plant/Payoff detail if any]
+- **Soundscape:** `[BGM: ...]` | `[AMB: ...]`
+- **Dialogue & Narration Script (Natural Human Delivery + Pronunciation Cues):**
+  - **NARRATOR** `(vocal emotion/pace)`: "[Concise complementary narration...]"
+  - **CHARACTER 1** `(action / emotional parenthetical)`: "[Natural human line with subtext...]" `(0.4s breath/beat)` `[SFX: direction-matched sound cue]`
+  - **CHARACTER 2** `(listening reaction / emotion)`: "[Natural reply...]"
 
-### Scene 2: [Scene Title] ([0:XX – X:XX] | Beat: Build-up / Escalation)
-- **Camera & Visual Action:** [...]
-- **Backsound & Ambience:** `[BGM: ...]` | `[AMB: ...]`
-- **Narration / Dialogue Script:**
-  - **[SPEAKER]** `[emotion]`: "[Exact dialogue/narration...]" `[SFX: ...]`
+### SCENE 02 — [INT./EXT. LOCATION — TIME OF DAY] ([0:XX – X:XX] | Beat: Build-up / Escalation)
+- **Director & Camera Plan:** `[CAM: ...]` | `[LIGHT: ...]`
+- **Visual Action:** [...]
+- **Soundscape:** `[BGM: ...]` | `[AMB: ...]`
+- **Dialogue & Narration Script:**
+  - **[SPEAKER]** `(parenthetical)`: "[Exact natural line...]" `[SFX: ...]`
 
-[...Continue Scene 3, Scene 4, etc. through Climax/Twist, Resolution, and Ending / Cliffhanger Bridge...]
+[...Continue Scene 03, Scene 04, etc. through Midpoint, Peak/Climax Payoff, and Resolution / Ending / Cliffhanger Bridge...]
 
 FINAL QUALITY & OUTPUT REQUIREMENT:
 After ALL full-scope automated QC checks pass with zero errors across the entire timeline, deliver ONLY the final ready-to-watch, ready-to-download MP4 file(s):
