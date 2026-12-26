@@ -4,6 +4,14 @@ All notable changes to **Universal AI Animation Studio (UAAS)** are documented i
 
 The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/) and Semantic Versioning.
 
+## [8.2.0] - 2026-12-26
+
+### Added (UAAS v8.2 — Engine #41: Hybrid Veo Cinema & Ultra-Quota-Saver AI Video Engine)
+- **Hybrid Veo Cinema & Ultra-Quota-Saver Engine** (`41-hybrid-veo-cinema-and-quota-smart-video-engine.md`, synced to `dist/gemini/uaas/references/` & Antigravity Edition):
+  - **Tier-Aware Quota Budgeter:** Keeps Free/Plus at `0 Veo Clips` (100% Nano Banana 2.5D), locks Gemini AI Pro to `MAX 1 Veo Clip/Video` Ultra-Saver Mode (preserving Pro's ~3–5/day limit), and allows `2–4` clips for Ultra.
+  - **Ultra-Quota-Saver Multipliers:** Multi-Beat `"1 Clip = 3–4 Cinema Shots"` FFmpeg slicing, `0.6x–0.75x` optical-flow slow-mo stretch (`8s → 11–13s`), seamless crossfade/ping-pong living backdrop loops (`1 clip = 3–15m living background`), reusable cross-episode Veo intro/B-roll bank, and auto-skip Veo when 2.5D suffices.
+  - **Zero-Waste & Audio Integrity:** Mandatory Nano Banana First-Frame Anchor QC before firing Veo (`MAX_VEO_RETRIES = 0`), Veo audio muted and overridden with UAAS 4-Layer Dolby Audio & exact lip-sync, seamless LUT/grain/transition matching, and automatic graceful fallback to 2.5D if Veo quota runs out.
+
 ## [8.1.0] - 2026-12-26
 
 ### Added (UAAS v8.1 — Indonesian Natural Slang & Speech Register Engine: `Gue–Lu` / Gaul Ready)

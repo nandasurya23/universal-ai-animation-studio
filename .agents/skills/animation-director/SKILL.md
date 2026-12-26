@@ -68,6 +68,7 @@ Translate the approved script, scene breakdown, and locked visual assets into a 
   - `shared/production-specification/36-action-choreography-combat-and-sakuga-engine.md`
   - `shared/production-specification/37-stylized-art-movement-and-mixed-media-engine.md`
   - `shared/production-specification/39-original-musicality-jingle-rap-and-rhythm-engine.md`
+  - `shared/production-specification/41-hybrid-veo-cinema-and-quota-smart-video-engine.md`
 - Shared Template: `shared/templates/storyboard.md`
 - Upstream: `production-planner`, `character-world-designer`, `asset-production`
 - Downstream: `audio-director`, `video-editor`, `quality-controller`

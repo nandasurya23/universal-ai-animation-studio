@@ -91,6 +91,7 @@ EXPECTED_SPECS = [
     "38-series-bible-ip-universe-and-franchise-engine.md",
     "39-original-musicality-jingle-rap-and-rhythm-engine.md",
     "40-accessibility-silent-scroll-and-clarity-engine.md",
+    "41-hybrid-veo-cinema-and-quota-smart-video-engine.md",
 ]
 
 EXPECTED_DOCS = [
@@ -310,6 +311,7 @@ def main() -> int:
             and "Series Bible, IP Universe & Franchise Continuity Engine" in g_content
             and "Original Musicality, Jingle, Rap & Rhythmic Storytelling Engine" in g_content
             and "Accessibility, Silent-Scroll & Multi-Device Clarity Engine" in g_content
+            and "Hybrid Veo Cinema & Ultra-Quota-Saver AI Video Engine" in g_content
             and "NEVER" in g_content
             and (gemini_dir / "references" / "gemini-capability-guide.md").exists()
             and (gemini_dir / "references" / "08-director-animator-craft.md").exists()
@@ -345,12 +347,13 @@ def main() -> int:
             and (gemini_dir / "references" / "38-series-bible-ip-universe-and-franchise-engine.md").exists()
             and (gemini_dir / "references" / "39-original-musicality-jingle-rap-and-rhythm-engine.md").exists()
             and (gemini_dir / "references" / "40-accessibility-silent-scroll-and-clarity-engine.md").exists()
+            and (gemini_dir / "references" / "41-hybrid-veo-cinema-and-quota-smart-video-engine.md").exists()
             and (gemini_dir / "templates" / "master-task-prompt.md").exists()
         )
         record(
-            "Gemini v8.0 Complete 40-Spec Killer Studio (10 New Killer Engines + Full Antigravity Sync)",
+            "Gemini v8.2 Complete 41-Spec Studio (Hybrid Veo Ultra-Quota-Saver + Indonesian Gaul Register + 10 Killer Engines)",
             honesty_ok,
-            "Verified v8.0 Complete 40-Spec Studio across Gemini Edition & Antigravity Edition",
+            "Verified v8.2 Complete 41-Spec Studio across Gemini Edition & Antigravity Edition",
         )
 
     # Check zero executable scripts in Gemini Edition

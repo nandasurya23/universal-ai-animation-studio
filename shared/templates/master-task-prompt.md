@@ -1,4 +1,4 @@
-# Master Execution Prompt Template v8.1 (Complete 40-Spec Killer Studio + Indonesian Gaul/Gue-Lu Natural Register Lock)
+# Master Execution Prompt Template v8.2 (Complete 41-Spec Killer Studio + Optional Hybrid Veo Ultra-Quota-Saver + Indonesian Gaul/Gue-Lu Register)
 
 > **Instructions for UAAS in Tab Chat:**  
 > 1. Write the entire generated prompt in the **natural language of the target video** (Bahasa Indonesia, English, other language, or clearly tagged Bilingual).  
@@ -30,7 +30,7 @@ TECHNICAL SPECIFICATIONS & MANDATORY RULES:
   4. Layer 4 — 3D Binaural Spatial SFX, 3-Part Cinema Hits & Open-Source Audio (-6 to -3 dB):
      - [3D stereo-panned SFX & distance depth (low-pass + reverb tail when far → crisp dry when close), 3-part cinema impacts (Sub-Bass + Mid Punch + High Tail), grounded micro-foley, and CC0 open-source audio references (Freesound CC0, Pixabay, Mixkit, OpenGameArt) where available. Run automated zero-click/zero-pop (5ms crossfades) & zero-overlap scanner.]
 - ABSOLUTE PROHIBITIONS:
-  1. [If using layered asset + code-driven animation: Do NOT use AI video generation models (such as Veo or other AI video generators). / If user explicitly requested AI-generated video, specify their chosen method instead.]
+  1. [Default Free/Plus Mode: Do NOT use AI video generation models (such as Veo); use 100% Nano Banana layered assets + code-driven 2.5D/3D animation. / Optional Hybrid Veo Pro/Ultra Mode ONLY if user selected it: Use AT MOST 1 Veo clip (Pro Ultra-Saver) or 2–4 clips (Ultra) strictly for non-dialogue cinematic Hero Shots/Living Backdrops anchored to a QC-passed Nano Banana First-Frame (`MAX_VEO_RETRIES = 0`), slice 1 clip into 3–4 B-roll beats or `0.6x–0.75x` slow-mo/seamless loop via FFmpeg, mute Veo audio and override with UAAS Dolby audio, match color/grain seamlessly, and auto-fallback to 2.5D if Veo is unavailable or quota-limited.]
   2. Do NOT send raw code folders, raw scripts, project files, or code snippets to the user as the final output.
   3. Do NOT instruct the user to perform any manual steps or use any third-party external apps (no installing packages, no running scripts, no manual audio/video merging, no external rendering). Execute the entire pipeline — visual assets, animation, voice acting, music, SFX, full-scope automatic QC, and final MP4 rendering — 100% automatically end-to-end.
   4. ZERO PROHIBITED CONTENT: Strictly ensure all generated visuals, character designs/outfits/poses, dialogue, narration, and subtitles contain ZERO NSFW/sexual content, ZERO SARA hate/mockery/stereotyping, ZERO gambling/judol/scam promotions, ZERO copyrighted character copies, and ZERO body-shaming, profanity, or false medical/financial overclaims.

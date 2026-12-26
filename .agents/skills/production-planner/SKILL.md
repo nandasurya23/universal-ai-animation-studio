@@ -61,6 +61,7 @@ Convert approved creative direction into an actionable, technically grounded pro
   - `shared/production-specification/10-creator-workflows-and-references.md`
   - `shared/production-specification/19-zero-compromise-performance-and-token-efficiency.md`
   - `shared/production-specification/22-short-form-mini-series-and-long-form-engine.md`
+  - `shared/production-specification/41-hybrid-veo-cinema-and-quota-smart-video-engine.md`
 - Shared Templates:
   - `shared/templates/production-brief.md`
   - `shared/templates/scene-breakdown.md`
