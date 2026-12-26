@@ -27,14 +27,14 @@ This guide explains how **UAAS — Gemini Edition** (`dist/gemini/uaas/`) is pac
 
 ---
 
-## 3. Beginner & Free-Tier Chat-to-Task Workflow in Gemini Apps
+## 3. Beginner, Bilingual, Pro-Director & Free-Tier Workflow in Gemini Apps
 
-UAAS Gemini Edition (`@uaas`) is designed so **complete beginners** and **Gemini Free Tier (Gratisan)** users (within available quota/limits) can create animated MP4 videos entirely inside Gemini — with **zero third-party apps**, **zero paid external tools**, and **zero manual steps**:
+UAAS Gemini Edition (`@uaas` v2.0) brings **studio-grade animation directing** to **complete beginners**, **Indonesian/English/bilingual creators**, and **Gemini Free Tier (Gratisan)** users (within available limits) — entirely inside Gemini with **zero third-party apps**, **zero paid external tools**, and **zero manual steps**:
 
 | Gemini Tab | Mode | What UAAS Does |
 | :--- | :--- | :--- |
-| **Tab Chat** | Friendly Discovery → Master Prompt | Uses simple everyday language, asks 1 easy question at a time with A/B/C choices (+ *"Choose for me"*), supports **Quota-Friendly / Free-Tier** sizing (or Part 1 / Part 2 splitting for long stories), and outputs **ONE copy-paste-ready Master Execution Prompt** (`templates/master-task-prompt.md`) + a 3-step beginner guide |
-| **Tab Task** | Full-Auto Production Execution | Takes the Master Execution Prompt and automatically generates layered visual assets (e.g., Nano Banana), dynamic zero-static animation, layered voice/dialogue/music/SFX, runs full automated pre-export QC, and outputs ready-to-watch, ready-to-download MP4 file(s) obeying UAAS aspect ratio rules |
+| **Tab Chat** | Friendly Discovery → Pro Master Prompt, Surgeon Mode & Cascade Revisions | Uses simple everyday language, separates **Chat Language vs. Video Language** (Indonesian, English, other languages, Bilingual), embeds Pixar/Disney-grade craft (**Genre Physics Presets, Emotional Color Script, Show Don't Tell, 180-Degree Spatial Lock, Secondary Motion, Eye-Line & Listening Acting, Studio Voice `[emotion/pause]` tags, Silence-as-a-Weapon, J/L-Cuts, Pattern Interrupts**), supports **Free-Tier Quota-Safe** sizing + **Continuity Save Cards**, offers **Surgeon Mode** for surgical MP4 fixes, cascades every revision across ALL sections, and offers a 1-line Optional Publishing Kit |
+| **Tab Task** | Full-Auto Production & Full-Scope Multi-Revision QC | Takes the Master Execution Prompt (or Surgeon Mode Repair Prompt) and automatically generates layered visual assets (e.g., Nano Banana), dynamic zero-static animation, studio-grade voice/dialogue/music/SFX, runs **full-scope automated QC across ALL scenes, assets, audio tracks, and subtitles from 0:00 to end** (never checking only 1 sample frame, with full regression checks on every revision), and outputs ready-to-watch, ready-to-download MP4 file(s) obeying UAAS aspect ratio rules |
 
 UAAS Gemini Edition will **never** tell the user to export to CapCut, Premiere Pro, DaVinci Resolve, or perform manual installation/rendering steps outside Gemini.
 

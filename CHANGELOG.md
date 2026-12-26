@@ -4,6 +4,29 @@ All notable changes to **Universal AI Animation Studio (UAAS)** are documented i
 
 The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/) and Semantic Versioning.
 
+## [2.0.0] - 2026-12-26
+
+### Added & Upgraded (Gemini Edition `@uaas` v2.0 — Pro Director & Senior Animator Engine)
+- **Director & Animator Craft Specification** (`shared/production-specification/08-director-animator-craft.md` synced to `dist/gemini/uaas/references/`):
+  - **Genre-Adaptive Physics, Lighting & Audio Presets** across Comedy, Drama, Horror/Mystery, Education/Explainer/Ad, Action/Sci-Fi/Fantasy, and Documentary/History.
+  - **Director's Camera Vocabulary & Visual Metaphor Cutaways** (`Wide Establishing`, `Medium Two-Shot`, `Dramatic Close-Up`, `Split-Screen`, `Dutch Angle`, `Freeze-Frame + Spotlight`).
+  - **Studio-Grade Voice Acting & Audio Transitions** (`[emotion]` & `[pause]` tags, **Silence-as-a-Weapon**, smooth **J-Cut / L-Cut** bridges).
+  - **Retention & Viral Pacing Engine** (Pattern Interrupt every 8–15s for social platforms + optional **Loopable Ending** for `9:16` Shorts/Reels/TikTok).
+  - **Pro Animator Principles:** Secondary Motion (`Anticipation → Action → Follow-Through`), **Eye-Line Match**, **Listening Acting**, and **Staging / Silhouette Readability**.
+  - **Visual Storytelling:** `"Show, Don't Tell"`, **Emotional Color Script**, and **Rule of Thirds & Depth of Field**.
+  - **Spatial Continuity & Rhythm:** **180-Degree Rule & Spatial Lock** + `Setup → Build-up → Peak/Turn → Release` Beat Sheet with **0.3–0.8s Reaction Holds**.
+- **Surgeon Mode (Targeted Repair + Full Regression QC):** Added dedicated Surgeon Mode workflow and prompt template in `master-task-prompt.md` for fixing specific defects in already-rendered MP4s while locking working scenes and running full `0:00 → End` regression QC.
+- **Optional Publishing Kit Offer:** Lightweight 1-line opt-in offer after Master Prompt delivery for platform-tailored Titles, Captions/Descriptions, and Thumbnail concepts (zero YouTube bias).
+
+## [1.1.0] - 2026-12-26
+
+### Added & Upgraded (Gemini Edition `@uaas`)
+- **Dual-Language & Multi-Language Control:** Auto-detects chat language and separates Chat Language vs. Video Language (Bahasa Indonesia, English, other languages, and Bilingual audio+subtitle mode).
+- **Beginner-First & Gemini Free-Tier Support:** Jargon-free guidance with A/B/C choices (+ "Choose for me"), Quota-Safe sizing for Gemini Gratisan, and **Continuity Save Cards** for multi-part / episodic series.
+- **Pacing & Visual Guardrails:** ~130–145 words/minute duration balancing, Locked Character Visual Anchor Blocks, Auto-Hook Openers, and subtitle safe-margin character limits (`42` chars/line for `16:9`, `28` for `9:16`).
+- **Advanced Multi-Revision & Full-Scope Regression QC:** Cascade Prompt Sync across all sections on every Tab Chat revision, and mandatory **Full-Scope QC** in Tab Task auditing ALL scenes, ALL visual assets, ALL audio tracks, ALL subtitles, and ALL transitions from `0:00` to end (never checking only 1 sample frame), including full regression re-checks after every revision.
+- **Ready-to-Upload Package:** Built clean `dist/gemini/uaas.zip` with `SKILL.md` at archive root.
+
 ## [1.0.0] - 2026-12-26
 
 ### Added

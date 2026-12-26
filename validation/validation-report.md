@@ -1,8 +1,8 @@
 # UAAS Validation Report
 
-- **Generated:** 2026-12-26 05:00:34 UTC
+- **Generated:** 2026-12-26 05:23:13 UTC
 - **Overall Status:** `PASS`
-- **Total Checks:** 68 (`68` passed, `0` failed)
+- **Total Checks:** 69 (`69` passed, `0` failed)
 
 ---
 
@@ -42,9 +42,9 @@
 | Skill Sections (publishing-studio) | `PASS` | All 8 required sections present |
 | Skill Shared Refs (publishing-studio) | `PASS` | Verified 3 shared refs |
 | Gemini Edition Root SKILL.md | `PASS` | dist/gemini/uaas/SKILL.md |
-| Gemini Frontmatter | `PASS` | name='uaas', description_len=775 |
-| Gemini SKILL.md Links | `PASS` | All 22 relative links resolve |
-| Gemini Chat-to-Task Workflow | `PASS` | Verified Chat-to-Task Master Execution Prompt workflow with zero third-party app instructions |
+| Gemini Frontmatter | `PASS` | name='uaas', description_len=812 |
+| Gemini SKILL.md Links | `PASS` | All 24 relative links resolve |
+| Gemini v2.0 Pro Director & Chat-to-Task Workflow | `PASS` | Verified v2.0 Pro Director craft, Surgeon Mode, and Chat-to-Task workflow with zero third-party app instructions |
 | Gemini Script-Free Check | `PASS` | Zero scripts or executable files found in dist/gemini/uaas/ |
 | Spec Parity (01-modes-and-workflow.md) | `PASS` | Identical between shared/ and Gemini Edition |
 | Spec Parity (02-aspect-ratio-rules.md) | `PASS` | Identical between shared/ and Gemini Edition |
@@ -53,6 +53,7 @@
 | Spec Parity (05-animation-and-audio-standards.md) | `PASS` | Identical between shared/ and Gemini Edition |
 | Spec Parity (06-quality-control-and-delivery.md) | `PASS` | Identical between shared/ and Gemini Edition |
 | Spec Parity (07-platform-support.md) | `PASS` | Identical between shared/ and Gemini Edition |
+| Spec Parity (08-director-animator-craft.md) | `PASS` | Identical between shared/ and Gemini Edition |
 | Template Parity (production-brief.md) | `PASS` | Identical between shared/ and Gemini Edition |
 | Template Parity (character-bible.md) | `PASS` | Identical between shared/ and Gemini Edition |
 | Template Parity (world-bible.md) | `PASS` | Identical between shared/ and Gemini Edition |
