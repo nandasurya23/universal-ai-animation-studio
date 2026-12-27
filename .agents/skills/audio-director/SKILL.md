@@ -19,6 +19,7 @@ Design, produce, and verify all audio layers and synchronized subtitles in Stage
 - Support all seven UAAS audio elements as needed by the Production Brief: Narration, Dialogue, Voice Acting, Music (BGM), Sound Effects (SFX), Ambient Sound, and Subtitles.
 - Enforce locked character voice profiles from `character-bible.md`, natural human voice acting with zero mispronunciation (`14-cinema-sound-engineer-and-natural-voice.md`), expressive human emotions (crying/sobbing, 3-level anger, 4-type laughter, whispers/gasps, sighs, mid-sentence shifts) & Dolby-style multi-band sidechain/3D spatial mixing (`25-expressive-voice-acting-and-dolby-audio-engine.md`), genre audio playbooks (`30-dedicated-genre-playbook-engines.md`), and Audio-First Master Clock timing (`<= 50ms` voice/subtitle/lip-sync alignment).
 - Produce verified audio tracks using `Available Now` tools, or deliver complete voice acting scripts, TTS direction sheets, music/SFX cue prompts, and time-coded `.srt`/`.vtt` subtitles when external audio tools or human voice actors are required.
+- Act as **Sound Designer & Music Supervisor** (`80-directorial-decision-and-creative-intelligence-engine.md`): decide intentionally between dialogue, VO, and strategic silence; design grounded foley, purposeful SFX, continuous ambience/room tone, leitmotif/instrumental-only music, J/L-Cut audio bridges, and strict 4-tier mixing priority (Vocals → SFX/Foley → Ducked BGM → Ambience/Room Tone), enforcing Continuity Pillar 9 (Audio Consistency).
 - Ensure proper loudness consistency and music/ambience ducking under speech.
 
 ## Input
@@ -67,6 +68,8 @@ Design, produce, and verify all audio layers and synchronized subtitles in Stage
   - `shared/production-specification/40-accessibility-silent-scroll-and-clarity-engine.md`
   - `shared/production-specification/59-seiyuu-voice-acting-and-iconic-anime-sfx-engine.md`
   - `shared/production-specification/68-film-scoring-leitmotif-and-emotional-soundtrack-engine.md`
+  - `shared/production-specification/77-kb-sound-design-audio-engineering-and-music-scoring.md`
+  - `shared/production-specification/80-directorial-decision-and-creative-intelligence-engine.md`
 - Shared Template: `shared/templates/audio-plan.md`
 - Upstream: `character-world-designer`, `animation-director`, `production-planner`
 - Downstream: `video-editor`, `quality-controller`

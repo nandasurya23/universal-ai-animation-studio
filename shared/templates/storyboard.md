@@ -13,10 +13,10 @@
 
 ## Shot-by-Shot Storyboard
 
-| Shot ID | Scene | Timecode | Visual Frame Description | Framing & Camera Move | Character(s) & Expression | Action / Animation Cue | Dialogue / Narration / SFX | Reference Asset / Image Path |
-| :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
-| `S01-SH01` | Scene 1 | `00:00–00:04` | | | | | | |
-| `S01-SH02` | Scene 1 | `00:04–00:08` | | | | | | |
+| Shot ID | Scene | Timecode | Visual Frame Description | `[IMAGE ANGLE]` + Lens & 180° Gaze Axis (`→`/`←`) | `[CAMERA PLAY]` Move | Character(s) & Expression | Action / Animation Cue | Dialogue / Narration / SFX | Reference Asset / Image Path |
+| :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
+| `S01-SH01` | Scene 1 | `00:00–00:04` | | | | | | | |
+| `S01-SH02` | Scene 1 | `00:04–00:08` | | | | | | | |
 
 ---
 

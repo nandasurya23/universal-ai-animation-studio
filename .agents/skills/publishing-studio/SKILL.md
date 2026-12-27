@@ -56,6 +56,7 @@ Prepare optional, platform-tailored publishing and distribution materials in Sta
   - `shared/production-specification/20-cinematic-vfx-and-visual-storytelling-pack.md`
   - `shared/production-specification/21-commercial-ad-and-education-engine.md`
   - `shared/production-specification/27-typography-motion-graphics-and-thumbnail-engine.md`
+  - `shared/production-specification/79-kb-film-distribution-delivery-and-production-qa.md`
 - Upstream: `studio-orchestrator`, `quality-controller`
 
 ## Error Handling

@@ -15,3 +15,8 @@
 8. **Multi-Camera Virtual Coverage (`A-Cam / B-Cam / C-Cam`):** Cover dialogue scenes across 3 virtual setups (*Master Wide*, *Speaker Close-Up*, *Listener Over-the-Shoulder*) for authentic film editing rhythm.
 9. **Beat-Locked Micro-Pulse Camera (Ads & Montages):** Apply subtle ±1–2% micro-zoom pulses locked precisely to FFT musical kick/beat transients on high-energy cuts.
 10. **Dynamic Safe-Zone Auto-Reframe (`16:9` → `9:16` Subject Tracking):** When generating the mandatory `9:16` teaser from a `16:9` Main Video, smoothly track the active speaker's face coordinates with ease-in-out framing so zero subjects are clipped.
+11. **Practical Lens Optics & Perspective Compression Reference:** Match focal length to spatial psychology in both AI image prompts and Blender cameras:
+    - **`18–24mm` Wide:** Expands spatial depth, exaggerates foreground size, ideal for establishing shots, claustrophobic horror, or absurd comedy.
+    - **`35–50mm` Natural Cinema:** Human-eye perspective with minimal distortion — primary workhorse for OTS and conversational staging.
+    - **`85–135mm` Telephoto / Portrait:** Compresses background distance, isolates faces with creamy shallow DoP (`f/1.8–f/2.8`), ideal for emotional close-ups and dramatic tension.
+12. **180-Degree Shutter Rule for Motion Blur:** Match simulated shutter speed to `1 / (2 × fps)` (e.g., `1/48s` at `24 fps`, `1/60s` at `30 fps`) for natural cinematic motion blur; tighten shutter (crisp/staccato) only for frantic action or horror panic.

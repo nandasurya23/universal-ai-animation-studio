@@ -1,8 +1,8 @@
 # Universal AI Animation Studio (UAAS)
 
-**Universal AI Animation Studio (UAAS v11.5 — Complete 71-Spec Studio: Anti-Front-Facing 7-Angle Cinema Coverage & Nano Banana Camera Lock, Mature 18+ Prestige Thriller, Cinema/Film/Mini-Series/Showrunner, Master Anime, Infinite Imagination, Blender 2.5D EEVEE & Expressive Gemini TTS)** is an AI-driven animation studio framework that turns any idea — from viral shorts, Sitcoms, Anthologies, Multi-Part Docuseries, Mini-Series, Feature Films, and policy-safe 18+ Prestige Thrillers to hyper-dramatic Shonen/Sports anime and epic fantasy — into a structured, high-continuity animated production across **all genres, audiences, languages (including ZERO-Kata-Baku natural Indonesian `Gue–Lu / Gaul`, English, Bilingual & Global Dubbing), 100+ visual styles (plus 15 dedicated Anime sub-styles), live Tab-Task progress tracking (`10% → 100%`), durations, aspect ratios, and platforms**.
+**Universal AI Animation Studio (UAAS v11.5 — Complete 81-Spec Studio: Adaptive 27-Step Production Workflow, Directorial Decision Intelligence, 71 Core Engines + 8 Modular Professional Film/Anime/AI Craft Knowledge Bases, Anti-Front-Facing 7-Angle Cinema Coverage & Nano Banana Camera Lock, Mature 18+ Prestige Thriller, Cinema/Film/Mini-Series/Showrunner, Master Anime, Infinite Imagination, Blender 2.5D EEVEE & Expressive Gemini TTS)** is an AI-driven animation studio framework that turns any idea — from viral shorts, Sitcoms, Anthologies, Multi-Part Docuseries, Mini-Series, Feature Films, and policy-safe 18+ Prestige Thrillers to hyper-dramatic Shonen/Sports anime and epic fantasy — into a structured, high-continuity animated production across **all genres, audiences, languages (including ZERO-Kata-Baku natural Indonesian `Gue–Lu / Gaul`, English, Bilingual & Global Dubbing), 100+ visual styles (plus 15 dedicated Anime sub-styles), live Tab-Task progress tracking (`10% → 100%`), durations, aspect ratios, and platforms**.
 
-UAAS ships in **three synchronized editions** powered by the exact same **71 shared production specifications** and **11 canonical templates**:
+UAAS ships in **three synchronized editions** powered by the exact same **81 shared production specifications** (71 core engines + 8 modular professional Knowledge Base specs + Directorial Decision & Adaptive 27-Step Workflow Engines) and **11 canonical templates**:
 
 1. **Gemini Edition (`dist/gemini/uaas.zip`):** 1 self-contained, script-free Markdown Skill (`@uaas`) for **Gemini Apps** (Tab Chat → Tab Task full-auto MP4 — zero install, beginner & free-tier friendly, plus optional Hybrid Veo Ultra-Quota-Saver mode for Pro/Ultra).
 2. **Antigravity Edition (`.agents/skills/`):** 10 modular specialist Skills orchestrated by `studio-orchestrator`.
@@ -10,7 +10,7 @@ UAAS ships in **three synchronized editions** powered by the exact same **71 sha
 
 ---
 
-## Core Capabilities (71 Studio Specifications)
+## Core Capabilities (81 Studio Specifications)
 
 - **Truly Universal:** Supports comedy, horror, drama, thriller, education, UMKM/commercial ads, documentary, history, kids/fairytale, action/Sakuga, sci-fi, musical/jingle/rap, and any other genre in any language.
 - **Natural Speech & Indonesian `Gue–Lu / Gaul` Register Lock:** Supports 5 locked Indonesian registers (`Gaul/Gue–Lu`, `Santai Aku–Kamu`, `Semi-Formal`, `Formal/Dokumenter`, and `Campur Natural per Karakter`) plus global cultural transcreation & dubbing.
@@ -63,7 +63,7 @@ npm install -g github:nandasurya23/universal-ai-animation-studio
   codex mcp add uaas -- npx -y github:nandasurya23/universal-ai-animation-studio
   ```
 
-See the full step-by-step guide (including Windows/macOS config paths, `config.toml`, all 8 MCP tools, and FFmpeg/Edge-TTS tips) in **[docs/mcp-setup.md](./docs/mcp-setup.md)**.
+See the full step-by-step guide (including Windows/macOS config paths, `config.toml`, all 10 MCP tools, and FFmpeg/Edge-TTS tips) in **[docs/mcp-setup.md](./docs/mcp-setup.md)**.
 
 ### Option C: Antigravity Skills Edition (`.agents/skills/`)
 1. Open this repository as your workspace in Antigravity (see [docs/antigravity-setup.md](./docs/antigravity-setup.md)).
@@ -82,10 +82,10 @@ UAAS/
 │   └── uaas.zip                          # Ready-to-upload Gemini Apps Skill package
 ├── mcp-server/                           # UAAS MCP Server (Antigravity, Claude, Codex)
 │   ├── bin/uaas-mcp.js                   # npx / npm CLI entry point (stdio JSON-RPC 2.0)
-│   ├── src/                              # MCP server + 8 studio tools
+│   ├── src/                              # MCP server + 10 studio tools
 │   └── test/smoke.test.mjs               # Automated end-to-end MCP smoke test
 ├── shared/
-│   ├── production-specification/         # 41 studio specifications (single source of truth)
+│   ├── production-specification/         # 81 studio specifications (71 engines + 8 KB + Decision & Workflow)
 │   └── templates/                        # 11 canonical production templates
 ├── docs/                                 # Architecture, MCP setup, Antigravity & Gemini guides
 ├── validation/                           # Automated repository validator & report

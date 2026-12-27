@@ -16,9 +16,10 @@ UAAS is a studio orchestration and production framework, not a bundled video-ren
 ## 2. Gemini Edition Constraints
 
 Because `dist/gemini/uaas/` is a pure Markdown Skill with **zero executable scripts**:
-- It cannot run local shell commands (`ffmpeg`, `ffprobe`, Python scripts) or write directly to a user's local filesystem outside Gemini Apps' native capabilities.
-- Technical QC checks that require binary stream inspection (exact bitrate, codec, frame drop inspection) are marked `N/A` unless an integrated tool provides them.
-- Multi-track audio mixing and final MP4 mastering typically require exporting the UAAS package into an external editor (e.g., CapCut, DaVinci Resolve, Premiere Pro, After Effects, Blender, or FFmpeg).
+- It runs natively inside **Gemini Apps** (**Tab Chat** for discovery & Master Execution Prompt generation → **Tab Task** for automated production using Gemini's built-in capabilities).
+- It cannot run local host shell commands (`ffmpeg`, `ffprobe`, Blender, or local filesystem scripts) outside Gemini Apps' own runtime environment.
+- Technical QC checks that require binary stream inspection depend on what Gemini Tab Task can inspect natively; if a capability is unavailable in the user's Gemini tier, UAAS reports it honestly rather than fabricating results.
+- For full local control over FFmpeg, `ffprobe`, Blender EEVEE, and local filesystems, use **Antigravity Edition** (`.agents/skills/`) or the **UAAS MCP Server** (`uaas-mcp`).
 
 ---
 

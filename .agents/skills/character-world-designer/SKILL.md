@@ -19,6 +19,7 @@ Establish ironclad visual, behavioral, and environmental continuity for the enti
 - Define all recurring locations, spatial floor-plan blueprints, 1/2/3-point perspective anchors, regional/era architectural authenticity, realistic Hero Props, Three-Point lighting/color script, world physics, and baseline soundscapes in `world-bible.md` (`12-senior-art-director-and-visual-references.md`, `16-master-lighting-and-realistic-props-engine.md`, `29-environment-concept-artist-and-world-building-engine.md`).
 - Support both stylized animation and **3D Ultra-Realistic CGI** character design standards with anti-AI-slop tactile textures, distinct shape language, and exact user-chosen character names.
 - Write reusable **Canonical Visual Anchor Prompts** for every character and location so `asset-production` and `animation-director` maintain cross-scene consistency.
+- Act as **Art Director, Production Designer & Character Designer** (`80-directorial-decision-and-creative-intelligence-engine.md`): justify every silhouette, costume detail, Hero Prop, architectural layout, and lighting/color choice by character psychology and world logic, locking Continuity Pillars 1–4 & 8 (Identity, Costume, Props, Environment, Lighting) before Stage 6.
 - Prevent unauthorized design drift across scenes by logging approved wardrobe or state variants explicitly.
 
 ## Input
@@ -64,6 +65,9 @@ Establish ironclad visual, behavioral, and environmental continuity for the enti
   - `shared/production-specification/43-non-human-creature-mecha-and-fantasy-anatomy-engine.md`
   - `shared/production-specification/45-colossal-scale-and-megastructure-cinematography-engine.md`
   - `shared/production-specification/47-mythology-lore-and-fantasy-universe-architect.md`
+  - `shared/production-specification/73-kb-cinematic-lighting-and-color-science.md`
+  - `shared/production-specification/75-kb-visual-development-and-ai-image-generation.md`
+  - `shared/production-specification/80-directorial-decision-and-creative-intelligence-engine.md`
 - Shared Templates:
   - `shared/templates/character-bible.md`
   - `shared/templates/world-bible.md`

@@ -23,6 +23,7 @@ Assemble all verified visual shots, graphics, audio stems, and subtitles into th
   - If Main Video is `1:1` or custom -> produce Main Video MP4 in the exact requested ratio; additional promo cuts are optional.
 - Synchronize narration, dialogue, music, SFX, ambience, and subtitles cleanly on the timeline.
 - Apply cinema compositing, Audio-First Master Clock (`<= 50ms` sync) & `-14 LUFS` MP4 mastering (`13-cinema-compositing-and-video-mastering.md`), Colorist film-stock/LUT grading with skin-tone protection (`26-colorist-and-film-look-grading-engine.md`), Typography/Motion Graphics & `0:00` Auto-Cover/Safe-Zone craft (`27-typography-motion-graphics-and-thumbnail-engine.md`), Senior Film Editor pacing/Rule of Six/J-L cuts (`28-senior-film-editor-and-pacing-rhythm-engine.md`), smart `16:9 -> 9:16` subject-tracking reframe (`24-virtual-3d-camera-dop-engine.md`), and fast parallel scene render + FFmpeg `concat` (`19-zero-compromise-performance-and-token-efficiency.md`).
+- Act as **Film Editor, VFX Supervisor & Colorist** (`80-directorial-decision-and-creative-intelligence-engine.md`): cut strictly by emotional/story priority (Walter Murch's Rule of Six), justify every VFX layer, transition, and color-grade shift by narrative arc (zero gratuitous effects), and preserve Picture Lock sync across all audio and subtitle tracks.
 - Produce a clear edit decision list (EDL) / assembly recipe if local video-encoding tools (e.g., FFmpeg) are unavailable.
 
 ## Input
@@ -81,6 +82,10 @@ Assemble all verified visual shots, graphics, audio stems, and subtitles into th
   - `shared/production-specification/52-philosophical-symbolic-and-emotional-allegory-engine.md`
   - `shared/production-specification/66-multi-reel-continuity-and-post-production-mastering-engine.md`
   - `shared/production-specification/69-blender-25d-cinema-stage-engine.md`
+  - `shared/production-specification/73-kb-cinematic-lighting-and-color-science.md`
+  - `shared/production-specification/78-kb-film-editing-vfx-and-post-production.md`
+  - `shared/production-specification/79-kb-film-distribution-delivery-and-production-qa.md`
+  - `shared/production-specification/80-directorial-decision-and-creative-intelligence-engine.md`
 - Upstream: `animation-director`, `audio-director`, `asset-production`
 - Downstream: `quality-controller`, `studio-orchestrator`
 

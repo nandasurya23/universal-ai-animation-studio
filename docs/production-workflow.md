@@ -43,3 +43,15 @@ This document details the two operating modes and the complete 13-stage animatio
 - **Main Video = `16:9`:** Produce Main Video MP4 (`16:9`) **+** 1 actively recomposed `9:16` Teaser MP4 (no naive center-crop).
 - **Main Video = `9:16`:** Produce Main Video MP4 (`9:16`) **only**. Do **not** generate an extra teaser.
 - **Main Video = `1:1` or Custom:** Produce Main Video MP4 in the exact requested ratio. Extra promo cuts are optional.
+
+---
+
+## 4. Adaptive Workflow Tiers (27-Step Granularity — Spec 81)
+
+Not every video needs full feature-film overhead. In Stage 4, UAAS automatically selects one of three tiers from [81-adaptive-27-step-production-workflow-engine.md](../shared/production-specification/81-adaptive-27-step-production-workflow-engine.md) tailored to the project's duration, platform, and verified tool capabilities:
+
+| Tier | Best For | Workflow Behavior |
+| :--- | :--- | :--- |
+| **Tier A — Fast / Lean** | `15–90s` Instagram Reels, TikTok, YouTube Shorts, simple Explainers | Merges Style Bible & skips standalone Animatic; runs fast Audio-First Master Clock → Assets → Motion → 2-Stage QC → Verified MP4. |
+| **Tier B — Standard** | `1–5 min` YouTube, 2D Edu, Video Edukasi, Explainer, Documentary | Runs structured Screenplay, Fact-Check (if factual), Style Frame, Shot List, Audio-First Master Clock, 4-Layer Mix, 2-Stage QC, and `9:16` teaser (if `16:9`). |
+| **Tier C — Full Cinema / Anime / 3D** | `3–60m+` Cinematic Short Film, Japanese Anime, 3D Storytelling, Mini-Series | Activates the complete 27-step pipeline (including Style Bible/Color Script, Audio-First Animatic preview, Cinematography Planning, 10-Point Continuity Review, and Multi-Reel Mastering). |

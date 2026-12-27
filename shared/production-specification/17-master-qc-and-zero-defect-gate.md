@@ -48,9 +48,9 @@ Every deliverable must pass **all 8 departments** before export:
 
 ---
 
-## 5. Six Fatal Auto-Reject Release Blockers (HARD FAIL — v11.3 MANDATORY)
+## 5. Seven Fatal Auto-Reject Release Blockers (HARD FAIL — v11.5 MANDATORY)
 
-Even if other metrics look fine, **IMMEDIATELY BLOCK EXPORT (`FAIL_NEEDS_FIX`)** and auto-repair if ANY of these 6 fatal defects occur:
+Even if other metrics look fine, **IMMEDIATELY BLOCK EXPORT (`FAIL_NEEDS_FIX`)** and auto-repair if ANY of these 7 fatal defects occur:
 
 1. **Duration Under-Delivery Blocker (`< 90%` of Requested Target):**
    - If the user requested a `20-minute` video (or `10-minute` reel) and the rendered MP4 is only `5 minutes` (`actual_duration < 0.90 × target_duration` or `> 1.05 × target_duration`), **REJECT IMMEDIATELY**. Never deliver a severely shortened video.
@@ -65,4 +65,27 @@ Even if other metrics look fine, **IMMEDIATELY BLOCK EXPORT (`FAIL_NEEDS_FIX`)**
 6. **Audio Loudness & Masking Blocker:**
    - Master loudness outside `-14 LUFS (±2 LU)`, true peak clipping `> -1.0 dBTP`, dead-air glitches, or BGM drowning out dialogue → **REJECT & RE-MIX**.
 7. **Flat Front-Facing / Wrong Nano Banana Camera-Angle Blocker (v11.5):**
-   - If `> 20%` of the video consists of flat front-facing mugshots, OR any Nano Banana generated image violates its requested OTS / Side-Profile / Low-Angle / 180-degree gaze direction, OR a single still image is held static `> 4.5s` without angle rotation / insert cutaway → **REJECT & REGENERATE / RE-CUT**.
+   - Target `<= 15%` flat front-facing framing per Spec `71`; **HARD FAIL** if `> 20%` of the video consists of flat front-facing mugshots, OR any Nano Banana generated image violates its requested OTS / Side-Profile / Low-Angle / 180-degree gaze direction, OR a single still image is held static `> 4.5s` without angle rotation / insert cutaway → **REJECT & REGENERATE / RE-CUT**.
+
+---
+
+## 6. Fourteen-Point AI Generation Artifact & Defect Detection Matrix (Stage 1 & Stage 2 QC)
+
+Explicitly scan all generated still assets, 2.5D/3D renders, and AI video (I2V/T2V) clips for these **14 AI generation defects** and execute the prescribed repair before export:
+
+| # | AI Defect | What to Detect | Prescribed Auto-Fix / Repair |
+| :--- | :--- | :--- | :--- |
+| **1** | **Character Morphing** | Face, body, or outfit melting/changing shape mid-shot during AI video motion. | Shorten clip, enforce Single-Action-Per-Clip, or fall back to locked 2.5D/Blender stage. |
+| **2** | **Identity Drift** | Recurring character looks like a different person across cuts or scenes. | Reject & regenerate using verbatim Canonical Visual Anchor + Character Reference Conditioning. |
+| **3** | **Temporal Flickering** | Frame-to-frame brightness, color, or line-weight strobing across a clip. | Trim unstable frames, apply temporal denoise/stabilize, or re-render from clean static layers. |
+| **4** | **Texture Crawling** | Surface patterns (fabric, brick, foliage, grain) swimming/shifting unnaturally across frames. | Lock texture on pre-baked static asset layers; avoid noisy V2V passes on fine patterns. |
+| **5** | **Anatomical Inconsistency** | Extra/missing fingers, twisted limbs, detached joints, or impossible head turns. | Reject & regenerate asset immediately; simplify hand/prop pose or switch to clean ECU/OTS framing. |
+| **6** | **Unnatural Motion** | Stiff linear sliding, weightless floating, or robotic metronome loops. | Replace linear curves with Bezier/spring-damper easing, staggered timing, and grounded contact shadows. |
+| **7** | **Object Duplication** | Unintended cloned props, double coffee mugs, or duplicate background characters. | Reject & regenerate asset with explicit single-object count and clean Master Location Blueprint. |
+| **8** | **Background Warping** | Walls, windows, horizon lines, or furniture bending during camera pans/dollies. | Restrict 2.5D camera orbit to `±30°`, use 3-plane parallax separation, or stabilize/re-shoot I2V clip. |
+| **9** | **Lip-Sync Mismatch** | Mouth moves during silence or drifts `> 50ms` from spoken syllables/subtitles. | Re-run `uaas_audio_master_clock` (with strict silence gate) and re-sync mouth frames & `.srt`. |
+| **10** | **Camera Jitter** | Unintended micro-shaking, choppy frame drops, or nauseating handheld noise. | Smooth camera keyframes (Bezier `AUTO_CLAMPED`), conform uniform FPS, cap Steadicam drift to `±2–4px`. |
+| **11** | **Frame Ghosting** | Double-exposure trails or smeared duplicates from faulty optical-flow interpolation. | Disable optical-flow `minterpolate` on fast/hard-cut segments; conform clean native frames. |
+| **12** | **Lighting Inconsistency** | Conflicting Key Light directions, opposite shadows, or sudden Kelvin jumps between cuts. | Regenerate mismatched asset with locked light-source direction; match exposure/WB in Color Correction. |
+| **13** | **Perspective Distortion** | Unintended wide-angle warping on close-ups or mismatched horizon height vs camera angle. | Re-prompt with explicit lens (`50–85mm` portraits) and matching horizon level (Spec `71`/`72`). |
+| **14** | **Visual Artifacts** | White/black alpha cutout halos, garbled AI text, banding, compression blocks, or watermarks. | Apply 1px alpha de-fringe, replace AI-garbled text with clean vector/FFmpeg typography, encode `CRF 18` + `2–5%` grain. |

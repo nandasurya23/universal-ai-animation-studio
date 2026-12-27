@@ -96,7 +96,7 @@ export const TOOL_DEFINITIONS = [
   {
     name: "uaas_select_engines",
     description:
-      "Token-efficient on-demand selector: given genre, visual style, format, language, Indonesian speech register, and Gemini/model tier, returns ONLY the exact relevant specs from the 41 UAAS specifications plus locked register & quota rules.",
+      "Token-efficient on-demand selector: given genre, visual style, format, language, Indonesian speech register, and Gemini/model tier, returns ONLY the exact relevant specs from the 81 UAAS specifications (71 core engines + 8 KB specs + Directorial Decision + Adaptive 27-Step Workflow) plus recommended workflow tier, locked register & quota rules.",
     inputSchema: {
       type: "object",
       properties: {
@@ -146,7 +146,7 @@ export const TOOL_DEFINITIONS = [
   {
     name: "uaas_read_spec",
     description:
-      "Read a specific UAAS production specification (01–41) or canonical template by filename or numeric prefix (e.g., '25', '41', 'master-task-prompt.md').",
+      "Read a specific UAAS production specification (01–81, including Knowledge Base specs 72–79, Directorial Decision Engine 80, and Adaptive 27-Step Workflow 81) or canonical template by filename or numeric prefix (e.g., '25', '41', '72', '80', '81', 'master-task-prompt.md').",
     inputSchema: {
       type: "object",
       properties: {
@@ -238,6 +238,10 @@ export const TOOL_DEFINITIONS = [
         srt_output_path: {
           type: "string",
           description: "Optional absolute path to write synchronized .srt subtitles",
+        },
+        lipsync_output_path: {
+          type: "string",
+          description: "Optional absolute path to write full per-frame RMS lip-sync JSON (closed/half/open per frame) for Blender or Python renderers",
         },
       },
       required: ["segments"],
@@ -378,6 +382,11 @@ export const TOOL_DEFINITIONS = [
             properties: {
               speaker: { type: "string" },
               voice_name: { type: "string" },
+              gender: {
+                type: "string",
+                enum: ["male", "female", "neutral"],
+                description: "Optional strict gender lock for this speaker",
+              },
             },
             required: ["speaker", "voice_name"],
           },
@@ -504,6 +513,7 @@ function selectEngines(args) {
   const register = args.indonesian_register || "n_a";
   const veoTier = args.hybrid_veo_tier || "none_free_plus";
 
+  // Lean core baseline (13 essential specs); load specialized engines strictly on demand
   const selected = new Set([
     "02-aspect-ratio-rules.md",
     "09-scope-and-reality-guardrails.md",
@@ -513,21 +523,32 @@ function selectEngines(args) {
     "15-master-screenwriting-and-story-engine.md",
     "16-master-lighting-and-realistic-props-engine.md",
     "17-master-qc-and-zero-defect-gate.md",
-    "18-living-animation-and-fluidity-engine.md",
     "19-zero-compromise-performance-and-token-efficiency.md",
-    "23-next-gen-video-motion-engine.md",
-    "24-virtual-3d-camera-dop-engine.md",
-    "25-expressive-voice-acting-and-dolby-audio-engine.md",
-    "26-colorist-and-film-look-grading-engine.md",
-    "27-typography-motion-graphics-and-thumbnail-engine.md",
     "28-senior-film-editor-and-pacing-rhythm-engine.md",
-    "29-environment-concept-artist-and-world-building-engine.md",
-    "32-character-acting-micro-expression-and-mannerism-engine.md",
-    "33-viral-retention-psychology-and-hook-engine.md",
-    "40-accessibility-silent-scroll-and-clarity-engine.md",
-    "42-100-visual-styles-and-live-progress-tracker.md",
     "71-cinematic-shot-coverage-and-living-still-engine.md",
+    "80-directorial-decision-and-creative-intelligence-engine.md",
+    "81-adaptive-27-step-production-workflow-engine.md",
   ]);
+
+  if (["short_form", "medium"].includes(format) || ratio === "9:16") {
+    selected.add("27-typography-motion-graphics-and-thumbnail-engine.md");
+    selected.add("33-viral-retention-psychology-and-hook-engine.md");
+    selected.add("40-accessibility-silent-scroll-and-clarity-engine.md");
+  }
+  if (/drama|horror|thriller|romance|comedy|komedi|anime|film|movie|cinema|action|fantasy/.test(genre)) {
+    selected.add("18-living-animation-and-fluidity-engine.md");
+    selected.add("25-expressive-voice-acting-and-dolby-audio-engine.md");
+    selected.add("26-colorist-and-film-look-grading-engine.md");
+    selected.add("32-character-acting-micro-expression-and-mannerism-engine.md");
+  }
+  if (/3d|2\.5d|cinema|anime|action|sci-fi|fantasy|horror/.test(style) || /action|sci-fi|fantasy|horror|film|cinema/.test(genre)) {
+    selected.add("23-next-gen-video-motion-engine.md");
+    selected.add("24-virtual-3d-camera-dop-engine.md");
+    selected.add("29-environment-concept-artist-and-world-building-engine.md");
+  }
+  if (!style || /browse|list|custom|catalog/.test(style)) {
+    selected.add("42-100-visual-styles-and-live-progress-tracker.md");
+  }
 
   if (/ad|umkm|promo|edu|learn|course|tutorial|kuliah|sekolah/.test(genre)) {
     selected.add("21-commercial-ad-and-education-engine.md");
@@ -564,6 +585,7 @@ function selectEngines(args) {
   }
   if (veoTier !== "none_free_plus") {
     selected.add("41-hybrid-veo-cinema-and-quota-smart-video-engine.md");
+    selected.add("76-kb-ai-video-generation-and-motion-control.md");
   }
   if (/fantasy|fantasi|magic|sihir|dragon|naga|monster|mecha|robot|myth|mitologi|epic|epik/.test(genre)) {
     selected.add("43-non-human-creature-mecha-and-fantasy-anatomy-engine.md");
@@ -594,6 +616,7 @@ function selectEngines(args) {
     selected.add("58-15-dedicated-anime-sub-styles-library.md");
     selected.add("59-seiyuu-voice-acting-and-iconic-anime-sfx-engine.md");
     selected.add("60-anime-originality-and-monetization-safe-guard.md");
+    selected.add("74-kb-anime-2d-and-3d-cgi-production-craft.md");
   }
   if (/sport|bola|football|soccer|tsubasa|blue lock|haikyuu|voli|basket|olahraga/.test(genre)) {
     selected.add("54-hyper-dramatic-sports-anime-engine.md");
@@ -601,6 +624,7 @@ function selectEngines(args) {
     selected.add("58-15-dedicated-anime-sub-styles-library.md");
     selected.add("59-seiyuu-voice-acting-and-iconic-anime-sfx-engine.md");
     selected.add("60-anime-originality-and-monetization-safe-guard.md");
+    selected.add("74-kb-anime-2d-and-3d-cgi-production-craft.md");
   }
   if (/film|movie|cinema|short film|bioskop/.test(genre) || format === "long_form") {
     selected.add("61-feature-film-and-short-film-cinema-engine.md");
@@ -620,11 +644,13 @@ function selectEngines(args) {
   if (/sitcom|komedi kantor|mockumentary|sketsa/.test(genre)) {
     selected.add("64-sitcom-and-episodic-comedy-show-engine.md");
   }
-  if (/docuseries|investigative|dokumenter/.test(genre)) {
+  if (/documentary|docuseries|investigative|dokumenter/.test(genre)) {
     selected.add("65-multi-part-docuseries-and-investigative-film-engine.md");
   }
   if (/blender|3d|diorama|eevee|cinema/.test(style) || /blender/.test(genre)) {
     selected.add("69-blender-25d-cinema-stage-engine.md");
+    selected.add("72-kb-cinematography-camera-and-lens-optics.md");
+    selected.add("73-kb-cinematic-lighting-and-color-science.md");
   }
   if (/18\+|21\+|thriller|seinen|noir|crime|kriminal|dark|gelap|psikologis|psychological|gore|survival|horror/.test(genre)) {
     selected.add("70-mature-thriller-dark-seinen-and-psychological-cinema-engine.md");
@@ -648,10 +674,20 @@ function selectEngines(args) {
     n_a: "Match target language natural native cadence.",
   };
 
+  const workflowTier =
+    format === "long_form" ||
+    format === "mini_series" ||
+    /film|movie|cinema|anime|shonen|seinen|3d_ultra_realistic|blender/.test(`${genre} ${style}`)
+      ? "tier_c_full_cinema_anime (26 core steps: Style Bible, Animatic check, Cinematography Planning, 10-Point Continuity Review, Final Mastering)"
+      : format === "short_form" || ratio === "9:16"
+        ? "tier_a_fast_lean (streamlined 15–90s Reels/TikTok/Shorts/Explainer flow: Audio-First Clock -> Key Assets -> Motion -> 2-Stage QC -> Verified MP4)"
+        : "tier_b_standard (structured 1–5m YouTube/Edu/Explainer/Documentary flow: Screenplay, Style Frame, Shot List, Audio-First Clock, 2-Stage QC)";
+
   return {
     data: {
       selected_specs_count: selected.size,
       total_specs_available: listSpecFiles().length,
+      recommended_workflow_tier: workflowTier,
       selected_specs: Array.from(selected).sort(),
       aspect_ratio_rule: aspectRule,
       speech_register_lock: registerNotes[register] || registerNotes.n_a,
@@ -705,7 +741,7 @@ function initProject(args) {
   }
 
   const projectMeta = {
-    uaas_version: "8.3.0",
+    uaas_version: "11.5.0",
     title: args.title,
     genre: args.genre || "General",
     aspect_ratio: args.aspect_ratio || "16:9",
@@ -795,6 +831,7 @@ function audioMasterClock(args) {
 
   let cursorSec = 0;
   const timeline = [];
+  const fullLipSyncExport = [];
   const srtBlocks = [];
 
   for (let i = 0; i < segments.length; i++) {
@@ -864,6 +901,13 @@ function audioMasterClock(args) {
           distribution: { closed: closedCount, half: halfCount, open: openCount },
           sample_first_15_frames: states.slice(0, 15),
         };
+        fullLipSyncExport.push({
+          index: i + 1,
+          speaker: seg.speaker || "NARRATOR",
+          start_ms: Math.round(startSec * 1000),
+          end_ms: Math.round(endSec * 1000),
+          frames: states,
+        });
       } catch {
         lipSyncSummary = { note: "PCM RMS extraction skipped" };
       }
@@ -896,6 +940,26 @@ function audioMasterClock(args) {
     srtWritten = outPath;
   }
 
+  let lipsyncWritten = null;
+  if (args.lipsync_output_path) {
+    const lsPath = path.resolve(args.lipsync_output_path);
+    fs.mkdirSync(path.dirname(lsPath), { recursive: true });
+    fs.writeFileSync(
+      lsPath,
+      JSON.stringify(
+        {
+          fps,
+          total_duration_ms: Math.round(cursorSec * 1000),
+          segments: fullLipSyncExport,
+        },
+        null,
+        2
+      ),
+      "utf8"
+    );
+    lipsyncWritten = lsPath;
+  }
+
   return {
     data: {
       master_clock_fps: fps,
@@ -903,6 +967,7 @@ function audioMasterClock(args) {
       total_duration_ms: Math.round(cursorSec * 1000),
       segment_count: timeline.length,
       srt_output_path: srtWritten,
+      lipsync_output_path: lipsyncWritten,
       timeline,
     },
   };
@@ -993,6 +1058,8 @@ function qcInspectMp4(args) {
   }
 
   let loudness = null;
+  let blackFramesDetected = 0;
+  let longSilencesDetected = 0;
   if (ffmpegPath && aStream) {
     const loudRes = runBinary(
       ffmpegPath,
@@ -1001,16 +1068,48 @@ function qcInspectMp4(args) {
     );
     const combined = `${loudRes.stdout}\n${loudRes.stderr}`;
     const iMatch = combined.match(/I:\s*(-?\d+(?:\.\d+)?)\s*LUFS/);
-    const peakMatch = combined.match(/Peak:\s*(-?\d+(?:\.\d+)?)\s*dBFS/);
+    const truePeakMatch =
+      combined.match(/True peak:\s*[\r\n]+\s*Peak:\s*(-?\d+(?:\.\d+)?)\s*dBFS/i) ||
+      combined.match(/Peak:\s*(-?\d+(?:\.\d+)?)\s*dBFS/i);
     if (iMatch) {
       const lufs = Number.parseFloat(iMatch[1]);
+      const truePeak = truePeakMatch ? Number.parseFloat(truePeakMatch[1]) : null;
       loudness = {
         integrated_lufs: lufs,
-        true_peak_dbfs: peakMatch ? Number.parseFloat(peakMatch[1]) : null,
+        true_peak_dbfs: truePeak,
         target_lufs: -14,
       };
       if (lufs < -24 || lufs > -9) {
         warnings.push(`Integrated loudness ${lufs} LUFS deviates significantly from -14 LUFS target.`);
+      }
+      if (truePeak !== null && truePeak > -1.0) {
+        warnings.push(`Audio true peak ${truePeak} dBFS exceeds -1.0 dBTP ceiling (clipping risk).`);
+      }
+    }
+  }
+  if (ffmpegPath && durationSec >= 3.0) {
+    if (vStream) {
+      const blkRes = runBinary(
+        ffmpegPath,
+        ["-i", mp4Path, "-vf", "blackdetect=d=0.5:pix_th=0.10", "-an", "-f", "null", "-"],
+        30000
+      );
+      const blkMatches = `${blkRes.stdout}\n${blkRes.stderr}`.match(/black_start:/g);
+      blackFramesDetected = blkMatches ? blkMatches.length : 0;
+      if (blackFramesDetected > 0) {
+        warnings.push(`Detected ${blackFramesDetected} black-frame segment(s) >= 0.5s (verify intentional fade/cut).`);
+      }
+    }
+    if (aStream) {
+      const silRes = runBinary(
+        ffmpegPath,
+        ["-i", mp4Path, "-af", "silencedetect=noise=-45dB:d=2.5", "-vn", "-f", "null", "-"],
+        30000
+      );
+      const silMatches = `${silRes.stdout}\n${silRes.stderr}`.match(/silence_start:/g);
+      longSilencesDetected = silMatches ? silMatches.length : 0;
+      if (longSilencesDetected > 0) {
+        warnings.push(`Detected ${longSilencesDetected} dead-air silence segment(s) >= 2.5s (verify intentional dramatic silence).`);
       }
     }
   }
@@ -1029,6 +1128,9 @@ function qcInspectMp4(args) {
             aspect_ratio: actualRatio,
             pix_fmt: vStream.pix_fmt,
             avg_frame_rate: vStream.avg_frame_rate,
+            color_space: vStream.color_space || "unspecified",
+            color_transfer: vStream.color_transfer || "unspecified",
+            color_primaries: vStream.color_primaries || "unspecified",
           }
         : null,
       audio: aStream
@@ -1039,6 +1141,10 @@ function qcInspectMp4(args) {
           }
         : null,
       loudness,
+      defect_scan: {
+        black_segments_ge_0_5s: blackFramesDetected,
+        silence_segments_ge_2_5s: longSilencesDetected,
+      },
       failures,
       warnings,
     },
@@ -1189,31 +1295,55 @@ async function geminiTts(args) {
   const voiceName = args.voice_name || "Puck";
   const voiceLower = voiceName.toLowerCase();
 
-  // Strict Gender-to-Voice Guard (ZERO gender-swap!)
-  if (args.character_gender === "male" && GEMINI_FEMALE_VOICES.has(voiceLower)) {
-    return {
-      isError: true,
-      data: {
-        status: "GENDER_VOICE_MISMATCH",
-        error: `BLOCKED: Male character was assigned female voice '${voiceName}'. Use a MALE voice instead (e.g., Puck, Charon, Fenrir, Orus, Alnilam).`,
-      },
-    };
-  }
-  if (args.character_gender === "female" && GEMINI_MALE_VOICES.has(voiceLower)) {
-    return {
-      isError: true,
-      data: {
-        status: "GENDER_VOICE_MISMATCH",
-        error: `BLOCKED: Female character was assigned male voice '${voiceName}'. Use a FEMALE voice instead (e.g., Kore, Aoede, Zephyr, Leda, Callirrhoe).`,
-      },
-    };
+  // Strict Gender-to-Voice Guard (ZERO gender-swap — single-speaker AND multi-speaker!)
+  const isMultiSpeaker = Array.isArray(args.speakers) && args.speakers.length === 2;
+  if (isMultiSpeaker) {
+    for (const sp of args.speakers) {
+      const spVoice = String(sp.voice_name || "").toLowerCase();
+      if (sp.gender === "male" && GEMINI_FEMALE_VOICES.has(spVoice)) {
+        return {
+          isError: true,
+          data: {
+            status: "GENDER_VOICE_MISMATCH",
+            error: `BLOCKED: Male speaker '${sp.speaker}' was assigned female voice '${sp.voice_name}'. Use a MALE voice instead (e.g., Puck, Charon, Fenrir, Orus, Alnilam).`,
+          },
+        };
+      }
+      if (sp.gender === "female" && GEMINI_MALE_VOICES.has(spVoice)) {
+        return {
+          isError: true,
+          data: {
+            status: "GENDER_VOICE_MISMATCH",
+            error: `BLOCKED: Female speaker '${sp.speaker}' was assigned male voice '${sp.voice_name}'. Use a FEMALE voice instead (e.g., Kore, Aoede, Zephyr, Leda, Callirrhoe).`,
+          },
+        };
+      }
+    }
+  } else {
+    if (args.character_gender === "male" && GEMINI_FEMALE_VOICES.has(voiceLower)) {
+      return {
+        isError: true,
+        data: {
+          status: "GENDER_VOICE_MISMATCH",
+          error: `BLOCKED: Male character was assigned female voice '${voiceName}'. Use a MALE voice instead (e.g., Puck, Charon, Fenrir, Orus, Alnilam).`,
+        },
+      };
+    }
+    if (args.character_gender === "female" && GEMINI_MALE_VOICES.has(voiceLower)) {
+      return {
+        isError: true,
+        data: {
+          status: "GENDER_VOICE_MISMATCH",
+          error: `BLOCKED: Female character was assigned male voice '${voiceName}'. Use a FEMALE voice instead (e.g., Kore, Aoede, Zephyr, Leda, Callirrhoe).`,
+        },
+      };
+    }
   }
 
   const promptText = args.acting_direction
     ? `${args.acting_direction}:\n${args.text}`
     : args.text;
 
-  const isMultiSpeaker = Array.isArray(args.speakers) && args.speakers.length === 2;
   const speechConfig = isMultiSpeaker
     ? {
         multiSpeakerVoiceConfig: {

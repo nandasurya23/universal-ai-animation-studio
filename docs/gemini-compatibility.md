@@ -8,7 +8,7 @@ This guide explains how **UAAS — Gemini Edition** (`dist/gemini/uaas/`) is pac
 
 `dist/gemini/uaas/` is engineered specifically for Gemini Apps portability:
 - **Root `SKILL.md`:** Valid YAML frontmatter (`name: uaas` and clear `description`).
-- **Pure Markdown References & Templates:** All 8 reference documents and all 10 production templates are self-contained relative Markdown files (`./references/...`, `./templates/...`).
+- **Pure Markdown References & Templates:** All 82 reference documents (81 shared specs + `gemini-capability-guide.md`) and all 11 production templates are self-contained relative Markdown files (`./references/...`, `./templates/...`).
 - **Zero Executable Scripts:** Contains no `.py`, `.sh`, `.js`, `.ts`, or compiled binaries.
 - **No Unbounded External API Dependencies:** Requires no custom servers, API keys, or local shell execution.
 - **Antigravity-Independent:** Works standalone inside Gemini Apps without Antigravity installed.
@@ -29,7 +29,7 @@ This guide explains how **UAAS — Gemini Edition** (`dist/gemini/uaas/`) is pac
 
 ## 3. Beginner, Bilingual, Pro-Director & Free-Tier Workflow in Gemini Apps
 
-UAAS Gemini Edition (`@uaas` v2.0) brings **studio-grade animation directing** to **complete beginners**, **Indonesian/English/bilingual creators**, and **Gemini Free Tier (Gratisan)** users (within available limits) — entirely inside Gemini with **zero third-party apps**, **zero paid external tools**, and **zero manual steps**:
+UAAS Gemini Edition (`@uaas` v11.5) brings **studio-grade animation directing** to **complete beginners**, **Indonesian/English/bilingual creators**, and **Gemini Free Tier (Gratisan)** users (within available limits) — entirely inside Gemini with **zero third-party apps**, **zero paid external tools**, and **zero manual steps**:
 
 | Gemini Tab | Mode | What UAAS Does |
 | :--- | :--- | :--- |

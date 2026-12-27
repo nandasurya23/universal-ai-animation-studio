@@ -26,7 +26,7 @@
 ## 2. Token-Efficiency Protocol (Free-Tier & Paid Friendly)
 
 1. **Strict On-Demand Reference Loading:**
-   - Never load all 19 reference files on every turn. Load only the exact reference file(s) needed for the user's current request (e.g., load `11-v4...` only for factual/history/localization projects; load `10-creator...` only for image/video references or multi-episode curricula).
+   - Never load all 81 reference files on every turn. Load only the exact reference file(s) needed for the user's current request (e.g., load `11-v4...` only for factual/history/localization projects; load `10-creator...` only for image/video references or multi-episode curricula; load Knowledge Base specs `72`–`79` strictly on-demand by department).
 2. **Concise Tab Chat Responses:**
    - Keep discovery turns short, warm, and focused: **1 clear question + compact A/B/C/D options**, zero unnecessary filler paragraphs.
 3. **High-Density Master Execution Prompt:**
@@ -42,7 +42,7 @@ Give the user clear visibility into how light or heavy their session was — whi
 
 1. **Tab Chat Footer Report (Show right below the Master Execution Prompt):**
    - `📊 Estimasi Pemakaian Token (Tab Chat): ~[X.XXX] tokens (~[Y]% dari kuota Free 32K | ~[Z]% dari Plus 128K)`
-   - `📚 Spec Dimuat (On-Demand): [N] dari 71 spec`
+   - `📚 Spec Dimuat (On-Demand): [N] dari 81 spec`
    - `⚡ Status Efisiensi: 🟢 HEMAT (< 15K) / 🟡 SEDANG (15K–28K) / 🔴 BERAT (> 28K)`
 2. **Tab Task Completion Report (Show at `[100%]` alongside the final MP4):**
    - `📊 Estimasi Token & Beban Produksi (Tab Task):`

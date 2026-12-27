@@ -25,7 +25,7 @@ Activate this workflow **ONLY** when the user explicitly mentions **`@uaas`** (e
 
 ## Phase 2 — 100% Full-Auto Production (User ONLY Receives the Final MP4)
 The moment the user approves (*"Gas!"*), execute the ENTIRE pipeline automatically without interrupting the user or asking them to run anything manually:
-1. **`[10%]`** Call `uaas_select_engines` + `uaas_init_project` (inside `/Users/nandasuryamac/Desktop/UAAS_Projects/<slug>`) + generate expressive human voice tracks via **`uaas_gemini_tts`** (falling back to `edge-tts` only if Gemini TTS quota/error occurs) + run **`uaas_audio_master_clock`** for exact ms timing, RMS lip-sync, and `.srt`.
+1. **`[10%]`** Call `uaas_select_engines` + `uaas_init_project` (inside `<workspace>/UAAS_Projects/<slug>` or the user's requested output directory) + generate expressive human voice tracks via **`uaas_gemini_tts`** (falling back to `edge-tts` only if Gemini TTS quota/error occurs) + run **`uaas_audio_master_clock`** for exact ms timing, full-frame RMS lip-sync JSON, and `.srt`.
 2. **`[25%]`** Generate layered RGBA visual assets (characters, expressions/mouths, backgrounds, props) using Antigravity's built-in **`image-generator` (Nano Banana)**.
 3. **`[50%]`** Animate & render scenes automatically via **`uaas_blender_render`** (headless Blender EEVEE 2.5D Cinema Stage, chunked 60–90s scenes for 8 GB RAM safety) or fast Python/FFmpeg compositing, syncing mouth lip-sync strictly from the Audio-First Master Clock (`<= 50ms`).
 4. **`[80%]`** Mix 4-layer Dolby-style audio (`-14 LUFS`, `-1.0 dBTP`), synced subtitles inside platform safe zones, color grading LUT, and actively recompose a `9:16` teaser if Main Video is `16:9` (no teaser if Main is `9:16`).

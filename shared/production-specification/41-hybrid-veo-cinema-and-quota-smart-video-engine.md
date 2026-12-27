@@ -45,3 +45,9 @@ Ask or detect the user's preferred mode in Tab Chat:
 
 ## 10. Automatic Graceful Fallback (Zero Render Failure)
 - If Veo is unavailable on the user's account tier, rate-limited, or out of daily quota during Tab Task execution, **automatically fall back cleanly** to UAAS's **Virtual 3D Camera (`24`) + Dynamic VFX Loop (`20`)** without failing or halting the MP4 render, and note the fallback honestly.
+
+## 11. Model-Agnostic I2V Motion Prompting Rules (Anti-Morphing)
+Whether targeting Veo or any connected Image-to-Video (I2V) generator, structure every motion prompt cleanly to prevent limb/face warping:
+- **Single-Action-Per-Clip Rule:** Direct **1 clear primary subject action + 1 motivated camera move** per 5–8s clip (never cram 3 complex plot events into one I2V prompt).
+- **Separate Subject Motion vs. Camera Motion:** State `[SUBJECT MOTION]` and `[CAMERA MOTION]` explicitly (e.g., *"Subject slowly turns head screen-left as rain falls; camera executes a smooth slow push-in, 50mm lens, steady framing"*).
+- **First-Frame → Last-Frame Continuity Bridge:** When chaining consecutive I2V shots, extract the clean final frame of Clip A as the visual lighting/color reference for Clip B, or cut across a motivated angle change (Wide → OTS/ECU) rather than forcing continuous morphing.

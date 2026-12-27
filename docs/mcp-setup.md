@@ -1,6 +1,6 @@
 # UAAS MCP Server Setup Guide (Antigravity, Claude Desktop, Claude Code & Codex)
 
-**`uaas-mcp`** is the official, zero-dependency **Model Context Protocol (MCP)** server for **Universal AI Animation Studio (UAAS v8.3+)** — giving **Antigravity**, **Claude Desktop**, **Claude Code**, and **OpenAI Codex CLI** direct access to all **41 studio specifications**, **11 templates**, **Franchise IP Memory**, **Audio-First RMS Lip-Sync Master Clock**, and **FFmpeg/ffprobe MP4 Quality Control**.
+**`uaas-mcp`** is the official, zero-dependency **Model Context Protocol (MCP)** server for **Universal AI Animation Studio (UAAS v11.5)** — giving **Antigravity**, **Claude Desktop**, **Claude Code**, and **OpenAI Codex CLI** direct access to all **81 studio specifications** (71 core engines + 8 modular Knowledge Base specs + Directorial Decision & Adaptive 27-Step Workflow Engines), **11 templates**, **Franchise IP Memory**, **Expressive Gemini TTS**, **Blender 2.5D EEVEE**, **Audio-First RMS Lip-Sync Master Clock**, and **FFmpeg/ffprobe MP4 Quality Control**.
 
 ---
 
@@ -82,7 +82,7 @@ Restart or reload MCP servers in Antigravity. You can now call `uaas_check_capab
 }
 ```
 
-3. Completely quit and reopen **Claude Desktop**. Click the **MCP / Tools icon** in the chat bar and confirm `uaas` (8 tools) is connected.
+3. Completely quit and reopen **Claude Desktop**. Click the **MCP / Tools icon** in the chat bar and confirm `uaas` (10 tools) is connected.
 
 > **Tip for Claude Users:** Claude excels at screenwriting, natural Indonesian slang (`gue–lu`), comedy timing, and directing, while `uaas-mcp` handles local project memory, Audio-First RMS lip-sync, and FFmpeg/ffprobe QC. For local voice synthesis you can optionally install free `edge-tts` (`pip install edge-tts`), and for image generation connect your preferred image API key (`GEMINI_API_KEY` or `OPENAI_API_KEY`) via `"env"` in the config above.
 
@@ -126,22 +126,22 @@ codex mcp list
 
 ## Available MCP Tools, Resources & Prompts
 
-### 8 Studio Tools
+### 10 Studio Tools
 | Tool | Purpose |
 | :--- | :--- |
-| `uaas_check_capabilities` | Live-probes `ffmpeg`, `ffprobe`, `python3`, `edge-tts`, CPU/RAM, and API keys to return a truthful 5-tier Tool Capability Matrix. |
-| `uaas_select_engines` | Token-efficient on-demand selector returning ONLY the relevant subset of the 41 studio specs, locked Indonesian register (`gue–lu` / `aku–kamu` / etc.), aspect-ratio rule, and Veo quota budget. |
-| `uaas_read_spec` | Reads any of the 41 specifications (`01`–`41`) or 11 templates on demand. |
+| `uaas_check_capabilities` | Live-probes `ffmpeg`, `ffprobe`, `python3`, `blender`, `edge-tts`, CPU/RAM, and API keys to return a truthful 5-tier Tool Capability Matrix. |
+| `uaas_select_engines` | Token-efficient on-demand selector returning ONLY the relevant subset of the 81 studio specs, recommended Adaptive Workflow Tier (`Tier A/B/C`), locked Indonesian register (`gue–lu` / `aku–kamu` / etc.), aspect-ratio rule, and Veo quota budget. |
+| `uaas_read_spec` | Reads any of the 81 specifications (`01`–`81`, including Knowledge Base modules `72`–`79`, Directorial Decision Engine `80`, and Adaptive 27-Step Workflow `81`) or 11 templates on demand. |
 | `uaas_init_project` | Creates a local project workspace (`assets/`, `audio/`, `scenes/`, `output/`, `bible/`) with `project.json` and `franchise-bible.json`. |
 | `uaas_franchise_memory` | Reads or updates persistent Character Anchors, Relationship Matrix, Lore Ledger, and Running Gags across episodes. |
-| `uaas_audio_master_clock` | Audio-First Master Clock: measures exact ms audio durations via `ffprobe`, extracts 30fps RMS lip-sync curves (`closed`/`half`/`open`) via `ffmpeg`, and writes synchronized `.srt` subtitles (`<= 50ms`). |
-| `uaas_qc_inspect_mp4` | Stage 11 Technical QC Gate: audits any MP4 via `ffprobe` + `ffmpeg ebur128` (resolution, aspect ratio, H.264/yuv420p, AAC 48kHz, `-14 LUFS` loudness, true peak, duration cap). |
+| `uaas_audio_master_clock` | Audio-First Master Clock: measures exact ms audio durations via `ffprobe`, extracts 30fps RMS lip-sync curves (`closed`/`half`/`open`) via `ffmpeg`, optionally saves full per-frame lip-sync JSON, and writes synchronized `.srt` subtitles (`<= 50ms`). |
+| `uaas_qc_inspect_mp4` | Stage 11 Technical QC Gate: audits any MP4 via `ffprobe` + `ffmpeg ebur128` + `blackdetect`/`silencedetect` (resolution, aspect ratio, H.264/yuv420p, Rec.709 color tags, AAC 48kHz, `-14 LUFS` loudness, true peak, duration floor). |
 | `uaas_build_master_prompt` | Compiles a compact, studio-grade UAAS Master Execution Prompt with locked character names, speech register, and 8-department QC. |
 | `uaas_blender_render` | Executes headless **Blender 2.5D/3D EEVEE** Python scripts (`blender --background --python ...`) to animate Nano Banana layered assets with real 3D cameras, optical bokeh, volumetric lighting, and 3D particles (auto-detects `/Applications/Blender.app` on macOS). |
-| `uaas_gemini_tts` | Calls the **Gemini Expressive TTS API** (single-speaker or 2-speaker multi-speaker with natural-language acting directions like crying, laughing, whispering, or Indonesian `gue–lu` slang) using `GEMINI_API_KEY` and saves a broadcast-ready `.wav` file directly for `uaas_audio_master_clock`. |
+| `uaas_gemini_tts` | Calls the **Gemini Expressive TTS API** (single-speaker or 2-speaker multi-speaker with natural-language acting directions and strict gender-to-voice lock) using `GEMINI_API_KEY` and saves a broadcast-ready `.wav` file directly for `uaas_audio_master_clock`. |
 
-### 52 MCP Resources & 3 Prompts
-- **Resources:** All 41 specifications (`uaas://specs/<file>`) and 11 templates (`uaas://templates/<file>`).
+### 92 MCP Resources & 3 Prompts
+- **Resources:** All 81 specifications (`uaas://specs/<file>`) and 11 templates (`uaas://templates/<file>`).
 - **Prompts:** `uaas_start_project`, `uaas_dub_global`, `uaas_surgeon_fix`.
 
 ---

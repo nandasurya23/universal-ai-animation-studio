@@ -1,8 +1,8 @@
 # UAAS Validation Report
 
-- **Generated:** 2026-12-27 07:05:35 UTC
+- **Generated:** 2026-12-27 07:43:50 UTC
 - **Overall Status:** `PASS`
-- **Total Checks:** 134 (`134` passed, `0` failed)
+- **Total Checks:** 145 (`145` passed, `0` failed)
 
 ---
 
@@ -13,38 +13,38 @@
 | Antigravity Skills Count | `PASS` | Expected 10 skills; found 10: animation-director, asset-production, audio-director, character-world-designer, creative-showrunner, production-planner, publishing-studio, quality-controller, studio-orchestrator, video-editor |
 | Skill Frontmatter (studio-orchestrator) | `PASS` | name='studio-orchestrator', description_len=332 |
 | Skill Sections (studio-orchestrator) | `PASS` | All 8 required sections present |
-| Skill Shared Refs (studio-orchestrator) | `PASS` | Verified 14 shared refs |
+| Skill Shared Refs (studio-orchestrator) | `PASS` | Verified 16 shared refs |
 | Skill Frontmatter (creative-showrunner) | `PASS` | name='creative-showrunner', description_len=313 |
 | Skill Sections (creative-showrunner) | `PASS` | All 8 required sections present |
-| Skill Shared Refs (creative-showrunner) | `PASS` | Verified 32 shared refs |
+| Skill Shared Refs (creative-showrunner) | `PASS` | Verified 33 shared refs |
 | Skill Frontmatter (production-planner) | `PASS` | name='production-planner', description_len=272 |
 | Skill Sections (production-planner) | `PASS` | All 8 required sections present |
-| Skill Shared Refs (production-planner) | `PASS` | Verified 19 shared refs |
+| Skill Shared Refs (production-planner) | `PASS` | Verified 20 shared refs |
 | Skill Frontmatter (character-world-designer) | `PASS` | name='character-world-designer', description_len=284 |
 | Skill Sections (character-world-designer) | `PASS` | All 8 required sections present |
-| Skill Shared Refs (character-world-designer) | `PASS` | Verified 17 shared refs |
+| Skill Shared Refs (character-world-designer) | `PASS` | Verified 20 shared refs |
 | Skill Frontmatter (asset-production) | `PASS` | name='asset-production', description_len=292 |
 | Skill Sections (asset-production) | `PASS` | All 8 required sections present |
-| Skill Shared Refs (asset-production) | `PASS` | Verified 13 shared refs |
+| Skill Shared Refs (asset-production) | `PASS` | Verified 16 shared refs |
 | Skill Frontmatter (animation-director) | `PASS` | name='animation-director', description_len=300 |
 | Skill Sections (animation-director) | `PASS` | All 8 required sections present |
-| Skill Shared Refs (animation-director) | `PASS` | Verified 33 shared refs |
+| Skill Shared Refs (animation-director) | `PASS` | Verified 37 shared refs |
 | Skill Frontmatter (audio-director) | `PASS` | name='audio-director', description_len=295 |
 | Skill Sections (audio-director) | `PASS` | All 8 required sections present |
-| Skill Shared Refs (audio-director) | `PASS` | Verified 14 shared refs |
+| Skill Shared Refs (audio-director) | `PASS` | Verified 16 shared refs |
 | Skill Frontmatter (video-editor) | `PASS` | name='video-editor', description_len=349 |
 | Skill Sections (video-editor) | `PASS` | All 8 required sections present |
-| Skill Shared Refs (video-editor) | `PASS` | Verified 19 shared refs |
+| Skill Shared Refs (video-editor) | `PASS` | Verified 23 shared refs |
 | Skill Frontmatter (quality-controller) | `PASS` | name='quality-controller', description_len=289 |
 | Skill Sections (quality-controller) | `PASS` | All 8 required sections present |
-| Skill Shared Refs (quality-controller) | `PASS` | Verified 17 shared refs |
+| Skill Shared Refs (quality-controller) | `PASS` | Verified 19 shared refs |
 | Skill Frontmatter (publishing-studio) | `PASS` | name='publishing-studio', description_len=358 |
 | Skill Sections (publishing-studio) | `PASS` | All 8 required sections present |
-| Skill Shared Refs (publishing-studio) | `PASS` | Verified 7 shared refs |
+| Skill Shared Refs (publishing-studio) | `PASS` | Verified 8 shared refs |
 | Gemini Edition Root SKILL.md | `PASS` | dist/gemini/uaas/SKILL.md |
-| Gemini Frontmatter | `PASS` | name='uaas', description_len=964 |
-| Gemini SKILL.md Links | `PASS` | All 88 relative links resolve |
-| Gemini v11.5 Complete 71-Spec Studio (+ Anti-Front-Facing 7-Angle Coverage & Nano Banana Camera Lock) | `PASS` | Verified v11.5 Complete 71-Spec Studio across Gemini Edition, Antigravity Edition & MCP Server |
+| Gemini Frontmatter | `PASS` | name='uaas', description_len=985 |
+| Gemini SKILL.md Links | `PASS` | All 98 relative links resolve |
+| Gemini v11.5 Complete 81-Spec Studio (71 Core + 8 KB + Directorial Decision + Adaptive 27-Step Workflow) | `PASS` | Verified v11.5 Complete 81-Spec Studio across Gemini Edition, Antigravity Edition & MCP Server |
 | Gemini Script-Free Check | `PASS` | Zero scripts or executable files found in dist/gemini/uaas/ |
 | Spec Parity (01-modes-and-workflow.md) | `PASS` | Identical between shared/ and Gemini Edition |
 | Spec Parity (02-aspect-ratio-rules.md) | `PASS` | Identical between shared/ and Gemini Edition |
@@ -117,6 +117,16 @@
 | Spec Parity (69-blender-25d-cinema-stage-engine.md) | `PASS` | Identical between shared/ and Gemini Edition |
 | Spec Parity (70-mature-thriller-dark-seinen-and-psychological-cinema-engine.md) | `PASS` | Identical between shared/ and Gemini Edition |
 | Spec Parity (71-cinematic-shot-coverage-and-living-still-engine.md) | `PASS` | Identical between shared/ and Gemini Edition |
+| Spec Parity (72-kb-cinematography-camera-and-lens-optics.md) | `PASS` | Identical between shared/ and Gemini Edition |
+| Spec Parity (73-kb-cinematic-lighting-and-color-science.md) | `PASS` | Identical between shared/ and Gemini Edition |
+| Spec Parity (74-kb-anime-2d-and-3d-cgi-production-craft.md) | `PASS` | Identical between shared/ and Gemini Edition |
+| Spec Parity (75-kb-visual-development-and-ai-image-generation.md) | `PASS` | Identical between shared/ and Gemini Edition |
+| Spec Parity (76-kb-ai-video-generation-and-motion-control.md) | `PASS` | Identical between shared/ and Gemini Edition |
+| Spec Parity (77-kb-sound-design-audio-engineering-and-music-scoring.md) | `PASS` | Identical between shared/ and Gemini Edition |
+| Spec Parity (78-kb-film-editing-vfx-and-post-production.md) | `PASS` | Identical between shared/ and Gemini Edition |
+| Spec Parity (79-kb-film-distribution-delivery-and-production-qa.md) | `PASS` | Identical between shared/ and Gemini Edition |
+| Spec Parity (80-directorial-decision-and-creative-intelligence-engine.md) | `PASS` | Identical between shared/ and Gemini Edition |
+| Spec Parity (81-adaptive-27-step-production-workflow-engine.md) | `PASS` | Identical between shared/ and Gemini Edition |
 | Template Parity (production-brief.md) | `PASS` | Identical between shared/ and Gemini Edition |
 | Template Parity (character-bible.md) | `PASS` | Identical between shared/ and Gemini Edition |
 | Template Parity (world-bible.md) | `PASS` | Identical between shared/ and Gemini Edition |
@@ -128,6 +138,7 @@
 | Template Parity (quality-control-report.md) | `PASS` | Identical between shared/ and Gemini Edition |
 | Template Parity (final-delivery-report.md) | `PASS` | Identical between shared/ and Gemini Edition |
 | Template Parity (master-task-prompt.md) | `PASS` | Identical between shared/ and Gemini Edition |
+| Gemini Zip Parity (dist/gemini/uaas.zip) | `PASS` | All 95 files in dist/gemini/uaas.zip match dist/gemini/uaas/ byte-for-byte |
 | Production Brief Fields (26) | `PASS` | All 26 required fields present |
 | Character Bible Fields (10) | `PASS` | All 10 continuity fields present |
 | Quality Control 4 Pillars | `PASS` | Story, Visual, Audio, Technical sections verified |

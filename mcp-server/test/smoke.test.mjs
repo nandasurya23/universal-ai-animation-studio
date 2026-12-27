@@ -61,9 +61,9 @@ try {
   const toolsRes = await rpc("tools/list");
   assert.equal(toolsRes.result.tools.length, 10);
 
-  // 3. resources/list (71 specs + 11 templates = 82)
+  // 3. resources/list (81 specs + 11 templates = 92)
   const resourcesRes = await rpc("resources/list");
-  assert.equal(resourcesRes.result.resources.length, 82);
+  assert.equal(resourcesRes.result.resources.length, 92);
 
   // 4. prompts/list
   const promptsRes = await rpc("prompts/list");
@@ -72,7 +72,7 @@ try {
   // 5. uaas_check_capabilities
   const capRes = await rpc("tools/call", { name: "uaas_check_capabilities", arguments: {} });
   const capData = JSON.parse(capRes.result.content[0].text);
-  assert.equal(capData.specs_bundled, 71);
+  assert.equal(capData.specs_bundled, 81);
   assert.equal(capData.templates_bundled, 11);
 
   // 6. uaas_select_engines (Indonesian Gaul Gue-Lu + Pro Hybrid Veo)
@@ -92,7 +92,68 @@ try {
   const selData = JSON.parse(selRes.result.content[0].text);
   assert.ok(selData.selected_specs.includes("31-multi-character-blocking-and-interaction-engine.md"));
   assert.ok(selData.selected_specs.includes("41-hybrid-veo-cinema-and-quota-smart-video-engine.md"));
+  assert.ok(selData.selected_specs.includes("81-adaptive-27-step-production-workflow-engine.md"));
+  assert.ok(selData.recommended_workflow_tier.startsWith("tier_a_fast_lean"));
   assert.ok(selData.speech_register_lock.includes("gue/gua"));
+
+  // 6B. Phase 5 Live Workflow Routing Suite (6 Production Scenarios)
+  const workflowScenarios = [
+    {
+      label: "1. Film Pendek Sinematik",
+      args: { genre: "short film", visual_style: "cinema", format: "medium", aspect_ratio: "16:9", language: "Indonesian" },
+      expectTier: "tier_c_full_cinema_anime",
+      expectSpecs: ["61-feature-film-and-short-film-cinema-engine.md", "68-film-scoring-leitmotif-and-emotional-soundtrack-engine.md", "71-cinematic-shot-coverage-and-living-still-engine.md", "80-directorial-decision-and-creative-intelligence-engine.md", "81-adaptive-27-step-production-workflow-engine.md"],
+      expectRatioSnippet: "9:16 Teaser",
+    },
+    {
+      label: "2. Adegan Pertarungan Anime Jepang",
+      args: { genre: "anime action", visual_style: "anime", format: "short_form", aspect_ratio: "16:9", language: "Japanese" },
+      expectTier: "tier_c_full_cinema_anime",
+      expectSpecs: ["36-action-choreography-combat-and-sakuga-engine.md", "53-shonen-battle-and-signature-technique-engine.md", "55-sakuga-camera-yutapon-debris-and-anime-timing-engine.md", "60-anime-originality-and-monetization-safe-guard.md", "74-kb-anime-2d-and-3d-cgi-production-craft.md"],
+      expectRatioSnippet: "9:16 Teaser",
+    },
+    {
+      label: "3. Animasi Edukasi 2D",
+      args: { genre: "education", visual_style: "2d", format: "medium", aspect_ratio: "16:9", language: "Indonesian" },
+      expectTier: "tier_b_standard",
+      expectSpecs: ["11-v4-audience-localization-and-fact-check.md", "21-commercial-ad-and-education-engine.md", "80-directorial-decision-and-creative-intelligence-engine.md", "81-adaptive-27-step-production-workflow-engine.md"],
+      expectRatioSnippet: "9:16 Teaser",
+    },
+    {
+      label: "4. Animasi Storytelling 3D",
+      args: { genre: "drama", visual_style: "3d_ultra_realistic", format: "medium", aspect_ratio: "16:9", language: "English" },
+      expectTier: "tier_c_full_cinema_anime",
+      expectSpecs: ["12-senior-art-director-and-visual-references.md", "23-next-gen-video-motion-engine.md", "24-virtual-3d-camera-dop-engine.md", "69-blender-25d-cinema-stage-engine.md", "72-kb-cinematography-camera-and-lens-optics.md", "73-kb-cinematic-lighting-and-color-science.md"],
+      expectRatioSnippet: "9:16 Teaser",
+    },
+    {
+      label: "5. Produksi Dokumenter",
+      args: { genre: "documentary", visual_style: "archival", format: "medium", aspect_ratio: "16:9", language: "Indonesian" },
+      expectTier: "tier_b_standard",
+      expectSpecs: ["11-v4-audience-localization-and-fact-check.md", "30-dedicated-genre-playbook-engines.md", "65-multi-part-docuseries-and-investigative-film-engine.md"],
+      expectRatioSnippet: "9:16 Teaser",
+    },
+    {
+      label: "6. Video Vertikal Media Sosial",
+      args: { genre: "comedy", visual_style: "2d", format: "short_form", aspect_ratio: "9:16", language: "Indonesian", indonesian_register: "gaul_gue_lu" },
+      expectTier: "tier_a_fast_lean",
+      expectSpecs: ["27-typography-motion-graphics-and-thumbnail-engine.md", "33-viral-retention-psychology-and-hook-engine.md", "40-accessibility-silent-scroll-and-clarity-engine.md", "81-adaptive-27-step-production-workflow-engine.md"],
+      expectRatioSnippet: "NO extra teaser",
+    },
+  ];
+  for (const sc of workflowScenarios) {
+    const r = await rpc("tools/call", { name: "uaas_select_engines", arguments: sc.args });
+    const d = JSON.parse(r.result.content[0].text);
+    assert.ok(d.recommended_workflow_tier.startsWith(sc.expectTier), `${sc.label}: expected ${sc.expectTier}, got ${d.recommended_workflow_tier}`);
+    assert.ok(d.aspect_ratio_rule.includes(sc.expectRatioSnippet), `${sc.label}: aspect ratio rule mismatch`);
+    for (const sp of sc.expectSpecs) {
+      assert.ok(d.selected_specs.includes(sp), `${sc.label}: missing expected spec ${sp}`);
+    }
+  }
+  const spec80Read = await rpc("tools/call", { name: "uaas_read_spec", arguments: { kind: "spec", name: "80" } });
+  assert.ok(JSON.parse(spec80Read.result.content[0].text).content.includes("Intent → Choice → Reason → Execution"));
+  const spec81Read = await rpc("tools/call", { name: "uaas_read_spec", arguments: { kind: "spec", name: "81" } });
+  assert.ok(JSON.parse(spec81Read.result.content[0].text).content.includes("Tier A — Fast / Lean"));
 
   // 7. uaas_init_project & uaas_franchise_memory
   const projDir = path.join(tmpDir, "demo-series");
@@ -152,10 +213,26 @@ try {
   assert.equal(ttsMismatch.result.isError, true);
   assert.equal(JSON.parse(ttsMismatch.result.content[0].text).status, "GENDER_VOICE_MISMATCH");
 
+  const ttsMultiMismatch = await rpc("tools/call", {
+    name: "uaas_gemini_tts",
+    arguments: {
+      text: "A: Halo\nB: Hai",
+      output_wav_path: path.join(tmpDir, "bad_multi.wav"),
+      speakers: [
+        { speaker: "A", voice_name: "Puck", gender: "male" },
+        { speaker: "B", voice_name: "Fenrir", gender: "female" },
+      ],
+      dry_run: true,
+    },
+  });
+  assert.equal(ttsMultiMismatch.result.isError, true);
+  assert.equal(JSON.parse(ttsMultiMismatch.result.content[0].text).status, "GENDER_VOICE_MISMATCH");
+
   // 8. Real FFmpeg Audio Master Clock & MP4 QC test (if ffmpeg is installed)
   if (capData.capability_matrix.video_assembly_ffmpeg.status === "Available Now") {
     const wavPath = path.join(tmpDir, "line1.wav");
     const srtPath = path.join(tmpDir, "out.srt");
+    const lipsyncPath = path.join(tmpDir, "lipsync.json");
     const mp4Path = path.join(tmpDir, "sample_16x9.mp4");
 
     execFileSync("ffmpeg", [
@@ -170,11 +247,15 @@ try {
         segments: [{ audio_path: wavPath, speaker: "Rio", text: "Buset, kelar 5 detik doang bro!" }],
         fps: 30,
         srt_output_path: srtPath,
+        lipsync_output_path: lipsyncPath,
       },
     });
     const clockData = JSON.parse(clockRes.result.content[0].text);
     assert.equal(clockData.segment_count, 1);
     assert.ok(fs.existsSync(srtPath));
+    assert.ok(fs.existsSync(lipsyncPath));
+    const lsJson = JSON.parse(fs.readFileSync(lipsyncPath, "utf8"));
+    assert.ok(lsJson.segments[0].frames.length >= 30);
     assert.ok(clockData.timeline[0].lip_sync.total_frames >= 30);
 
     execFileSync("ffmpeg", [

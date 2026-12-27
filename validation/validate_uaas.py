@@ -7,6 +7,7 @@ import os
 import re
 import stat
 import sys
+import zipfile
 from datetime import datetime, timezone
 from pathlib import Path
 
@@ -122,6 +123,16 @@ EXPECTED_SPECS = [
     "69-blender-25d-cinema-stage-engine.md",
     "70-mature-thriller-dark-seinen-and-psychological-cinema-engine.md",
     "71-cinematic-shot-coverage-and-living-still-engine.md",
+    "72-kb-cinematography-camera-and-lens-optics.md",
+    "73-kb-cinematic-lighting-and-color-science.md",
+    "74-kb-anime-2d-and-3d-cgi-production-craft.md",
+    "75-kb-visual-development-and-ai-image-generation.md",
+    "76-kb-ai-video-generation-and-motion-control.md",
+    "77-kb-sound-design-audio-engineering-and-music-scoring.md",
+    "78-kb-film-editing-vfx-and-post-production.md",
+    "79-kb-film-distribution-delivery-and-production-qa.md",
+    "80-directorial-decision-and-creative-intelligence-engine.md",
+    "81-adaptive-27-step-production-workflow-engine.md",
 ]
 
 EXPECTED_DOCS = [
@@ -413,12 +424,22 @@ def main() -> int:
             and (gemini_dir / "references" / "69-blender-25d-cinema-stage-engine.md").exists()
             and (gemini_dir / "references" / "70-mature-thriller-dark-seinen-and-psychological-cinema-engine.md").exists()
             and (gemini_dir / "references" / "71-cinematic-shot-coverage-and-living-still-engine.md").exists()
+            and (gemini_dir / "references" / "72-kb-cinematography-camera-and-lens-optics.md").exists()
+            and (gemini_dir / "references" / "73-kb-cinematic-lighting-and-color-science.md").exists()
+            and (gemini_dir / "references" / "74-kb-anime-2d-and-3d-cgi-production-craft.md").exists()
+            and (gemini_dir / "references" / "75-kb-visual-development-and-ai-image-generation.md").exists()
+            and (gemini_dir / "references" / "76-kb-ai-video-generation-and-motion-control.md").exists()
+            and (gemini_dir / "references" / "77-kb-sound-design-audio-engineering-and-music-scoring.md").exists()
+            and (gemini_dir / "references" / "78-kb-film-editing-vfx-and-post-production.md").exists()
+            and (gemini_dir / "references" / "79-kb-film-distribution-delivery-and-production-qa.md").exists()
+            and (gemini_dir / "references" / "80-directorial-decision-and-creative-intelligence-engine.md").exists()
+            and (gemini_dir / "references" / "81-adaptive-27-step-production-workflow-engine.md").exists()
             and (gemini_dir / "templates" / "master-task-prompt.md").exists()
         )
         record(
-            "Gemini v11.5 Complete 71-Spec Studio (+ Anti-Front-Facing 7-Angle Coverage & Nano Banana Camera Lock)",
+            "Gemini v11.5 Complete 81-Spec Studio (71 Core + 8 KB + Directorial Decision + Adaptive 27-Step Workflow)",
             honesty_ok,
-            "Verified v11.5 Complete 71-Spec Studio across Gemini Edition, Antigravity Edition & MCP Server",
+            "Verified v11.5 Complete 81-Spec Studio across Gemini Edition, Antigravity Edition & MCP Server",
         )
 
     # Check zero executable scripts in Gemini Edition
@@ -451,6 +472,30 @@ def main() -> int:
         g_path = gemini_dir / "templates" / tpl
         parity = s_path.exists() and g_path.exists() and s_path.read_bytes() == g_path.read_bytes()
         record(f"Template Parity ({tpl})", parity, "Identical between shared/ and Gemini Edition")
+
+    # 3B. Validate dist/gemini/uaas.zip parity with dist/gemini/uaas/
+    zip_path = ROOT / "dist" / "gemini" / "uaas.zip"
+    zip_parity_ok = False
+    zip_detail = "Missing dist/gemini/uaas.zip"
+    if zip_path.exists() and gemini_dir.exists():
+        with zipfile.ZipFile(zip_path, "r") as zf:
+            z_files = {
+                n: zf.read(n)
+                for n in zf.namelist()
+                if not n.endswith("/") and not n.endswith(".DS_Store") and "__MACOSX" not in n
+            }
+        disk_files = {
+            str(p.relative_to(gemini_dir)).replace("\\", "/"): p.read_bytes()
+            for p in gemini_dir.rglob("*")
+            if p.is_file() and p.name != ".DS_Store"
+        }
+        zip_parity_ok = z_files == disk_files
+        zip_detail = (
+            f"All {len(disk_files)} files in dist/gemini/uaas.zip match dist/gemini/uaas/ byte-for-byte"
+            if zip_parity_ok
+            else f"Zip drift detected (zip={len(z_files)} files vs disk={len(disk_files)} files)"
+        )
+    record("Gemini Zip Parity (dist/gemini/uaas.zip)", zip_parity_ok, zip_detail)
 
     # 4. Validate Production Brief 26 fields, Character Bible 10 fields, QC 4 pillars
     pb_text = (ROOT / "shared" / "templates" / "production-brief.md").read_text(encoding="utf-8")

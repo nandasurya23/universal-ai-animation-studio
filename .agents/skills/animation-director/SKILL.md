@@ -18,6 +18,7 @@ Translate the approved script, scene breakdown, and locked visual assets into a 
 - Author `storyboard.md` using `shared/templates/storyboard.md` covering framing, camera moves, character expressions, action cues, timing, and audio hooks.
 - Include the **9:16 Teaser Recomposing Plan** in `storyboard.md` whenever the Main Video is `16:9` (and omit it when the Main Video is `9:16`).
 - Direct and produce animation across all supported techniques: 2D Animation, 3D Animation (including 3D Ultra-Realistic CGI), Motion Graphics, Stop Motion, Whiteboard Animation, Cutout Animation, AI-Generated Video, and Mixed Media — applying organic living motion (`18-living-animation-and-fluidity-engine.md`), Next-Gen 2.5D rigging & facial mesh warp (`23-next-gen-video-motion-engine.md`), Virtual 3D Camera & DoP framing (`08-director-animator-craft.md`, `24-virtual-3d-camera-dop-engine.md`), Cinematic VFX (`20-cinematic-vfx-and-visual-storytelling-pack.md`), and genre playbooks (`30-dedicated-genre-playbook-engines.md`).
+- Act as **Film Director, DoP, Cinematographer, Storyboard Artist & Animation Director** (`80-directorial-decision-and-creative-intelligence-engine.md`): justify every shot size, camera angle, focal length, depth of field, static-vs-moving camera choice, timing/spacing curve, anticipation/follow-through, secondary motion, and character-to-camera relationship by emotional/story intent (zero unmotivated gimmicks), while enforcing Continuity Pillars 5–7 (Character Position, Eye-Line, Screen Direction).
 - Maintain strict visual, silhouette, expression, eye-line, 180-degree spatial, and Audio-First lip-sync continuity with `character-bible.md` and `world-bible.md`.
 - Select the most reliable animation method supported by verified tools, or produce shot-by-shot animation prompts/motion specs for external apps when direct rendering is unavailable.
 
@@ -83,6 +84,10 @@ Translate the approved script, scene breakdown, and locked visual assets into a 
   - `shared/production-specification/58-15-dedicated-anime-sub-styles-library.md`
   - `shared/production-specification/69-blender-25d-cinema-stage-engine.md`
   - `shared/production-specification/71-cinematic-shot-coverage-and-living-still-engine.md`
+  - `shared/production-specification/72-kb-cinematography-camera-and-lens-optics.md`
+  - `shared/production-specification/74-kb-anime-2d-and-3d-cgi-production-craft.md`
+  - `shared/production-specification/76-kb-ai-video-generation-and-motion-control.md`
+  - `shared/production-specification/80-directorial-decision-and-creative-intelligence-engine.md`
 - Shared Template: `shared/templates/storyboard.md`
 - Upstream: `production-planner`, `character-world-designer`, `asset-production`
 - Downstream: `audio-director`, `video-editor`, `quality-controller`

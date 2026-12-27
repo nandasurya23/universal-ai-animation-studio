@@ -11,20 +11,20 @@
 
 ---
 
-## 1. Voice Casting & Direction (Narration / Dialogue / Voice Acting)
+## 1. Voice Casting & Direction (Narration / Dialogue / Voice Acting — Strict Gender Lock)
 
-| Voice Role | Character / Narrator | Language & Accent | Vocal Tone & Pacing | Source Method (TTS / User Voice / External) | Status | Verified File Path |
-| :--- | :--- | :--- | :--- | :--- | :--- | :--- |
-| Narrator | | | | | `PENDING` | |
-| Character 1 | | | | | `PENDING` | |
+| Voice Role | Character / Narrator | Gender (`MALE`/`FEMALE`) | Locked Voice ID | Language & Accent | Vocal Tone & Pacing | Source Method (Gemini TTS / Edge-TTS / User) | Status | Verified File Path |
+| :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
+| Narrator | | | | | | | `PENDING` | |
+| Character 1 | | | | | | | `PENDING` | |
 
 ---
 
 ## 2. Music (BGM) Plan
 
-| Track ID | Scene(s) | Mood / Genre / Tempo | Entry / Exit Timecode | Ducking Level Under Speech | Source / License Notes | Status |
-| :--- | :--- | :--- | :--- | :--- | :--- | :--- |
-| `BGM-01` | | | | | | `PENDING` |
+| Track ID | Scene(s) | Mood / Genre / BPM & Key | Instrumental-Only Lock | Entry / Exit Timecode | Ducking Level Under Speech | Source / License Notes | Status |
+| :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
+| `BGM-01` | | | `YES` | | `-18 to -22 dB` | | `PENDING` |
 
 ---
 

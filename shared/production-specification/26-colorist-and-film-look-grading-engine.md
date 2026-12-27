@@ -58,3 +58,7 @@ Select ONE primary look matching the project's genre and tone, applied consisten
 ## 10. Color-Blind & Mobile-Screen Contrast Guard
 - Verify every key frame maintains strong **luminance (brightness) contrast** between foreground subjects, text/subtitles, and backgrounds — never rely purely on red-vs-green hue differences.
 - Ensure shadow details and dark scenes remain clearly visible on standard smartphone screens at 40–60% brightness.
+
+## 11. Technical Color Management (`Rec.709` & Blender `AgX`/`Filmic`)
+- **Delivery Color Space:** Standardize all web/social MP4 masters in **SDR `Rec.709`** (`yuv420p` + explicit `bt709` color space/transfer/primaries tags in FFmpeg) so colors match consistently across macOS, Windows, iOS, and Android players.
+- **3D/2.5D Render View Transform:** When rendering in Blender EEVEE, lock `view_transform` to **`AgX`** (Blender 4.x) or **`Filmic`** (Blender 3.x) rather than `Standard` sRGB so bright lights, magic glows, and rim highlights roll off cinematically without harsh clipping.

@@ -48,5 +48,15 @@ Upgrade beyond repetitive cross-fades:
 ## 6. Broadcast & Social-Media MP4 Mastering Spec
 
 Prevent compression blur or quiet mobile playback after uploading to Instagram, TikTok, or YouTube:
-- **Video Codec:** `H.264 (High Profile)`, pixel format `yuv420p`, `30 fps` (or `24 fps` for cinematic films), `+faststart` moov atom for instant streaming playback, and high-clarity target bitrate suitable for crisp 1080p edges.
-- **Audio Mastering:** `AAC 48 kHz Stereo` normalized to **`-14 LUFS`** integrated loudness with a **`-1.0 dBTP`** true-peak safety ceiling so speech and SFX sound full, punchy, and distortion-free on phone speakers and headphones alike.
+- **Video Codec & Rec.709 Color Tags:** `H.264 (High Profile)`, pixel format `yuv420p`, `30 fps` (or `24 fps` for cinematic films), `+faststart` moov atom, and explicit **Rec.709** color metadata (`-colorspace bt709 -color_trc bt709 -color_primaries bt709`) to prevent browser/mobile gamma shifts.
+- **Audio Mastering:** `AAC 48 kHz Stereo` normalized to **`-14 LUFS`** integrated loudness with a **`-1.0 dBTP`** true-peak safety ceiling (use FFmpeg `loudnorm=I=-14:TP=-1.0:LRA=11` and `acrossfade` micro-fades between stitched reels to prevent edit clicks).
+
+---
+
+## 7. Alpha Matte Hygiene & Compositing Blending Modes
+
+Prevent ugly "cutout halo" outlines when layering RGBA character/VFX assets in Python, FFmpeg, or Blender:
+- **Straight vs. Premultiplied Alpha & De-Fringing:** Always verify alpha mode (`STRAIGHT` for standard PNGs) and apply a 1px edge matte erosion/color-decontamination pass if white/black background halos appear after background removal.
+- **Correct Blending Modes for VFX & Shadows:**
+  - Use **`Screen` / `Add`** for glowing light effects (fire, sparks, lens flares, magic auras, god rays, monitor glow) so black backgrounds become 100% transparent naturally.
+  - Use **`Multiply`** for contact shadows, vignette, and paper/ink textures so dark detail blends cleanly over underlying surfaces without washing out colors.

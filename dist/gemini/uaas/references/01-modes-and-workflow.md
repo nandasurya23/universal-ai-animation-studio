@@ -81,3 +81,12 @@ Triggered **only after** the Production Brief has been explicitly approved by th
 | 13 | Optional Publishing | Post-Delivery | `publishing-studio` | Platform-specific copy, metadata, thumbnails |
 
 `studio-orchestrator` coordinates transitions, state tracking, and handoffs across all 13 stages.
+
+---
+
+## 4. Adaptive 27-Step Production Granularity & Workflow Tiers (Spec 81)
+
+Inside the 13 Macro-Stages above, `production-planner` and `studio-orchestrator` apply [81-adaptive-27-step-production-workflow-engine.md](./81-adaptive-27-step-production-workflow-engine.md) to right-size execution across **3 Adaptive Workflow Tiers** and **11 Production Types** (Cinematic Short Film, Japanese Anime, 2D Edu, 3D Storytelling, Documentary, Educational Video, Explainer, YouTube, Instagram Reels, TikTok, YouTube Shorts):
+- **Tier A — Fast / Lean (`15–90s` Reels/TikTok/Shorts/Simple Explainers):** Collapses heavy cinema steps (no standalone Animatic or Style Bible doc) while preserving Audio-First Master Clock and 2-Stage QC.
+- **Tier B — Standard (`1–5 min` YouTube, 2D Edu, Explainer, Documentary):** Runs full structured pre-production, Style Frame, Shot List, Audio-First timing, and 2-Stage QC.
+- **Tier C — Full Cinema / Anime / 3D (`3–60m+` Short Film, Anime, 3D Storytelling, Mini-Series):** Activates all 26 core steps (including Style Bible, Audio-First Animatic timing check, Cinematography Planning, dedicated 10-Point Continuity Review, and Multi-Reel Mastering) + optional Step 27 Distribution Prep.

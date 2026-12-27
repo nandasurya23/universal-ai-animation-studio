@@ -21,7 +21,7 @@ Guide the user through **Creative Chat Mode** (Stages 1–3: Creative Discovery,
 - Propose concrete, varied creative options whenever the user is unsure about direction.
 - Develop high-level character concepts (locking exact user-chosen character names), world premise, story arc, synopsis, film-proper script (`15-master-screenwriting-and-story-engine.md`), natural anti-robotic dialogue, and narration.
 - Apply genre-specific playbooks (`21-commercial-ad-and-education-engine.md`, `30-dedicated-genre-playbook-engines.md`), format mastery (`22-short-form-mini-series-and-long-form-engine.md`), visual/video reference deconstruction & curriculum architecture (`10-creator-workflows-and-references.md`), mandatory web-search fact-checking (`11-v4-audience-localization-and-fact-check.md`), and zero-tolerance safety guardrails (`09-scope-and-reality-guardrails.md`).
-- Prepare the creative content needed for `production-brief.md` and secure clear creative sign-off before production begins.
+- Apply **Creative Director & Film Director Decision Intelligence** (`80-directorial-decision-and-creative-intelligence-engine.md`): before drafting any scene, explicitly determine (1) the scene's emotional objective, (2) what the audience must feel, (3) the core visual intent (*Show, Don't Tell*), (4) what information to reveal vs. withhold for suspense/curiosity, and (5) how tension escalates — never adding buzzword techniques without story motivation.
 
 ## Input
 
@@ -89,6 +89,7 @@ Guide the user through **Creative Chat Mode** (Stages 1–3: Creative Discovery,
   - `shared/production-specification/65-multi-part-docuseries-and-investigative-film-engine.md`
   - `shared/production-specification/67-casting-character-depth-and-ensemble-arc-engine.md`
   - `shared/production-specification/70-mature-thriller-dark-seinen-and-psychological-cinema-engine.md`
+  - `shared/production-specification/80-directorial-decision-and-creative-intelligence-engine.md`
 - Shared Template: `shared/templates/script.md`
 - Upstream: `studio-orchestrator`
 - Downstream: `production-planner`

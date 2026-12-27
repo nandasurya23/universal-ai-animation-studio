@@ -7,20 +7,20 @@ Universal AI Animation Studio (UAAS) separates **studio production logic** from 
 ```text
                 ┌──────────────────────────────────────────┐
                 │   shared/ (Single Source of Truth)       │
-                │   - production-specification/ (7 specs)  │
-                │   - templates/ (10 canonical templates)  │
+                │   - production-specification/ (81 specs) │
+                │   - templates/ (11 canonical templates)  │
                 └──────────────────┬───────────────────────┘
                                    │
             ┌──────────────────────┴──────────────────────┐
             ▼                                             ▼
 ┌───────────────────────────────┐     ┌──────────────────────────────────────┐
-│  Antigravity Edition          │     │  Gemini Edition                      │
-│  .agents/skills/ (10 Skills)  │     │  dist/gemini/                        │
-│  - Modular specialist agents  │     │    universal-ai-animation-studio/    │
-│  - Orchestrated by            │     │  - 1 self-contained Markdown Skill   │
-│    studio-orchestrator        │     │  - Synchronized references/          │
-│  - Can leverage local tools,  │     │  - Synchronized templates/           │
-│    FFmpeg, MCPs, subagents    │     │  - Zero executable scripts           │
+│  Antigravity Edition & MCP    │     │  Gemini Edition                      │
+│  .agents/skills/ (10 Skills)  │     │  dist/gemini/uaas/                   │
+│  mcp-server/ (10 MCP Tools)   │     │  - 1 self-contained Markdown Skill   │
+│  - Modular specialist agents  │     │  - Synchronized references/ (82)     │
+│  - Orchestrated by            │     │  - Synchronized templates/ (11)      │
+│    studio-orchestrator        │     │  - Zero executable scripts           │
+│  - Local FFmpeg/Blender/TTS   │     │                                      │
 └───────────────────────────────┘     └──────────────────────────────────────┘
 ```
 
@@ -47,8 +47,8 @@ Universal AI Animation Studio (UAAS) separates **studio production logic** from 
 
 `dist/gemini/uaas/` collapses the 10-role studio into a single portable Markdown Skill package:
 - `SKILL.md`: Unified studio instructions, operating modes, mandatory rules, and stage router.
-- `references/`: Complete synchronized copy of all 7 shared specifications plus `gemini-capability-guide.md`.
-- `templates/`: Complete synchronized copy of all 10 shared templates.
+- `references/`: Complete synchronized copy of all 81 shared specifications (71 core engines + 8 modular Knowledge Base specs + Directorial Decision & Adaptive 27-Step Workflow Engines) plus `gemini-capability-guide.md`.
+- `templates/`: Complete synchronized copy of all 11 shared templates.
 - **Zero executable scripts** and **zero Antigravity runtime dependencies**.
 
 ---

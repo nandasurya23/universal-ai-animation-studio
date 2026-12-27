@@ -26,3 +26,8 @@ Direct exact musical entries and exits inside the screenplay:
 
 ## 4. Silence as the Most Powerful Instrument
 - Never wallpaper 100% of a film with nonstop music. Reserve `15–25%` of tense, awkward, or deeply intimate scenes for pure environmental room-tone & human breath so when the score enters, it hits twice as hard.
+
+## 5. AI Music Prompting & Instrumental-Only Lock
+When sourcing CC0 stems or prompting an AI music generator for film underscore:
+- **Mandatory Instrumental-Only Lock:** Explicitly specify **`instrumental only, no vocals, no lyrics, no singing`** for all BGM beds under dialogue so sung lyrics never clash with narration or character voices.
+- **Structured Musical Cue Spec:** Always lock **Genre + Tempo (BPM) + Key/Mode (Major/Minor) + Core Instrumentation + Dynamic Curve** (e.g., *"Cinematic tension underscore, 84 BPM, D minor, warm solo cello + soft muted piano + subtle sub-bass pulse, gradual build without heavy drums, loopable ending"*).
