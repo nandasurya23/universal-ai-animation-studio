@@ -4,6 +4,12 @@ All notable changes to **Universal AI Animation Studio (UAAS)** are documented i
 
 The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/) and Semantic Versioning.
 
+## [11.3.1] - 2026-12-27
+
+### Fixed (ZERO Kata Baku — Natural Spoken Narration & Story Scripts)
+- **Anti-Kata-Baku Narration & Dialogue Firewall** (`15-master-screenwriting-and-story-engine.md`, `11-v4-audience-localization-and-fact-check.md`, `master-task-prompt.md`, `SKILL.md`):
+  - Explicitly forbids stiff textbook/newspaper Indonesian (*kata baku* such as *tidak, mengapa, bagaimana, namun demikian, oleh karena itu, terdapat, hal tersebut, melakukan, mengatakan, ia pun*) in **both narration/voice-over and character dialogue**, enforcing natural spoken Indonesian (*nggak, kenapa/kok, gimana, tapi, makanya, ada, itu, ngelakuin, bilang, banget*) so scripts are genuinely pleasant to hear and read.
+
 ## [11.3.0] - 2026-12-27
 
 ### Fixed & Hardened (Google Likeness Reference for Football Comedy, Strict Gender-to-Voice Lock & Zero Short-Delivery QC)

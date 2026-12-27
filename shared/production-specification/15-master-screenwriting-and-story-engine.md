@@ -44,7 +44,15 @@ Write every scene in clean, film-proper screenplay format inside the Master Exec
 
 Separate and craft all four text types intentionally:
 1. **Spoken Dialogue:** Short, rhythmic, conversational, easy to speak aloud in one natural breath. Strictly obey the locked **Speech Register** — for Indonesian `Gue–Lu / Gaul` projects, write authentic everyday slang (*gue/gua, lu/lo, nih, sih, dong, woi, buset, gaskeun, ngakak, parah, relate banget*) and NEVER slip back into stiff *"aku/kamu"* or textbook *"Anda"* (unless a specific character is intentionally formal in a Dynamic Register cast).
-2. **Voice-Over Narration:** Complements and deepens the visuals — **never** redundantly narrates what the viewer can already plainly see.
+2. **Voice-Over Narration (ZERO Kata Baku — Natural Human Storyteller):** Complements and deepens the visuals — **never** redundantly narrates what the viewer can already plainly see. **FORBID stiff textbook/newspaper Indonesian (*kata baku / bahasa buku pelajaran*)** in BOTH narration and dialogue unless the user explicitly asks for formal/academic mode:
+   - **Auto-Replace Stiff Words → Natural Spoken Flow:**
+     - ❌ *tidak / bukan demikian* → ✅ *nggak / bukan gitu*
+     - ❌ *bagaimana / mengapa* → ✅ *gimana / kenapa / kok*
+     - ❌ *sangat / amat / sungguh* → ✅ *banget / parah / beneran*
+     - ❌ *namun / akan tetapi / oleh karena itu* → ✅ *tapi / padahal / makanya / jadinya*
+     - ❌ *kemudian / selanjutnya / lalu ia berkata* → ✅ *terus / abis itu / eh dia malah bilang*
+     - ❌ *terdapat / merupakan / hal tersebut / melakukan / mengatakan* → ✅ *ada / itu tuh / itu / ngelakuin / bilang*
+   - Every narration & dialogue line MUST pass the **"Enak Didengar & Enak Dibaca" Spoken Test** — sound like a lively, engaging human friend telling a story out loud, never like a Wikipedia article or school essay!
 3. **On-Screen Kinetic Text / Title Cards:** Ultra-concise **3–5 punchy keywords max** per card (never paragraphs on screen).
 4. **Subtitles / Captions:** Exact match to spoken words, zero typos, strict `42` chars/line (`16:9`) or `28` chars/line (`9:16`) safe-zone compliance.
 
