@@ -130,6 +130,7 @@ After ALL full-scope automated QC checks pass with zero errors across the entire
 - Priority 1: Main Video MP4 ([exact aspect ratio & max duration]) fully synchronized with visuals, dynamic animation, clean subtitles/text, narration, character voices, BGM, and SFX.
 - [Include ONLY if Main Video is 16:9: Priority 2: 1 companion 9:16 vertical teaser MP4 actively recomposed for vertical viewing (no naive crop).]
 - Deliver zero code folders, zero raw project files, and zero manual instructions.
+- Include a compact **Estimasi Token & Beban Produksi (Tab Task)** summary right below the final MP4 (`Estimasi Token Prompt & Scripting: ~X.XXX tokens`, `Aset Visual Nano Banana: X gambar`, `Klip Audio/Suara: X klip`, `Klip Veo: 0/1/N`, `Putaran QC: Xx pass`, `Status Efisiensi: 🟢 HEMAT / 🟡 SEDANG / 🔴 BOROS` — clearly labeled as honest estimates).
 ```
 
 ---

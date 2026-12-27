@@ -4,6 +4,13 @@ All notable changes to **Universal AI Animation Studio (UAAS)** are documented i
 
 The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/) and Semantic Versioning.
 
+## [11.5.3] - 2026-12-27
+
+### Added (Transparent Estimated Token & Resource Efficiency Report for Tab Chat & Tab Task)
+- **Token & Resource Usage Transparency** (`19-zero-compromise-performance-and-token-efficiency.md`, `SKILL.md`, `master-task-prompt.md`):
+  - Adds a compact **Estimasi Pemakaian Token (Tab Chat)** card below every generated Master Execution Prompt (`~tokens`, % of Free `32K` / Plus `128K`, loaded on-demand specs, and `🟢 HEMAT / 🟡 SEDANG / 🔴 BERAT` status).
+  - Adds a compact **Estimasi Token & Beban Produksi (Tab Task)** report at `[100%]` alongside the final MP4 (estimated tokens, Nano Banana image count, audio clip count, Veo clips used, QC passes, and `🟢 HEMAT / 🟡 SEDANG / 🔴 BOROS` rating + quota-saving tip if heavy), strictly labeled as honest estimates.
+
 ## [11.5.2] - 2026-12-27
 
 ### Added (12-Scenario Realistic Everyday Action & Physical Interaction Shotbook)
