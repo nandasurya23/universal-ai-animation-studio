@@ -369,97 +369,24 @@ def main() -> int:
             and "Master Anime, Shonen & Sports Studio Suite" in g_content
             and "Master Cinema, Feature Film, Mini-Series & Showrunner Suite" in g_content
             and "NEVER" in g_content
-            and (gemini_dir / "references" / "gemini-capability-guide.md").exists()
-            and (gemini_dir / "references" / "08-director-animator-craft.md").exists()
-            and (gemini_dir / "references" / "09-scope-and-reality-guardrails.md").exists()
-            and (gemini_dir / "references" / "10-creator-workflows-and-references.md").exists()
-            and (gemini_dir / "references" / "11-v4-audience-localization-and-fact-check.md").exists()
-            and (gemini_dir / "references" / "12-senior-art-director-and-visual-references.md").exists()
-            and (gemini_dir / "references" / "13-cinema-compositing-and-video-mastering.md").exists()
-            and (gemini_dir / "references" / "14-cinema-sound-engineer-and-natural-voice.md").exists()
-            and (gemini_dir / "references" / "15-master-screenwriting-and-story-engine.md").exists()
-            and (gemini_dir / "references" / "16-master-lighting-and-realistic-props-engine.md").exists()
-            and (gemini_dir / "references" / "17-master-qc-and-zero-defect-gate.md").exists()
-            and (gemini_dir / "references" / "18-living-animation-and-fluidity-engine.md").exists()
-            and (gemini_dir / "references" / "19-zero-compromise-performance-and-token-efficiency.md").exists()
-            and (gemini_dir / "references" / "20-cinematic-vfx-and-visual-storytelling-pack.md").exists()
-            and (gemini_dir / "references" / "21-commercial-ad-and-education-engine.md").exists()
-            and (gemini_dir / "references" / "22-short-form-mini-series-and-long-form-engine.md").exists()
-            and (gemini_dir / "references" / "23-next-gen-video-motion-engine.md").exists()
-            and (gemini_dir / "references" / "24-virtual-3d-camera-dop-engine.md").exists()
-            and (gemini_dir / "references" / "25-expressive-voice-acting-and-dolby-audio-engine.md").exists()
-            and (gemini_dir / "references" / "26-colorist-and-film-look-grading-engine.md").exists()
-            and (gemini_dir / "references" / "27-typography-motion-graphics-and-thumbnail-engine.md").exists()
-            and (gemini_dir / "references" / "28-senior-film-editor-and-pacing-rhythm-engine.md").exists()
-            and (gemini_dir / "references" / "29-environment-concept-artist-and-world-building-engine.md").exists()
-            and (gemini_dir / "references" / "30-dedicated-genre-playbook-engines.md").exists()
-            and (gemini_dir / "references" / "31-multi-character-blocking-and-interaction-engine.md").exists()
-            and (gemini_dir / "references" / "32-character-acting-micro-expression-and-mannerism-engine.md").exists()
-            and (gemini_dir / "references" / "33-viral-retention-psychology-and-hook-engine.md").exists()
-            and (gemini_dir / "references" / "34-global-dubbing-and-cultural-transcreation-engine.md").exists()
-            and (gemini_dir / "references" / "35-plot-twist-foreshadowing-and-mystery-engine.md").exists()
-            and (gemini_dir / "references" / "36-action-choreography-combat-and-sakuga-engine.md").exists()
-            and (gemini_dir / "references" / "37-stylized-art-movement-and-mixed-media-engine.md").exists()
-            and (gemini_dir / "references" / "38-series-bible-ip-universe-and-franchise-engine.md").exists()
-            and (gemini_dir / "references" / "39-original-musicality-jingle-rap-and-rhythm-engine.md").exists()
-            and (gemini_dir / "references" / "40-accessibility-silent-scroll-and-clarity-engine.md").exists()
-            and (gemini_dir / "references" / "41-hybrid-veo-cinema-and-quota-smart-video-engine.md").exists()
-            and (gemini_dir / "references" / "42-100-visual-styles-and-live-progress-tracker.md").exists()
-            and (gemini_dir / "references" / "43-non-human-creature-mecha-and-fantasy-anatomy-engine.md").exists()
-            and (gemini_dir / "references" / "44-magic-system-elemental-vfx-and-supernatural-engine.md").exists()
-            and (gemini_dir / "references" / "45-colossal-scale-and-megastructure-cinematography-engine.md").exists()
-            and (gemini_dir / "references" / "46-dreamlogic-surrealism-and-reality-bending-engine.md").exists()
-            and (gemini_dir / "references" / "47-mythology-lore-and-fantasy-universe-architect.md").exists()
-            and (gemini_dir / "references" / "48-wild-idea-impossible-to-possible-illusion-director.md").exists()
-            and (gemini_dir / "references" / "49-epic-trailer-teaser-and-hype-cut-engine.md").exists()
-            and (gemini_dir / "references" / "50-sci-fi-hud-tech-and-cyber-interface-engine.md").exists()
-            and (gemini_dir / "references" / "51-epic-vehicle-flight-and-space-physics-engine.md").exists()
-            and (gemini_dir / "references" / "52-philosophical-symbolic-and-emotional-allegory-engine.md").exists()
-            and (gemini_dir / "references" / "53-shonen-battle-and-signature-technique-engine.md").exists()
-            and (gemini_dir / "references" / "54-hyper-dramatic-sports-anime-engine.md").exists()
-            and (gemini_dir / "references" / "55-sakuga-camera-yutapon-debris-and-anime-timing-engine.md").exists()
-            and (gemini_dir / "references" / "56-anime-visual-comedy-and-chibi-snap-engine.md").exists()
-            and (gemini_dir / "references" / "57-anime-narrative-flashback-and-tv-episode-engine.md").exists()
-            and (gemini_dir / "references" / "58-15-dedicated-anime-sub-styles-library.md").exists()
-            and (gemini_dir / "references" / "59-seiyuu-voice-acting-and-iconic-anime-sfx-engine.md").exists()
-            and (gemini_dir / "references" / "60-anime-originality-and-monetization-safe-guard.md").exists()
-            and (gemini_dir / "references" / "61-feature-film-and-short-film-cinema-engine.md").exists()
-            and (gemini_dir / "references" / "62-showrunner-mini-series-and-season-arc-engine.md").exists()
-            and (gemini_dir / "references" / "63-anthology-and-cinematic-universe-engine.md").exists()
-            and (gemini_dir / "references" / "64-sitcom-and-episodic-comedy-show-engine.md").exists()
-            and (gemini_dir / "references" / "65-multi-part-docuseries-and-investigative-film-engine.md").exists()
-            and (gemini_dir / "references" / "66-multi-reel-continuity-and-post-production-mastering-engine.md").exists()
-            and (gemini_dir / "references" / "67-casting-character-depth-and-ensemble-arc-engine.md").exists()
-            and (gemini_dir / "references" / "68-film-scoring-leitmotif-and-emotional-soundtrack-engine.md").exists()
-            and (gemini_dir / "references" / "69-blender-25d-cinema-stage-engine.md").exists()
-            and (gemini_dir / "references" / "70-mature-thriller-dark-seinen-and-psychological-cinema-engine.md").exists()
-            and (gemini_dir / "references" / "71-cinematic-shot-coverage-and-living-still-engine.md").exists()
-            and (gemini_dir / "references" / "72-kb-cinematography-camera-and-lens-optics.md").exists()
-            and (gemini_dir / "references" / "73-kb-cinematic-lighting-and-color-science.md").exists()
-            and (gemini_dir / "references" / "74-kb-anime-2d-and-3d-cgi-production-craft.md").exists()
-            and (gemini_dir / "references" / "75-kb-visual-development-and-ai-image-generation.md").exists()
-            and (gemini_dir / "references" / "76-kb-ai-video-generation-and-motion-control.md").exists()
-            and (gemini_dir / "references" / "77-kb-sound-design-audio-engineering-and-music-scoring.md").exists()
-            and (gemini_dir / "references" / "78-kb-film-editing-vfx-and-post-production.md").exists()
-            and (gemini_dir / "references" / "79-kb-film-distribution-delivery-and-production-qa.md").exists()
-            and (gemini_dir / "references" / "80-directorial-decision-and-creative-intelligence-engine.md").exists()
-            and (gemini_dir / "references" / "81-adaptive-27-step-production-workflow-engine.md").exists()
-            and (gemini_dir / "references" / "82-zero-overthinking-calm-guided-mode.md").exists()
-            and (gemini_dir / "references" / "83-learn-as-you-create-ai-mentor-engine.md").exists()
-            and (gemini_dir / "references" / "84-guided-revision-coach-and-fix-like-a-pro-engine.md").exists()
-            and (gemini_dir / "references" / "85-real-ethical-monetization-and-creator-income-blueprint.md").exists()
-            and (gemini_dir / "references" / "86-niche-finder-and-30-day-content-calendar-engine.md").exists()
-            and (gemini_dir / "references" / "87-umkm-and-freelance-client-brief-to-video-engine.md").exists()
-            and (gemini_dir / "references" / "88-zero-burnout-batch-production-and-channel-kit-engine.md").exists()
-            and (gemini_dir / "references" / "89-anti-demonetization-and-original-value-guard.md").exists()
-            and (gemini_dir / "references" / "90-open-ai-learning-hub-and-anti-paid-course-shield.md").exists()
-            and (gemini_dir / "references" / "91-creator-taste-habit-memory-and-personalized-idea-engine.md").exists()
+            and (gemini_dir / "references" / "01-core-workflow-and-guardrails.md").exists()
+            and (gemini_dir / "references" / "02-story-character-and-world.md").exists()
+            and (gemini_dir / "references" / "03-art-lighting-vfx-and-living-animation.md").exists()
+            and (gemini_dir / "references" / "04-cinema-camera-color-editing-and-qc.md").exists()
+            and (gemini_dir / "references" / "05-audio-voice-music-and-dubbing.md").exists()
+            and (gemini_dir / "references" / "06-genres-ads-education-and-viral.md").exists()
+            and (gemini_dir / "references" / "07-100-styles-progress-and-hybrid-veo.md").exists()
+            and (gemini_dir / "references" / "08-infinite-imagination-and-fantasy-suite.md").exists()
+            and (gemini_dir / "references" / "09-master-anime-shonen-and-sports-suite.md").exists()
+            and (gemini_dir / "references" / "10-cinema-film-miniseries-and-thriller-suite.md").exists()
+            and (gemini_dir / "references" / "11-professional-craft-knowledge-base.md").exists()
+            and (gemini_dir / "references" / "12-peoples-ai-studio-mentor-and-monetization.md").exists()
             and (gemini_dir / "templates" / "master-task-prompt.md").exists()
         )
         record(
-            "Gemini v12.0 Complete 91-Spec People's AI Studio (Creator Habit Memory + Mentor + Monetization + 81 Core/KB)",
+            "Gemini v12.0 Compact 12-Bundle Studio (All 90 Gemini Specs + Capability Guide)",
             honesty_ok,
-            "Verified v12.0 Complete 91-Spec Studio across Gemini Edition, Antigravity Edition & MCP Server",
+            "Verified compact Gemini Edition with 12 thematic reference bundles + master-task-prompt.md",
         )
 
     # Check zero executable scripts in Gemini Edition
@@ -480,22 +407,42 @@ def main() -> int:
         else f"Forbidden: {forbidden_files}, Exec bits: {exec_bit_files}",
     )
 
-    # 3. Validate Shared Specs & Templates + Byte-for-Byte Parity with Gemini Edition
+    # 3. Validate Shared Specs & Templates + Gemini Thematic Bundle Content Parity
+    gemini_bundle_corpus = "\n".join(
+        p.read_text(encoding="utf-8")
+        for p in sorted((gemini_dir / "references").glob("*.md"))
+    ) if (gemini_dir / "references").exists() else ""
+
     for spec in EXPECTED_SPECS:
         s_path = ROOT / "shared" / "production-specification" / spec
-        g_path = gemini_dir / "references" / spec
-        parity = s_path.exists() and g_path.exists() and s_path.read_bytes() == g_path.read_bytes()
-        record(f"Spec Parity ({spec})", parity, "Identical between shared/ and Gemini Edition")
+        if spec == "69-blender-25d-cinema-stage-engine.md":
+            # Local Antigravity/MCP-only spec — intentionally excluded from Gemini Apps bundle
+            ok = s_path.exists() and f"<!-- SOURCE: {spec} -->" not in gemini_bundle_corpus
+            record(f"Spec Parity ({spec})", ok, "Exists in shared/ and intentionally excluded from Gemini Apps bundle")
+        else:
+            ok = (
+                s_path.exists()
+                and f"<!-- SOURCE: {spec} -->" in gemini_bundle_corpus
+                and s_path.read_text(encoding="utf-8").strip() in gemini_bundle_corpus
+            )
+            record(f"Spec Parity ({spec})", ok, "Verbatim inside Gemini thematic reference bundles")
 
     for tpl in EXPECTED_TEMPLATES:
         s_path = ROOT / "shared" / "templates" / tpl
-        g_path = gemini_dir / "templates" / tpl
-        parity = s_path.exists() and g_path.exists() and s_path.read_bytes() == g_path.read_bytes()
-        record(f"Template Parity ({tpl})", parity, "Identical between shared/ and Gemini Edition")
+        if tpl == "master-task-prompt.md":
+            g_path = gemini_dir / "templates" / tpl
+            parity = s_path.exists() and g_path.exists() and s_path.read_bytes() == g_path.read_bytes()
+            record(f"Template Parity ({tpl})", parity, "Identical between shared/ and Gemini Edition")
+        else:
+            # Non-Gemini internal multi-agent templates intentionally excluded from dist/gemini/uaas/
+            g_path = gemini_dir / "templates" / tpl
+            ok = s_path.exists() and not g_path.exists()
+            record(f"Template Parity ({tpl})", ok, "Exists in shared/ and excluded from compact Gemini bundle")
 
-    # 3B. Validate dist/gemini/uaas.zip parity with dist/gemini/uaas/
+    # 3B. Validate dist/gemini/uaas.zip parity & strict Gemini Apps file-count ceiling (<= 25 files)
     zip_path = ROOT / "dist" / "gemini" / "uaas.zip"
     zip_parity_ok = False
+    zip_count_ok = False
     zip_detail = "Missing dist/gemini/uaas.zip"
     if zip_path.exists() and gemini_dir.exists():
         with zipfile.ZipFile(zip_path, "r") as zf:
@@ -510,12 +457,18 @@ def main() -> int:
             if p.is_file() and p.name != ".DS_Store"
         }
         zip_parity_ok = z_files == disk_files
+        zip_count_ok = len(z_files) <= 25
         zip_detail = (
             f"All {len(disk_files)} files in dist/gemini/uaas.zip match dist/gemini/uaas/ byte-for-byte"
             if zip_parity_ok
             else f"Zip drift detected (zip={len(z_files)} files vs disk={len(disk_files)} files)"
         )
     record("Gemini Zip Parity (dist/gemini/uaas.zip)", zip_parity_ok, zip_detail)
+    record(
+        "Gemini Zip File-Count Ceiling (<= 25 files)",
+        zip_count_ok,
+        f"dist/gemini/uaas.zip contains {len(z_files) if zip_path.exists() else 0} files (safe for Gemini Apps upload)",
+    )
 
     # 4. Validate Production Brief 26 fields, Character Bible 10 fields, QC 4 pillars
     pb_text = (ROOT / "shared" / "templates" / "production-brief.md").read_text(encoding="utf-8")
