@@ -13,7 +13,7 @@ import {
 
 export const SERVER_INFO = {
   name: "uaas-mcp",
-  version: "11.3.0",
+  version: "11.4.0",
 };
 
 const PROMPTS = [

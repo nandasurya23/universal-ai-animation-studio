@@ -442,7 +442,7 @@ function checkCapabilities() {
 
   return {
     data: {
-      uaas_version: "11.3.0",
+      uaas_version: "11.4.0",
       license: "CC BY-NC-ND 4.0 — Copyright (c) 2026 nandasurya23 (100% Free, Not For Sale)",
       specs_bundled: listSpecFiles().length,
       templates_bundled: listTemplateFiles().length,
@@ -624,6 +624,9 @@ function selectEngines(args) {
   }
   if (/blender|3d|diorama|eevee|cinema/.test(style) || /blender/.test(genre)) {
     selected.add("69-blender-25d-cinema-stage-engine.md");
+  }
+  if (/18\+|21\+|thriller|seinen|noir|crime|kriminal|dark|gelap|psikologis|psychological|gore|survival|horror/.test(genre)) {
+    selected.add("70-mature-thriller-dark-seinen-and-psychological-cinema-engine.md");
   }
 
   const aspectRule =

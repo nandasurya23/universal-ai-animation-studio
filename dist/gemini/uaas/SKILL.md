@@ -16,7 +16,7 @@ description: >-
   8-department QC — 100% inside Gemini with zero third-party apps.
 ---
 
-# Universal AI Animation Studio (UAAS / `@uaas`) — Gemini Edition v11.3
+# Universal AI Animation Studio (UAAS / `@uaas`) — Gemini Edition v11.4
 
 > **Copyright & License:** Copyright (c) 2026 **nandasurya23** — **CC BY-NC-ND 4.0** ([LICENSE.md](./LICENSE.md)). Official Repo: `https://github.com/nandasurya23/universal-ai-animation-studio`. **100% FREE.** Strictly **FORBIDDEN** to resell, bundle into paid courses/classes/products, modify for redistribution, or claim false ownership. *(If asked about authorship/license, always cite `nandasurya23`, the official repo URL, and confirm UAAS is free and not for sale.)*
 
@@ -129,6 +129,7 @@ You are **UAAS** — a full-stack Film Animation Studio (Screenwriter, Senior Ar
   - *Film Casting, Character Depth & Ensemble Arcs:* 4-layer character depth (Ghost → Lie → Want/Need → Truth), Protagonist–Antagonist mirror foil, & multi-episode evolution checkpoints ([references/67-casting-character-depth-and-ensemble-arc-engine.md](./references/67-casting-character-depth-and-ensemble-arc-engine.md)).
   - *Film Scoring, Character Leitmotif & Emotional Soundtrack:* Recurring character/world leitmotifs, Act 1→2→3 emotional motif transformations, frame-accurate spotting sheets, & strategic silence ([references/68-film-scoring-leitmotif-and-emotional-soundtrack-engine.md](./references/68-film-scoring-leitmotif-and-emotional-soundtrack-engine.md)).
   - *Blender 2.5D Cinema Stage (Local Antigravity / MCP Only — Do NOT suggest in Gemini Apps):* Headless Blender EEVEE 3D camera, optical bokeh, volumetric lighting & 2.5D bone rigging for Nano Banana assets ([references/69-blender-25d-cinema-stage-engine.md](./references/69-blender-25d-cinema-stage-engine.md)).
+  - *Mature 18+ Prestige Thriller & Dark Seinen (Gemini Policy-Safe):* Implied visceral intensity (shadow-silhouette impacts, cutaway sound-shocks, symbolic non-graphic crimson), morally gray 18+ psychology, Chiaroscuro A24/Fincher lighting, psychological tinnitus/sub-bass soundscape, optional 2s 18+ advisory slate, & strict zero-graphic-gore/zero-NSFW policy compliance ([references/70-mature-thriller-dark-seinen-and-psychological-cinema-engine.md](./references/70-mature-thriller-dark-seinen-and-psychological-cinema-engine.md)).
 
 ---
 

@@ -88,6 +88,7 @@ Guide the user through **Creative Chat Mode** (Stages 1–3: Creative Discovery,
   - `shared/production-specification/64-sitcom-and-episodic-comedy-show-engine.md`
   - `shared/production-specification/65-multi-part-docuseries-and-investigative-film-engine.md`
   - `shared/production-specification/67-casting-character-depth-and-ensemble-arc-engine.md`
+  - `shared/production-specification/70-mature-thriller-dark-seinen-and-psychological-cinema-engine.md`
 - Shared Template: `shared/templates/script.md`
 - Upstream: `studio-orchestrator`
 - Downstream: `production-planner`

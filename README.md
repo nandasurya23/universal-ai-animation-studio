@@ -1,8 +1,8 @@
 # Universal AI Animation Studio (UAAS)
 
-**Universal AI Animation Studio (UAAS v11.1 — Blender 2.5D EEVEE Stage + Master Cinema, Feature Film, Mini-Series & Showrunner + Master Anime & Infinite Imagination)** is an AI-driven animation studio framework that turns any idea — from viral shorts, Sitcoms, Anthologies, Multi-Part Docuseries, Mini-Series, and Feature Films to hyper-dramatic Shonen/Sports anime and epic fantasy — into a structured, high-continuity animated production across **all genres, audiences, languages (including natural Indonesian `Gue–Lu / Gaul` slang, English, Bilingual & Global Dubbing), 100+ visual styles (plus 15 dedicated Anime sub-styles), live Tab-Task progress tracking (`10% → 100%`), durations, aspect ratios, and platforms**.
+**Universal AI Animation Studio (UAAS v11.4 — Complete 70-Spec Studio: Mature 18+ Prestige Thriller, Cinema/Film/Mini-Series/Showrunner, Master Anime, Infinite Imagination, Blender 2.5D EEVEE & Expressive Gemini TTS)** is an AI-driven animation studio framework that turns any idea — from viral shorts, Sitcoms, Anthologies, Multi-Part Docuseries, Mini-Series, Feature Films, and policy-safe 18+ Prestige Thrillers to hyper-dramatic Shonen/Sports anime and epic fantasy — into a structured, high-continuity animated production across **all genres, audiences, languages (including ZERO-Kata-Baku natural Indonesian `Gue–Lu / Gaul`, English, Bilingual & Global Dubbing), 100+ visual styles (plus 15 dedicated Anime sub-styles), live Tab-Task progress tracking (`10% → 100%`), durations, aspect ratios, and platforms**.
 
-UAAS ships in **three synchronized editions** powered by the exact same **69 shared production specifications** and **11 canonical templates**:
+UAAS ships in **three synchronized editions** powered by the exact same **70 shared production specifications** and **11 canonical templates**:
 
 1. **Gemini Edition (`dist/gemini/uaas.zip`):** 1 self-contained, script-free Markdown Skill (`@uaas`) for **Gemini Apps** (Tab Chat → Tab Task full-auto MP4 — zero install, beginner & free-tier friendly, plus optional Hybrid Veo Ultra-Quota-Saver mode for Pro/Ultra).
 2. **Antigravity Edition (`.agents/skills/`):** 10 modular specialist Skills orchestrated by `studio-orchestrator`.
@@ -10,7 +10,7 @@ UAAS ships in **three synchronized editions** powered by the exact same **69 sha
 
 ---
 
-## Core Capabilities (69 Studio Specifications)
+## Core Capabilities (70 Studio Specifications)
 
 - **Truly Universal:** Supports comedy, horror, drama, thriller, education, UMKM/commercial ads, documentary, history, kids/fairytale, action/Sakuga, sci-fi, musical/jingle/rap, and any other genre in any language.
 - **Natural Speech & Indonesian `Gue–Lu / Gaul` Register Lock:** Supports 5 locked Indonesian registers (`Gaul/Gue–Lu`, `Santai Aku–Kamu`, `Semi-Formal`, `Formal/Dokumenter`, and `Campur Natural per Karakter`) plus global cultural transcreation & dubbing.

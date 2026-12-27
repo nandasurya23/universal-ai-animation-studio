@@ -4,6 +4,13 @@ All notable changes to **Universal AI Animation Studio (UAAS)** are documented i
 
 The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/) and Semantic Versioning.
 
+## [11.4.0] - 2026-12-27
+
+### Added (Engine #70: Mature 18+ Prestige Thriller, Dark Seinen & Psychological Cinema — Complete 70-Spec Studio)
+- **Mature 18+ Prestige Thriller & Dark Seinen Engine** (`70-mature-thriller-dark-seinen-and-psychological-cinema-engine.md`, synced across Gemini `uaas.zip`, Antigravity Skills, and `uaas-mcp` v11.4.0):
+  - Delivers heavy 18+ psychological thrillers, dark crime mysteries, survival dramas, cosmic horror, and dark Seinen tragedies while strictly complying with Gemini & platform safety policies.
+  - Uses **Implied Visceral Intensity** (shadow-silhouette impacts, cutaway sound-shocks, symbolic non-graphic crimson accents), morally gray character depth with permanent consequences, A24/Fincher Chiaroscuro low-key lighting, psychological sub-bass/tinnitus soundscapes, optional 2s 18+ advisory slate, and hard blocks against explicit graphic mutilation, NSFW, self-harm, SARA, or harm to minors.
+
 ## [11.3.1] - 2026-12-27
 
 ### Fixed (ZERO Kata Baku — Natural Spoken Narration & Story Scripts)
