@@ -4,6 +4,12 @@ All notable changes to **Universal AI Animation Studio (UAAS)** are documented i
 
 The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/) and Semantic Versioning.
 
+## [11.5.4] - 2026-12-27
+
+### Added (Auto Ready-to-Post Social Kit at `[100%]` — Zero Double-Work Across All Genres)
+- **Automatic Posting Metadata on Video Completion** (`07-platform-support.md`, `master-task-prompt.md`, `SKILL.md`, `.agents/rules/uaas-auto-director.md`):
+  - Automatically outputs a copy-paste-ready posting box right below the final verified MP4 for every `9:16` video or companion `9:16` teaser (regardless of genre): natural **IG Reels & TikTok Caption** (**ZERO kata baku**) + **exact 5 FYP-potential hashtags** (`2 niche + 2 genre/style + 1 discovery`) + **YouTube Shorts Title (`<= 65 chars`)**, plus **YouTube `16:9` Title & Short Description** when Main Video is `16:9`.
+
 ## [11.5.3] - 2026-12-27
 
 ### Added (Transparent Estimated Token & Resource Efficiency Report for Tab Chat & Tab Task)

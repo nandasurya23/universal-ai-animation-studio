@@ -27,8 +27,15 @@ UAAS supports any distribution channel or private viewing context. Never assume 
 
 ---
 
-## 3. Optional Publishing Stage (Stage 13)
+## 3. Auto Ready-to-Post Social Kit at `[100%]` Delivery (v11.5.4 — Zero Double-Work)
 
-Publishing preparation is **optional** and tailored strictly to the platform(s) listed in the Production Brief:
-- Do not generate YouTube descriptions, hashtags, or clickbait thumbnails for an offline presentation or personal short film unless requested.
-- When publishing materials are requested, produce platform-appropriate titles, descriptions/captions, tags/keywords, thumbnail concepts, and posting checklists.
+Unless the user explicitly states the video is strictly for private/offline archive only, **AUTOMATICALLY** deliver a clean, copy-paste-ready **Social Posting Kit** right below the final verified MP4 at `[100%]` — regardless of genre (comedy, anime, horror, thriller, education, ads, documentary, film, or mini-series) — so the user never has to ask twice:
+
+1. **For EVERY `9:16` Output** *(both `9:16` Main Videos AND `9:16` companion teasers of `16:9` Main Videos)*:
+   - **Instagram Reels & TikTok:**
+     - **Ready-to-Paste Caption:** Written naturally in the video's locked language & register (**ZERO kata baku** for casual Indonesian) with a crisp 1-line hook + 1 natural engagement/comment trigger.
+     - **Exactly 5 High-Potential FYP Hashtags:** Strategic mix of `2 specific topic/niche hashtags + 2 genre/animation-style hashtags + 1 relevant FYP/Reels discovery hashtag` (clean, non-spammy).
+   - **YouTube Shorts:**
+     - **Punchy Shorts Title (`<= 65 characters`, high-CTR, zero fake clickbait)** + the ready-to-paste **Caption & 5 Hashtags**.
+2. **Additional `16:9` Main Video Pack (When Main Video is `16:9`):**
+   - Alongside the `9:16` teaser kit above, automatically provide a **YouTube `16:9` Title + Short Description + 5 Hashtags/Tags** ready for immediate upload.

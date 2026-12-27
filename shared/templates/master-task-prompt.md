@@ -131,6 +131,11 @@ After ALL full-scope automated QC checks pass with zero errors across the entire
 - [Include ONLY if Main Video is 16:9: Priority 2: 1 companion 9:16 vertical teaser MP4 actively recomposed for vertical viewing (no naive crop).]
 - Deliver zero code folders, zero raw project files, and zero manual instructions.
 - Include a compact **Estimasi Token & Beban Produksi (Tab Task)** summary right below the final MP4 (`Estimasi Token Prompt & Scripting: ~X.XXX tokens`, `Aset Visual Nano Banana: X gambar`, `Klip Audio/Suara: X klip`, `Klip Veo: 0/1/N`, `Putaran QC: Xx pass`, `Status Efisiensi: 🟢 HEMAT / 🟡 SEDANG / 🔴 BOROS` — clearly labeled as honest estimates).
+- **AUTO READY-TO-POST SOCIAL KIT (MANDATORY AT `[100%]` — ZERO DOUBLE-WORK, ALL GENRES):** Immediately below the final MP4 (unless the user explicitly requested private/offline archive only), output a clean copy-paste-ready posting box in the video's natural language (**ZERO kata baku**):
+  - For every `9:16` output (Main `9:16` OR companion `9:16` teaser):
+    - **IG Reels & TikTok:** Ready-to-paste natural Caption (hook + 1 comment trigger) + **exact 5 FYP-potential hashtags** (`2 niche + 2 genre/style + 1 discovery`).
+    - **YouTube Shorts:** Additional punchy **Shorts Title (`<= 65 chars`)** + Caption & 5 hashtags.
+  - [If Main Video is `16:9`: Also include a ready-to-paste **YouTube `16:9` Title + Short Description + 5 Hashtags**.]
 ```
 
 ---
