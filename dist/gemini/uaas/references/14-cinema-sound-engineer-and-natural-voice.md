@@ -16,6 +16,15 @@ Voiceovers and character dialogue must sound **indistinguishable from real human
    - Explicitly guide pronunciation for abbreviations, acronyms, foreign loanwords, brand names, and numbers in the screenplay (e.g., write phonetic/spoken cues when needed so words are never garbled or misread).
    - Use natural punctuation (`...`, `—`, commas) intentionally to control conversational rhythm, pauses, and word emphasis.
 
+### 1A. Mandatory Gender-to-Voice Casting Lock (ZERO Gender-Swap / ZERO Drift — v11.3 CRITICAL)
+- **Explicit Voice Casting Lock Table:** Before generating ANY audio, lock EVERY character in a strict table:
+  `Character Name | Gender (MALE / FEMALE) | Age Tier | Locked Voice ID | Speaking Vibe`
+- **Absolute Gender Match Rule:**
+  - Every **`MALE`** character MUST be assigned a verified **MALE Voice ID** (e.g., Gemini TTS: `Puck`, `Charon`, `Fenrir`, `Orus`, `Alnilam`, `Algieba`, `Enceladus`, `Iapetus`, `Umbriel`; Edge-TTS: `id-ID-ArdiNeural`).
+  - Every **`FEMALE`** character MUST be assigned a verified **FEMALE Voice ID** (e.g., Gemini TTS: `Kore`, `Aoede`, `Zephyr`, `Leda`, `Callirrhoe`, `Autonoe`, `Despina`, `Erinome`; Edge-TTS: `id-ID-GadisNeural`).
+  - **STRICTLY FORBIDDEN:** Assigning a female voice to a male character or a male voice to a female character (unless explicitly requested by the user for a specific gag), or switching a character's Voice ID mid-video!
+- **Pre-Render Voice Verification:** Verify every generated dialogue clip's speaker tag against the Voice Casting Lock Table; if any single line has the wrong gender or mismatched voice, **reject and regenerate that line immediately** before video assembly.
+
 ---
 
 ## 2. Story-Driven & Direction-Matched SFX + Open-Source Audio Sources

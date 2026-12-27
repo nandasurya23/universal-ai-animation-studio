@@ -123,7 +123,7 @@ try {
   });
   assert.equal(JSON.parse(blenderDry.result.content[0].text).status, "DRY_RUN");
 
-  // 7C. uaas_gemini_tts dry_run
+  // 7C. uaas_gemini_tts dry_run + strict gender-voice mismatch block
   const ttsDry = await rpc("tools/call", {
     name: "uaas_gemini_tts",
     arguments: {
@@ -131,12 +131,26 @@ try {
       acting_direction: "Speak in relaxed Jakarta Indonesian slang with a surprised chuckle",
       output_wav_path: path.join(tmpDir, "gemini_line1.wav"),
       voice_name: "Puck",
+      character_gender: "male",
       dry_run: true,
     },
   });
   const ttsDryData = JSON.parse(ttsDry.result.content[0].text);
   assert.equal(ttsDryData.status, "DRY_RUN");
   assert.equal(ttsDryData.mode, "single_speaker");
+
+  const ttsMismatch = await rpc("tools/call", {
+    name: "uaas_gemini_tts",
+    arguments: {
+      text: "Test gender mismatch",
+      output_wav_path: path.join(tmpDir, "bad.wav"),
+      voice_name: "Kore",
+      character_gender: "male",
+      dry_run: true,
+    },
+  });
+  assert.equal(ttsMismatch.result.isError, true);
+  assert.equal(JSON.parse(ttsMismatch.result.content[0].text).status, "GENDER_VOICE_MISMATCH");
 
   // 8. Real FFmpeg Audio Master Clock & MP4 QC test (if ffmpeg is installed)
   if (capData.capability_matrix.video_assembly_ffmpeg.status === "Available Now") {
@@ -182,6 +196,17 @@ try {
     const qcData = JSON.parse(qcRes.result.content[0].text);
     assert.equal(qcData.verdict, "PASS");
     assert.equal(qcData.video.aspect_ratio, "16:9");
+
+    // Verify strict >=90% duration under-delivery blocker (1.2s clip vs 10s target -> FAIL_NEEDS_FIX)
+    const qcShortRes = await rpc("tools/call", {
+      name: "uaas_qc_inspect_mp4",
+      arguments: {
+        mp4_path: mp4Path,
+        expected_aspect_ratio: "16:9",
+        target_duration_seconds: 10,
+      },
+    });
+    assert.equal(JSON.parse(qcShortRes.result.content[0].text).verdict, "FAIL_NEEDS_FIX");
   }
 
   console.log("UAAS MCP Smoke Test: PASS (all protocol, tool, resource, prompt, audio-clock & MP4 QC checks passed)");

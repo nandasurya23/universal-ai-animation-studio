@@ -45,3 +45,22 @@ Every deliverable must pass **all 8 departments** before export:
 2. Automatically repair every defect behind the scenes without bothering the user.
 3. After every fix (and after **every user revision** in Surgeon Mode), run a **Full Regression Re-Audit** across the entire `0:00 → End` timeline to guarantee the fix introduced zero downstream audio desync, subtitle drift, or visual regression.
 4. Repeat up to **3 full QC-and-fix passes** until **all 8 departments score 100% PASS** — only then deliver the final verified MP4 to the user.
+
+---
+
+## 5. Six Fatal Auto-Reject Release Blockers (HARD FAIL — v11.3 MANDATORY)
+
+Even if other metrics look fine, **IMMEDIATELY BLOCK EXPORT (`FAIL_NEEDS_FIX`)** and auto-repair if ANY of these 6 fatal defects occur:
+
+1. **Duration Under-Delivery Blocker (`< 90%` of Requested Target):**
+   - If the user requested a `20-minute` video (or `10-minute` reel) and the rendered MP4 is only `5 minutes` (`actual_duration < 0.90 × target_duration` or `> 1.05 × target_duration`), **REJECT IMMEDIATELY**. Never deliver a severely shortened video.
+2. **Gender / Voice Identity Mismatch Blocker:**
+   - If ANY male character speaks with a female voice, ANY female character speaks with a male voice, or ANY character changes Voice ID mid-video → **REJECT & REGENERATE** those audio clips before re-rendering.
+3. **Visual Reference / Character Likeness Drift Blocker:**
+   - If a researched caricature/parody character (e.g., football comedy) or locked cast member loses recognizable facial traits, hair, or outfit continuity across scenes → **REJECT & REGENERATE** those assets.
+4. **Audio-First Lip-Sync & Subtitle Drift Blocker (`> 50ms`):**
+   - If mouth animation or subtitle timestamps drift beyond `50ms` from the actual audio waveform, or mouths keep moving during silence → **REJECT & RE-CLOCK**.
+5. **Visual Glitch, Black Frame & Text-Overlap Blocker:**
+   - Any unintended black/freeze frame, missing asset, placeholder text, or subtitle/graphic overlapping character eyes/mouths → **REJECT & FIX**.
+6. **Audio Loudness & Masking Blocker:**
+   - Master loudness outside `-14 LUFS (±2 LU)`, true peak clipping `> -1.0 dBTP`, dead-air glitches, or BGM drowning out dialogue → **REJECT & RE-MIX**.

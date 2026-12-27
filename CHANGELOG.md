@@ -4,6 +4,15 @@ All notable changes to **Universal AI Animation Studio (UAAS)** are documented i
 
 The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/) and Semantic Versioning.
 
+## [11.3.0] - 2026-12-27
+
+### Fixed & Hardened (Google Likeness Reference for Football Comedy, Strict Gender-to-Voice Lock & Zero Short-Delivery QC)
+- **Google Visual Reference for Football Comedy & Stylized Caricatures** (`12-senior-art-director-and-visual-references.md`, `09-scope-and-reality-guardrails.md`, `SKILL.md`): Mandates Google/Wikimedia visual trait research (face shape, hair, posture, iconic celebrations) translated into unmistakably stylized 2D/3D cartoon caricatures (zero deceptive photorealistic deepfakes, zero body-shaming).
+- **Strict Gender-to-Voice Casting Lock (`ZERO` Gender-Swap)** (`14-cinema-sound-engineer-and-natural-voice.md`, `master-task-prompt.md`, `mcp-server/src/tools.js`): Requires an explicit `Character | Gender (MALE/FEMALE) | Age | Locked Voice ID` table; adds automated `character_gender` guard to `uaas_gemini_tts` that hard-blocks assigning a female voice to a male character or vice versa.
+- **Zero Short-Delivery Duration Floor (`>= 90%`) & 6 Fatal Auto-Reject QC Blockers** (`09`, `15`, `17`, `master-task-prompt.md`, `uaas_qc_inspect_mp4`):
+  - Enforces pre-render `target_minutes × 135` word-count floor (`>= 85%`) and automatic Multi-Reel splitting for `> 15m` videos (e.g., `20m = 2 × 10m` reels — NEVER silently cutting 20m down to 5m).
+  - Adds `target_duration_seconds` (`>= 90%` floor) and `min_duration_seconds` hard-fail checks to `uaas_qc_inspect_mp4`, plus 6 Fatal Auto-Reject Release Blockers in Stage 11 QC.
+
 ## [11.2.0] - 2026-12-27
 
 ### Added (MCP Tool #10: `uaas_gemini_tts` — Expressive Gemini Human Voice Acting & Multi-Speaker TTS)

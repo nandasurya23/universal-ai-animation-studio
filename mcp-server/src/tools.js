@@ -260,6 +260,14 @@ export const TOOL_DEFINITIONS = [
           enum: ["16:9", "9:16", "1:1", "any"],
           default: "any",
         },
+        target_duration_seconds: {
+          type: "number",
+          description: "Optional requested target duration in seconds (automatically enforces >= 90% minimum floor to block under-delivery like 5m for a 20m request)",
+        },
+        min_duration_seconds: {
+          type: "number",
+          description: "Optional explicit minimum allowed duration in seconds",
+        },
         max_duration_seconds: {
           type: "number",
           description: "Optional maximum allowed duration in seconds",
@@ -355,7 +363,12 @@ export const TOOL_DEFINITIONS = [
         voice_name: {
           type: "string",
           default: "Puck",
-          description: "Single-speaker Gemini prebuilt voice (e.g., Puck, Kore, Charon, Fenrir, Aoede, Zephyr, Algieba, Callirrhoe)",
+          description: "Single-speaker Gemini prebuilt voice (MALE: Puck, Charon, Fenrir, Orus, Alnilam, Algieba, Enceladus, Iapetus, Umbriel; FEMALE: Kore, Aoede, Zephyr, Leda, Callirrhoe, Autonoe, Despina, Erinome)",
+        },
+        character_gender: {
+          type: "string",
+          enum: ["male", "female", "neutral"],
+          description: "Optional strict gender lock — rejects if a male character is assigned a female voice or vice versa (ZERO gender-swap guard)",
         },
         speakers: {
           type: "array",
@@ -429,7 +442,7 @@ function checkCapabilities() {
 
   return {
     data: {
-      uaas_version: "11.2.0",
+      uaas_version: "11.3.0",
       license: "CC BY-NC-ND 4.0 — Copyright (c) 2026 nandasurya23 (100% Free, Not For Sale)",
       specs_bundled: listSpecFiles().length,
       templates_bundled: listTemplateFiles().length,
@@ -963,6 +976,14 @@ function qcInspectMp4(args) {
     }
   }
 
+  const effectiveMinDuration =
+    args.min_duration_seconds ??
+    (args.target_duration_seconds ? Number((args.target_duration_seconds * 0.9).toFixed(2)) : null);
+  if (effectiveMinDuration && durationSec < effectiveMinDuration) {
+    failures.push(
+      `FATAL DURATION UNDER-DELIVERY: Actual duration ${durationSec.toFixed(2)}s is below required minimum ${effectiveMinDuration}s (90% floor). Expand scenes/reels before delivering.`
+    );
+  }
   if (args.max_duration_seconds && durationSec > args.max_duration_seconds) {
     failures.push(`Duration ${durationSec.toFixed(2)}s exceeds max cap ${args.max_duration_seconds}s.`);
   }
@@ -1150,10 +1171,40 @@ function wrapPcmAsWav(pcmBuffer, sampleRate = 24000, channels = 1, bitsPerSample
   return Buffer.concat([header, pcmBuffer]);
 }
 
+const GEMINI_MALE_VOICES = new Set([
+  "puck", "charon", "fenrir", "orus", "alnilam", "algieba", "enceladus", "iapetus", "umbriel", "rasalgethi", "algenib", "achird", "zubenelgenubi", "sadachbia", "sadaltager", "schedar",
+]);
+const GEMINI_FEMALE_VOICES = new Set([
+  "kore", "aoede", "zephyr", "leda", "callirrhoe", "autonoe", "despina", "erinome", "laomedeia", "achernar", "gacrux", "pulcherrima", "vindemiatrix", "sulafat",
+]);
+
 async function geminiTts(args) {
   const apiKey = process.env.GEMINI_API_KEY || process.env.GOOGLE_API_KEY;
   const outPath = path.resolve(args.output_wav_path);
   const model = args.model || "gemini-2.5-flash-preview-tts";
+  const voiceName = args.voice_name || "Puck";
+  const voiceLower = voiceName.toLowerCase();
+
+  // Strict Gender-to-Voice Guard (ZERO gender-swap!)
+  if (args.character_gender === "male" && GEMINI_FEMALE_VOICES.has(voiceLower)) {
+    return {
+      isError: true,
+      data: {
+        status: "GENDER_VOICE_MISMATCH",
+        error: `BLOCKED: Male character was assigned female voice '${voiceName}'. Use a MALE voice instead (e.g., Puck, Charon, Fenrir, Orus, Alnilam).`,
+      },
+    };
+  }
+  if (args.character_gender === "female" && GEMINI_MALE_VOICES.has(voiceLower)) {
+    return {
+      isError: true,
+      data: {
+        status: "GENDER_VOICE_MISMATCH",
+        error: `BLOCKED: Female character was assigned male voice '${voiceName}'. Use a FEMALE voice instead (e.g., Kore, Aoede, Zephyr, Leda, Callirrhoe).`,
+      },
+    };
+  }
+
   const promptText = args.acting_direction
     ? `${args.acting_direction}:\n${args.text}`
     : args.text;
@@ -1172,7 +1223,7 @@ async function geminiTts(args) {
       }
     : {
         voiceConfig: {
-          prebuiltVoiceConfig: { voiceName: args.voice_name || "Puck" },
+          prebuiltVoiceConfig: { voiceName },
         },
       };
 

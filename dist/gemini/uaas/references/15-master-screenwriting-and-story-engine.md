@@ -50,8 +50,9 @@ Separate and craft all four text types intentionally:
 
 ---
 
-## 6. Silent Table-Read Audit (Pre-Prompt Quality Gate)
+## 6. Silent Table-Read & Mandatory Word-Count Floor Audit (Pre-Prompt Quality Gate — v11.3)
 
-Before outputting the Master Execution Prompt in Tab Chat, perform a rapid mental **Table Read**:
+Before outputting the Master Execution Prompt or rendering audio:
+- **Mandatory Word-Count Floor (ZERO Short-Delivery):** Compute `Target Spoken Words = Target Minutes × 135` (e.g., `5 min = ~675 words`, `10 min = ~1,350 words`, `20 min = ~2,700 words` split across `2 × 10 min` reels). If the drafted script falls below **`85%`** of the required word count, **STOP and expand scenes, dialogue, and beats** — NEVER silently compress a 20-minute request into a 5-minute video!
 - Read every dialogue line for natural spoken cadence (fix stiff/essay-like phrasing immediately).
 - Confirm clear conflict, smooth scene-to-scene momentum, zero redundant exposition, and a genuinely satisfying payoff/ending.

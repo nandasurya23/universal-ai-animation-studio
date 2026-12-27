@@ -13,6 +13,12 @@ Before locking visual descriptions for environments, local culture (e.g., Indone
 2. **Extract Authentic Visual Grounding:** Pull concrete real-world details — exact architectural shapes, authentic fabric textures, local signage aesthetics, realistic props, era-accurate silhouettes, and natural lighting conditions — instead of relying on generic Western/AI default stereotypes.
 3. **Embed Grounded Art Direction into the Master Prompt:** Translate those researched real-world details into concrete, specific visual instructions for Nano Banana (and optionally provide verified open-source reference links if the user wants to attach an image in Tab Task — never fabricate URLs).
 
+### 1A. Mandatory Google Visual Reference Research for Football Comedy & Stylized Caricatures (v11.3)
+Whenever the user requests **football/sports comedy, biographical parodies, or caricatures inspired by recognizable public athletes, coaches, or historical figures**:
+1. **Search Google / Wikimedia Commons FIRST:** Research authentic visual traits BEFORE generating a single character image — specifically locking **face shape, hairline/hairstyle, eyebrows, facial hair, build/posture, jersey silhouette/colors, and iconic celebration gestures**.
+2. **Stylized Cartoon / 3D Caricature Translation (Zero Uncanny Deepfakes):** Translate those researched traits into unmistakably stylized **3D Cartoon / 2D Comic / Caricature** art so viewers instantly recognize who is being referenced with comedic charm, while remaining 100% safe (zero deceptive photorealistic deepfakes, zero body-shaming, zero defamation).
+3. **Lock Reference Consistency Across Every Shot:** Freeze that researched caricature anchor across all expressions, poses, and scenes so the face never drifts mid-video.
+
 ---
 
 ## 2. Anti-AI-Slop & Natural Tactile Texture Rules (MANDATORY)
