@@ -1,6 +1,6 @@
 # UAAS Validation Report
 
-- **Generated:** 2026-12-27 11:28:07 UTC
+- **Generated:** 2026-12-27 11:30:35 UTC
 - **Overall Status:** `PASS`
 - **Total Checks:** 156 (`156` passed, `0` failed)
 
@@ -42,7 +42,7 @@
 | Skill Sections (publishing-studio) | `PASS` | All 8 required sections present |
 | Skill Shared Refs (publishing-studio) | `PASS` | Verified 8 shared refs |
 | Gemini Edition Root SKILL.md | `PASS` | dist/gemini/uaas/SKILL.md |
-| Gemini Frontmatter | `PASS` | name='uaas', description_len=1083 |
+| Gemini Frontmatter | `PASS` | name='uaas', description_len=486 (<= 550 chars safe for Gemini Apps) |
 | Gemini SKILL.md Links | `PASS` | All 20 relative links resolve |
 | Gemini v12.0 Compact 12-Bundle Studio (All 90 Gemini Specs + Capability Guide) | `PASS` | Verified compact Gemini Edition with 12 thematic reference bundles + master-task-prompt.md |
 | Gemini Script-Free Check | `PASS` | Zero scripts or executable files found in dist/gemini/uaas/ |

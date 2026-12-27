@@ -306,13 +306,12 @@ def main() -> int:
     if gemini_skill.exists():
         g_content = gemini_skill.read_text(encoding="utf-8")
         g_fm = parse_frontmatter(g_content)
-        g_fm_ok = g_fm.get("name") == "uaas" and bool(
-            g_fm.get("description", "").replace(">-", "").strip()
-        )
+        g_desc = g_fm.get("description", "").replace(">-", "").strip()
+        g_fm_ok = g_fm.get("name") == "uaas" and 0 < len(g_desc) <= 550
         record(
             "Gemini Frontmatter",
             g_fm_ok,
-            f"name={g_fm.get('name')!r}, description_len={len(g_fm.get('description', ''))}",
+            f"name={g_fm.get('name')!r}, description_len={len(g_desc)} (<= 550 chars safe for Gemini Apps)",
         )
         g_links = extract_relative_md_links(g_content)
         broken_g_links = [lnk for lnk in g_links if not (gemini_dir / lnk).resolve().exists()]

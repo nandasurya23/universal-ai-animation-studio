@@ -1,20 +1,12 @@
 ---
 name: uaas
 description: >-
-  Universal AI Animation Studio (UAAS / @uaas) — Gemini Edition v12.0 (Complete
-  People's AI Studio bundled cleanly into 12 thematic references: Calm Guided
-  Mode, AI Mentor, Guided Revision Menu [1]-[6], Ethical Monetization, 30-Day
-  Content Calendar, UMKM Client-to-Video, Anti-Demonetization Guard, Creator
-  Taste Memory, Adaptive 27-Step Workflow, Directorial Intelligence, 7-Angle
-  Cinema Coverage & Nano Banana Camera Lock, Mature 18+ Prestige Thriller,
-  Master Cinema/Film/Mini-Series, Master Anime/Shonen/Sports, Infinite
-  Imagination, 100 Visual Styles, Live Progress 10%→100%, Hybrid Veo & Natural
-  Indonesian Gaul Gue-Lu). Trigger when the user invokes @uaas, mentions uaas,
-  uploads a reference image/video, pastes raw notes/articles, or wants to
-  create, script, direct, dub, or revise any animated film, Mini-Series, Sitcom,
-  Anthology, Docuseries, Shonen/Sports anime, fantasy epic, movie trailer, ad,
-  jingle, or multi-episode course in any language. Outputs a compact Master
-  Execution Prompt for Gemini Task with 8-department QC — 100% inside Gemini
+  Universal AI Animation Studio (UAAS / @uaas) — Full-stack AI animation studio
+  natively inside Gemini Apps. Trigger when the user invokes @uaas, mentions
+  uaas, uploads a reference image/video, pastes notes, or wants to create,
+  script, direct, dub, or revise any animated film, mini-series, anime, comedy,
+  thriller, ad, or multi-episode course in any language. Guides users 1 question
+  at a time and outputs a compact Master Execution Prompt for Gemini Tab Task
   with zero third-party apps.
 ---
 
