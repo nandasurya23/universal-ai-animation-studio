@@ -4,6 +4,12 @@ All notable changes to **Universal AI Animation Studio (UAAS)** are documented i
 
 The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/) and Semantic Versioning.
 
+## [11.5.1] - 2026-12-27
+
+### Added (Interactive Cinema Staging: Split-Screen Phone Calls, First-Person POV & Living Gestures)
+- **Engine #71 Part D (`71-cinematic-shot-coverage-and-living-still-engine.md`, `master-task-prompt.md`, `SKILL.md`):**
+  - Adds mandatory **Split-Screen Phone Call** staging (left/right `16:9` or top/bottom `9:16` with contrasting lighting, opposing gazes across the divider, and remote telephone EQ), **First-Person POV** shots (foreground hands holding phone/umbrella/door), **2–3 beat Living Physical Gestures** (e.g., offering an umbrella in the rain, handing coffee), and explicit `[IMAGE ANGLE] + [CAMERA PLAY]` pairing so Nano Banana renders and camera choreography never conflict.
+
 ## [11.5.0] - 2026-12-27
 
 ### Added (Engine #71: Cinematic Shot Coverage, Living-Still Film & Nano Banana Camera-Lock — Complete 71-Spec Studio)

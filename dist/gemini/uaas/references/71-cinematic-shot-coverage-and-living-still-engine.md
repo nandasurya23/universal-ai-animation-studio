@@ -49,3 +49,22 @@ Even when characters in a shot have minimal body movement, combine these 6 cinem
 4. **Moving Light & Shadows Across Still Art:** Animate living light over the frame — passing car headlights sweeping across a wall, flickering monitor glow on a face, shifting sunbeams, or lightning silhouettes.
 5. **Foreground Atmospheric Particles:** Floating dust motes in light beams, rising coffee steam, rain streaks on glass, or drifting leaves/sparks passing in front of the lens.
 6. **J-Cut / L-Cut & Rich Foley Immersion:** Bring the next scene's audio/ambience in `0.4–0.8s` early (J-Cut) paired with footsteps, cloth rustle, breath, and room tone so the world feels 100% alive.
+
+---
+
+## PART D: Interactive Cinema Staging — Split-Screen Calls, First-Person POV & Living Gestures (v11.5.1)
+
+Bring scenes vividly to life by actively scripting, generating, and framing **interactive cinematic storytelling moments** instead of passive talking heads:
+
+1. **Cinema Split-Screen for Phone Calls & Dual-Location Tension (`Split Kamera Telepon`):**
+   - Whenever 2 characters talk on the phone, video call, or race simultaneously in 2 separate locations → **stage a crisp Split-Screen** (left/right `50/50` split for `16:9`; top/bottom `50/50` split for `9:16` with a clean `4px` border).
+   - **Nano Banana Prompt Alignment:** Generate Panel A (e.g., Character A in warm indoor lighting facing screen-right `→` holding phone to ear) and Panel B (Character B in cool rainy street lighting facing screen-left `←` holding phone to ear) so their eye-lines meet across the divider!
+   - Pair with realistic telephone bandpass EQ (`300Hz–3.4kHz`) on the remote speaker.
+2. **True First-Person POV Shots (`Sudut Pandang Mata Karakter`):**
+   - Pull the viewer directly into the character's shoes at key moments: show **first-person foreground hands** at the bottom edge of the frame (holding an umbrella handle, opening a creaking door, scrolling a glowing phone screen, catching a pass, or wiping rain/sweat) looking directly at the world or scene partner.
+3. **Living Everyday Gestures & Physical Interactions (e.g., Sharing an Umbrella, Handing Coffee, Holding a Door, Shoulder Pat):**
+   - **NEVER** skip physical actions into plain dialogue. Break tender, funny, or tense human gestures into **2–3 vivid Nano Banana visual beats**:
+     - *Example — Offering an Umbrella in the Rain:* **Beat 1 (Side Medium):** Character B drenched under rain looking down → **Beat 2 (POV / Upward Angle):** A sudden umbrella canopy slides into the top of frame blocking the falling rain (`[SFX: rain pattering on fabric]`) → **Beat 3 (Warm Two-Shot / OTS):** Character A stands beside them holding the umbrella with a quiet smile!
+     - Apply the same 2–3 beat micro-storytelling to handing over a mug/phone/key, wiping tears, high-fiving, or gripping a rival's jersey.
+4. **Explicit `[IMAGE ANGLE]` + `[CAMERA PLAY]` Pairing Lock:**
+   - For every key shot in the Master Prompt, pair the exact **Nano Banana image angle** with the exact **post-render camera play** (e.g., `[IMAGE: First-person POV hands holding black umbrella in rain] + [CAMERA: Gentle forward walk bob + foreground rain streaks]`) so generated visuals and camera movement work in 100% harmony.
