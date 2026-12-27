@@ -1,8 +1,8 @@
 # UAAS Validation Report
 
-- **Generated:** 2026-12-27 06:44:46 UTC
+- **Generated:** 2026-12-27 06:49:17 UTC
 - **Overall Status:** `PASS`
-- **Total Checks:** 133 (`133` passed, `0` failed)
+- **Total Checks:** 134 (`134` passed, `0` failed)
 
 ---
 
@@ -25,10 +25,10 @@
 | Skill Shared Refs (character-world-designer) | `PASS` | Verified 17 shared refs |
 | Skill Frontmatter (asset-production) | `PASS` | name='asset-production', description_len=292 |
 | Skill Sections (asset-production) | `PASS` | All 8 required sections present |
-| Skill Shared Refs (asset-production) | `PASS` | Verified 12 shared refs |
+| Skill Shared Refs (asset-production) | `PASS` | Verified 13 shared refs |
 | Skill Frontmatter (animation-director) | `PASS` | name='animation-director', description_len=300 |
 | Skill Sections (animation-director) | `PASS` | All 8 required sections present |
-| Skill Shared Refs (animation-director) | `PASS` | Verified 32 shared refs |
+| Skill Shared Refs (animation-director) | `PASS` | Verified 33 shared refs |
 | Skill Frontmatter (audio-director) | `PASS` | name='audio-director', description_len=295 |
 | Skill Sections (audio-director) | `PASS` | All 8 required sections present |
 | Skill Shared Refs (audio-director) | `PASS` | Verified 14 shared refs |
@@ -43,8 +43,8 @@
 | Skill Shared Refs (publishing-studio) | `PASS` | Verified 7 shared refs |
 | Gemini Edition Root SKILL.md | `PASS` | dist/gemini/uaas/SKILL.md |
 | Gemini Frontmatter | `PASS` | name='uaas', description_len=964 |
-| Gemini SKILL.md Links | `PASS` | All 87 relative links resolve |
-| Gemini v11.4 Complete 70-Spec Studio (+ Mature 18+ Prestige Thriller, Voice-Gender Lock, ZERO Kata Baku & Strict QC) | `PASS` | Verified v11.4 Complete 70-Spec Studio across Gemini Edition, Antigravity Edition & MCP Server |
+| Gemini SKILL.md Links | `PASS` | All 88 relative links resolve |
+| Gemini v11.5 Complete 71-Spec Studio (+ Anti-Front-Facing 7-Angle Coverage & Nano Banana Camera Lock) | `PASS` | Verified v11.5 Complete 71-Spec Studio across Gemini Edition, Antigravity Edition & MCP Server |
 | Gemini Script-Free Check | `PASS` | Zero scripts or executable files found in dist/gemini/uaas/ |
 | Spec Parity (01-modes-and-workflow.md) | `PASS` | Identical between shared/ and Gemini Edition |
 | Spec Parity (02-aspect-ratio-rules.md) | `PASS` | Identical between shared/ and Gemini Edition |
@@ -116,6 +116,7 @@
 | Spec Parity (68-film-scoring-leitmotif-and-emotional-soundtrack-engine.md) | `PASS` | Identical between shared/ and Gemini Edition |
 | Spec Parity (69-blender-25d-cinema-stage-engine.md) | `PASS` | Identical between shared/ and Gemini Edition |
 | Spec Parity (70-mature-thriller-dark-seinen-and-psychological-cinema-engine.md) | `PASS` | Identical between shared/ and Gemini Edition |
+| Spec Parity (71-cinematic-shot-coverage-and-living-still-engine.md) | `PASS` | Identical between shared/ and Gemini Edition |
 | Template Parity (production-brief.md) | `PASS` | Identical between shared/ and Gemini Edition |
 | Template Parity (character-bible.md) | `PASS` | Identical between shared/ and Gemini Edition |
 | Template Parity (world-bible.md) | `PASS` | Identical between shared/ and Gemini Edition |

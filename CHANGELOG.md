@@ -4,6 +4,14 @@ All notable changes to **Universal AI Animation Studio (UAAS)** are documented i
 
 The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/) and Semantic Versioning.
 
+## [11.5.0] - 2026-12-27
+
+### Added (Engine #71: Cinematic Shot Coverage, Living-Still Film & Nano Banana Camera-Lock — Complete 71-Spec Studio)
+- **Cinematic Shot Coverage & Nano Banana Camera-Lock Engine** (`71-cinematic-shot-coverage-and-living-still-engine.md`, synced across Gemini `uaas.zip`, Antigravity Skills, and `uaas-mcp` v11.5.0):
+  - **Hard `<= 15%` Front-Facing Cap:** Eliminates monotonous front-facing "mugshot" framing by mandating 7-angle Hollywood coverage (Over-the-Shoulder, 3/4 Side Profile, ECU Emotion/Prop Inserts, Low-Angle, High-Angle/Overhead, Back-Shot/Silhouette, Foreground Peeking).
+  - **Nano Banana Camera-Accurate Prompt Blueprint:** Every image prompt leads with explicit `[Shot Size + Camera Elevation/Angle + Lens + 180-Degree Left/Right Gaze Axis]` + matching horizon & room landmarks, with mandatory pre-assembly visual rejection & regeneration if Nano Banana returns the wrong camera angle.
+  - **6 Living-Still Cinema Tricks & QC Blocker #7:** 2.5–4.5s multi-angle beat slicing, B-roll visual insert cutaways, 3-plane parallax, moving light/shadows over still art, foreground particles, J/L-cut foley, and Fatal QC Blocker #7 in `17-master-qc-and-zero-defect-gate.md`.
+
 ## [11.4.0] - 2026-12-27
 
 ### Added (Engine #70: Mature 18+ Prestige Thriller, Dark Seinen & Psychological Cinema — Complete 70-Spec Studio)

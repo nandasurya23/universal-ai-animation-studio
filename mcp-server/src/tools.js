@@ -442,7 +442,7 @@ function checkCapabilities() {
 
   return {
     data: {
-      uaas_version: "11.4.0",
+      uaas_version: "11.5.0",
       license: "CC BY-NC-ND 4.0 — Copyright (c) 2026 nandasurya23 (100% Free, Not For Sale)",
       specs_bundled: listSpecFiles().length,
       templates_bundled: listTemplateFiles().length,
@@ -526,6 +526,7 @@ function selectEngines(args) {
     "33-viral-retention-psychology-and-hook-engine.md",
     "40-accessibility-silent-scroll-and-clarity-engine.md",
     "42-100-visual-styles-and-live-progress-tracker.md",
+    "71-cinematic-shot-coverage-and-living-still-engine.md",
   ]);
 
   if (/ad|umkm|promo|edu|learn|course|tutorial|kuliah|sekolah/.test(genre)) {

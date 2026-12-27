@@ -64,3 +64,5 @@ Even if other metrics look fine, **IMMEDIATELY BLOCK EXPORT (`FAIL_NEEDS_FIX`)**
    - Any unintended black/freeze frame, missing asset, placeholder text, or subtitle/graphic overlapping character eyes/mouths → **REJECT & FIX**.
 6. **Audio Loudness & Masking Blocker:**
    - Master loudness outside `-14 LUFS (±2 LU)`, true peak clipping `> -1.0 dBTP`, dead-air glitches, or BGM drowning out dialogue → **REJECT & RE-MIX**.
+7. **Flat Front-Facing / Wrong Nano Banana Camera-Angle Blocker (v11.5):**
+   - If `> 20%` of the video consists of flat front-facing mugshots, OR any Nano Banana generated image violates its requested OTS / Side-Profile / Low-Angle / 180-degree gaze direction, OR a single still image is held static `> 4.5s` without angle rotation / insert cutaway → **REJECT & REGENERATE / RE-CUT**.

@@ -121,6 +121,7 @@ EXPECTED_SPECS = [
     "68-film-scoring-leitmotif-and-emotional-soundtrack-engine.md",
     "69-blender-25d-cinema-stage-engine.md",
     "70-mature-thriller-dark-seinen-and-psychological-cinema-engine.md",
+    "71-cinematic-shot-coverage-and-living-still-engine.md",
 ]
 
 EXPECTED_DOCS = [
@@ -411,12 +412,13 @@ def main() -> int:
             and (gemini_dir / "references" / "68-film-scoring-leitmotif-and-emotional-soundtrack-engine.md").exists()
             and (gemini_dir / "references" / "69-blender-25d-cinema-stage-engine.md").exists()
             and (gemini_dir / "references" / "70-mature-thriller-dark-seinen-and-psychological-cinema-engine.md").exists()
+            and (gemini_dir / "references" / "71-cinematic-shot-coverage-and-living-still-engine.md").exists()
             and (gemini_dir / "templates" / "master-task-prompt.md").exists()
         )
         record(
-            "Gemini v11.4 Complete 70-Spec Studio (+ Mature 18+ Prestige Thriller, Voice-Gender Lock, ZERO Kata Baku & Strict QC)",
+            "Gemini v11.5 Complete 71-Spec Studio (+ Anti-Front-Facing 7-Angle Coverage & Nano Banana Camera Lock)",
             honesty_ok,
-            "Verified v11.4 Complete 70-Spec Studio across Gemini Edition, Antigravity Edition & MCP Server",
+            "Verified v11.5 Complete 71-Spec Studio across Gemini Edition, Antigravity Edition & MCP Server",
         )
 
     # Check zero executable scripts in Gemini Edition

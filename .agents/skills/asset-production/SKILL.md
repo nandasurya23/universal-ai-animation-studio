@@ -64,6 +64,7 @@ Produce and catalog all required visual assets (character reference sheets, keyf
   - `shared/production-specification/29-environment-concept-artist-and-world-building-engine.md`
   - `shared/production-specification/37-stylized-art-movement-and-mixed-media-engine.md`
   - `shared/production-specification/42-100-visual-styles-and-live-progress-tracker.md`
+  - `shared/production-specification/71-cinematic-shot-coverage-and-living-still-engine.md`
 - Shared Template: `shared/templates/asset-list.md`
 - Upstream: `character-world-designer`, `production-planner`
 - Downstream: `animation-director`, `video-editor`, `quality-controller`
