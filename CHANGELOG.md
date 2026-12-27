@@ -4,6 +4,12 @@ All notable changes to **Universal AI Animation Studio (UAAS)** are documented i
 
 The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/) and Semantic Versioning.
 
+## [11.5.2] - 2026-12-27
+
+### Added (12-Scenario Realistic Everyday Action & Physical Interaction Shotbook)
+- **Engine #71 Part D Expanded (`71-cinematic-shot-coverage-and-living-still-engine.md`, `master-task-prompt.md`):**
+  - Adds a full **12-Scenario Realistic Everyday Action Shotbook** (2–3 progressive Nano Banana camera beats + foley SFX each): sharing an umbrella in rain, tripping/falling & being helped up, drinking coffee/eating, playing football/sports kicks, phone calls/chat reactions, opening doors, running/catching breath, laptop/work crises, commuting reflections, crying/comforting shoulder pats, handing over objects, and waking up/mirror reflections.
+
 ## [11.5.1] - 2026-12-27
 
 ### Added (Interactive Cinema Staging: Split-Screen Phone Calls, First-Person POV & Living Gestures)

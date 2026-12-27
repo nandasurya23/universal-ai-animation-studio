@@ -62,9 +62,19 @@ Bring scenes vividly to life by actively scripting, generating, and framing **in
    - Pair with realistic telephone bandpass EQ (`300Hz–3.4kHz`) on the remote speaker.
 2. **True First-Person POV Shots (`Sudut Pandang Mata Karakter`):**
    - Pull the viewer directly into the character's shoes at key moments: show **first-person foreground hands** at the bottom edge of the frame (holding an umbrella handle, opening a creaking door, scrolling a glowing phone screen, catching a pass, or wiping rain/sweat) looking directly at the world or scene partner.
-3. **Living Everyday Gestures & Physical Interactions (e.g., Sharing an Umbrella, Handing Coffee, Holding a Door, Shoulder Pat):**
-   - **NEVER** skip physical actions into plain dialogue. Break tender, funny, or tense human gestures into **2–3 vivid Nano Banana visual beats**:
-     - *Example — Offering an Umbrella in the Rain:* **Beat 1 (Side Medium):** Character B drenched under rain looking down → **Beat 2 (POV / Upward Angle):** A sudden umbrella canopy slides into the top of frame blocking the falling rain (`[SFX: rain pattering on fabric]`) → **Beat 3 (Warm Two-Shot / OTS):** Character A stands beside them holding the umbrella with a quiet smile!
-     - Apply the same 2–3 beat micro-storytelling to handing over a mug/phone/key, wiping tears, high-fiving, or gripping a rival's jersey.
+3. **12-Scenario Realistic Everyday Action & Interaction Shotbook (2–3 Beat Visual Progression):**
+   **NEVER** skip physical actions into plain dialogue. Stage realistic human moments in **2–3 vivid Nano Banana camera beats + foley SFX**:
+   - **1. Sharing an Umbrella in Rain (`Ngasih Payung`):** Side Medium drenched → Upward POV umbrella canopy slides overhead (`[SFX: rain hitting fabric]`) → Warm OTS/Two-Shot sharing umbrella.
+   - **2. Tripping, Falling & Being Helped Up (`Jatuh & Ditolong`):** Low-Angle foot slip + scattered bag/papers (`[SFX: thud]`) → Ground-Level POV looking up at outstretched helping hand against backlight → Medium OTS gripping hand & pulling up (`[SFX: cloth rustle + relieved sigh]`).
+   - **3. Drinking Coffee / Eating Together (`Minum Kopi / Makan`):** ECU steaming mug lifted with curling vapor → 3/4 Side Profile warm sip (`[SFX: gentle slurp + ceramic clink]`) → Across-table OTS cozy chat.
+   - **4. Playing Football / Sports (`Main Bola / Penalti`):** Low-Angle cleats planting on grass/court beside ball → Side-Profile kicking torque + motion smear → Behind-goal Low-Angle ball slamming net (`[SFX: leather thump + net rattle + roar]`) → Celebration slide/fist-pump.
+   - **5. Phone Call & Chat Reaction (`Telepon & Chat HP`):** 50/50 Split-Screen for calls; OR POV hand holding glowing phone screen → Close-Up face lit by screen glow reacting.
+   - **6. Opening a Door / Entering (`Buka Pintu`):** ECU hand turning doorknob (`[SFX: latch click + creak]`) → Peeking shot through widening doorway gap with light spill → Wide interior reveal.
+   - **7. Running, Chasing & Catching Breath (`Lari & Ngos-Ngosan`):** Low-Angle fast-parallax footsteps on wet pavement → Handheld OTS glance back → Close-Up hands on knees panting (`[SFX: heavy breath]`).
+   - **8. Working / Laptop Crisis (`Kerja & Ngoding`):** OTS glowing monitors reflecting on glasses → ECU rapid keyboard taps / red error popup (`[SFX: mechanical keys + error ping]`) → High-Angle facepalm at cluttered desk.
+   - **9. Commuting (`Naik Motor / Mobil / KRL`):** Side-window reflection with passing night lights streaking across glass → Dashboard/Handlebar POV → Rearview-mirror eye glance.
+   - **10. Crying & Comforting (`Menangis & Ditenangkan`):** Back-Shot hunched shoulders in dim light → ECU gentle hand placed on shoulder (`[SFX: soft cloth touch]`) → Quiet side-profile shared silence.
+   - **11. Handing Over an Object (`Ngoper Barang / Kunci / Surat`):** ECU two hands meeting cleanly over prop (`4–6f` contact) → Tilt-up to receiver's reacting eyes.
+   - **12. Waking Up & Mirror Reflection (`Bangun Tidur & Bercermin`):** Morning sunbeam hitting alarm clock (`[SFX: alarm slap]`) → Bathroom mirror reflection splashing water / wiping fogged glass to reveal determined eyes.
 4. **Explicit `[IMAGE ANGLE]` + `[CAMERA PLAY]` Pairing Lock:**
    - For every key shot in the Master Prompt, pair the exact **Nano Banana image angle** with the exact **post-render camera play** (e.g., `[IMAGE: First-person POV hands holding black umbrella in rain] + [CAMERA: Gentle forward walk bob + foreground rain streaks]`) so generated visuals and camera movement work in 100% harmony.
