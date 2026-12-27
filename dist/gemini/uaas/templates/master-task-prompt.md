@@ -136,6 +136,7 @@ After ALL full-scope automated QC checks pass with zero errors across the entire
     - **IG Reels & TikTok:** Ready-to-paste natural Caption (hook + 1 comment trigger) + **exact 5 FYP-potential hashtags** (`2 niche + 2 genre/style + 1 discovery`).
     - **YouTube Shorts:** Additional punchy **Shorts Title (`<= 65 chars`)** + Caption & 5 hashtags.
   - [If Main Video is `16:9`: Also include a ready-to-paste **YouTube `16:9` Title + Short Description + 5 Hashtags**.]
+- **GUIDED REVISION MENU (`[1]–[6]`):** Right below the Social Kit, show a compact 1-line numbered revision menu so the user can easily iterate like a pro: `Mau revisi bagian tertentu? Balas angkanya aja: [1] Suara/Emosi · [2] Gaya Bahasa · [3] Wajah/Sudut Kamera di detik X · [4] Durasi/Tempo · [5] Musik/SFX · [6] Subtitle.`
 ```
 
 ---

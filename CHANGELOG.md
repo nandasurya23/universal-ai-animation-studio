@@ -4,6 +4,22 @@ All notable changes to **Universal AI Animation Studio (UAAS)** are documented i
 
 The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/) and Semantic Versioning.
 
+## [12.0.0] - 2026-12-27
+
+### Added (UAAS v12.0 — People's AI Studio, Personalized Habit Memory, Free AI Mentor & Ethical Monetization: Complete 91-Spec Studio + 11 MCP Tools)
+- **10 New People-First & Monetization Engines (`82`–`91`):**
+  - `82-zero-overthinking-calm-guided-mode.md`: Auto persona adapter (beginner/homemaker/student/UMKM/pro) + 5 zero-jargon starter packs.
+  - `83-learn-as-you-create-ai-mentor-engine.md`: Optional 2-sentence `💡 Kenapa Kita Lakukan Ini?` hands-on lessons replacing overpriced paid AI courses.
+  - `84-guided-revision-coach-and-fix-like-a-pro-engine.md`: Honest iterative philosophy + Numbered 1-Click Revision Menu (`[1]–[6]`) routing straight into Surgeon Mode.
+  - `85-real-ethical-monetization-and-creator-income-blueprint.md`: 5 grounded, halal income paths (monetized channels, local UMKM ads, affiliate storytelling, edu/invitation services, global dubbing) with zero fake hype.
+  - `86-niche-finder-and-30-day-content-calendar-engine.md`: Life-to-niche matcher & burnout-free 7–30 day content calendar.
+  - `87-umkm-and-freelance-client-brief-to-video-engine.md`: Turns raw WhatsApp client chats into structured briefs, ads, 2-round revisions & polite delivery messages.
+  - `88-zero-burnout-batch-production-and-channel-kit-engine.md`: Reusable Channel Kit to produce 4–5 shorts in one weekend session.
+  - `89-anti-demonetization-and-original-value-guard.md`: Protects creators from "Reused/Repetitive AI Content" flags via original human scripts, 7-angle cinema variety, and copyright-safe assets.
+  - `90-open-ai-learning-hub-and-anti-paid-course-shield.md`: Free Level 1 → Level 3 self-learning AI roadmap + strict CC BY-NC-ND 4.0 anti-resale protection.
+  - `91-creator-taste-habit-memory-and-personalized-idea-engine.md`: Remembers each creator's favorite genres, slang, visual styles, recurring characters, and past topics via persistent MCP memory + portable 5-line **Creator DNA Card** for Gemini Saved Info.
+- **MCP Tool #11 — `uaas_creator_profile` (`mcp-server/src/tools.js`):** Automatically reads/records creator habits (`~/.uaas/creator-profile.json`) so Antigravity, Claude Desktop, Claude Code & Codex know the user's storytelling taste and never suggest duplicate topics.
+
 ## [11.5.4] - 2026-12-27
 
 ### Added (Auto Ready-to-Post Social Kit at `[100%]` — Zero Double-Work Across All Genres)

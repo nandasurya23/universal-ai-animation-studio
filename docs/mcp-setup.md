@@ -126,7 +126,7 @@ codex mcp list
 
 ## Available MCP Tools, Resources & Prompts
 
-### 10 Studio Tools
+### 11 Studio Tools
 | Tool | Purpose |
 | :--- | :--- |
 | `uaas_check_capabilities` | Live-probes `ffmpeg`, `ffprobe`, `python3`, `blender`, `edge-tts`, CPU/RAM, and API keys to return a truthful 5-tier Tool Capability Matrix. |
@@ -139,9 +139,10 @@ codex mcp list
 | `uaas_build_master_prompt` | Compiles a compact, studio-grade UAAS Master Execution Prompt with locked character names, speech register, and 8-department QC. |
 | `uaas_blender_render` | Executes headless **Blender 2.5D/3D EEVEE** Python scripts (`blender --background --python ...`) to animate Nano Banana layered assets with real 3D cameras, optical bokeh, volumetric lighting, and 3D particles (auto-detects `/Applications/Blender.app` on macOS). |
 | `uaas_gemini_tts` | Calls the **Gemini Expressive TTS API** (single-speaker or 2-speaker multi-speaker with natural-language acting directions and strict gender-to-voice lock) using `GEMINI_API_KEY` and saves a broadcast-ready `.wav` file directly for `uaas_audio_master_clock`. |
+| `uaas_creator_profile` | Persistent Creator Taste & Habit Memory (`~/.uaas/creator-profile.json`): remembers favorite genres, slang register, visual styles, recurring characters, and past topics so UAAS always pitches fresh personalized ideas. |
 
-### 92 MCP Resources & 3 Prompts
-- **Resources:** All 81 specifications (`uaas://specs/<file>`) and 11 templates (`uaas://templates/<file>`).
+### 102 MCP Resources & 3 Prompts
+- **Resources:** All 91 specifications (`uaas://specs/<file>`) and 11 templates (`uaas://templates/<file>`).
 - **Prompts:** `uaas_start_project`, `uaas_dub_global`, `uaas_surgeon_fix`.
 
 ---

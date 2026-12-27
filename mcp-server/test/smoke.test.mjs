@@ -59,11 +59,11 @@ try {
 
   // 2. tools/list
   const toolsRes = await rpc("tools/list");
-  assert.equal(toolsRes.result.tools.length, 10);
+  assert.equal(toolsRes.result.tools.length, 11);
 
-  // 3. resources/list (81 specs + 11 templates = 92)
+  // 3. resources/list (91 specs + 11 templates = 102)
   const resourcesRes = await rpc("resources/list");
-  assert.equal(resourcesRes.result.resources.length, 92);
+  assert.equal(resourcesRes.result.resources.length, 102);
 
   // 4. prompts/list
   const promptsRes = await rpc("prompts/list");
@@ -72,7 +72,7 @@ try {
   // 5. uaas_check_capabilities
   const capRes = await rpc("tools/call", { name: "uaas_check_capabilities", arguments: {} });
   const capData = JSON.parse(capRes.result.content[0].text);
-  assert.equal(capData.specs_bundled, 81);
+  assert.equal(capData.specs_bundled, 91);
   assert.equal(capData.templates_bundled, 11);
 
   // 6. uaas_select_engines (Indonesian Gaul Gue-Lu + Pro Hybrid Veo)
@@ -212,6 +212,33 @@ try {
   });
   assert.equal(ttsMismatch.result.isError, true);
   assert.equal(JSON.parse(ttsMismatch.result.content[0].text).status, "GENDER_VOICE_MISMATCH");
+
+  // 7D. uaas_creator_profile (record & recall creator habits)
+  const profileFile = path.join(tmpDir, "creator-profile.json");
+  const recProf = await rpc("tools/call", {
+    name: "uaas_creator_profile",
+    arguments: {
+      action: "record_project",
+      profile_path: profileFile,
+      project: {
+        genre: "komedi sepak bola",
+        visual_style: "3D Cartoon",
+        aspect_ratio: "9:16",
+        language_register: "gaul_gue_lu",
+        topic_summary: "Penalti menit 90 bikin kiper bingung",
+        characters: ["Budi", "Dimas"],
+      },
+    },
+  });
+  assert.equal(JSON.parse(recProf.result.content[0].text).status, "RECORDED");
+
+  const getProf = await rpc("tools/call", {
+    name: "uaas_creator_profile",
+    arguments: { action: "get", profile_path: profileFile },
+  });
+  const getProfData = JSON.parse(getProf.result.content[0].text);
+  assert.equal(getProfData.has_history, true);
+  assert.equal(getProfData.summary.top_genre, "komedi sepak bola");
 
   const ttsMultiMismatch = await rpc("tools/call", {
     name: "uaas_gemini_tts",

@@ -406,6 +406,40 @@ export const TOOL_DEFINITIONS = [
       additionalProperties: false,
     },
   },
+  {
+    name: "uaas_creator_profile",
+    description:
+      "Persistent Creator Taste & Habit Memory (~/.uaas/creator-profile.json): reads or records the user's favorite genres, storytelling themes, Indonesian speech register, visual styles, recurring characters, and past topics so UAAS greets them with fresh tailored ideas and never repeats old topics.",
+    inputSchema: {
+      type: "object",
+      properties: {
+        action: {
+          type: "string",
+          enum: ["get", "record_project", "reset"],
+          description: "get = read saved creator habits; record_project = learn from a finished/locked project; reset = clear saved habits",
+        },
+        profile_path: {
+          type: "string",
+          description: "Optional custom path to creator-profile.json (defaults to ~/.uaas/creator-profile.json)",
+        },
+        project: {
+          type: "object",
+          description: "Project summary to learn from when action='record_project'",
+          properties: {
+            genre: { type: "string" },
+            visual_style: { type: "string" },
+            aspect_ratio: { type: "string" },
+            duration: { type: "string" },
+            language_register: { type: "string" },
+            topic_summary: { type: "string" },
+            characters: { type: "array", items: { type: "string" } },
+          },
+        },
+      },
+      required: ["action"],
+      additionalProperties: false,
+    },
+  },
 ];
 
 export async function handleToolCall(name, args = {}) {
@@ -430,6 +464,8 @@ export async function handleToolCall(name, args = {}) {
       return blenderRender(args);
     case "uaas_gemini_tts":
       return await geminiTts(args);
+    case "uaas_creator_profile":
+      return creatorProfile(args);
     default:
       return {
         isError: true,
@@ -1453,4 +1489,95 @@ async function geminiTts(args) {
       data: { status: "NETWORK_ERROR", model, error: String(err?.message || err) },
     };
   }
+}
+
+function creatorProfile(args) {
+  const profilePath = args.profile_path
+    ? path.resolve(args.profile_path)
+    : path.join(os.homedir(), ".uaas", "creator-profile.json");
+
+  const emptyProfile = {
+    uaas_version: "12.0.0",
+    total_projects: 0,
+    favorite_genres: {},
+    favorite_visual_styles: {},
+    favorite_aspect_ratios: {},
+    preferred_language_register: null,
+    favorite_characters: [],
+    past_topics: [],
+    updated_at: null,
+  };
+
+  if (args.action === "reset") {
+    if (fs.existsSync(profilePath)) fs.unlinkSync(profilePath);
+    return { data: { status: "RESET", profile_path: profilePath, profile: emptyProfile } };
+  }
+
+  let current = { ...emptyProfile };
+  if (fs.existsSync(profilePath)) {
+    try {
+      current = { ...emptyProfile, ...JSON.parse(fs.readFileSync(profilePath, "utf8")) };
+    } catch {
+      current = { ...emptyProfile };
+    }
+  }
+
+  if (args.action === "get") {
+    const topGenre = Object.entries(current.favorite_genres).sort((a, b) => b[1] - a[1])[0]?.[0] || null;
+    const topStyle = Object.entries(current.favorite_visual_styles).sort((a, b) => b[1] - a[1])[0]?.[0] || null;
+    const topRatio = Object.entries(current.favorite_aspect_ratios).sort((a, b) => b[1] - a[1])[0]?.[0] || null;
+    return {
+      data: {
+        profile_path: profilePath,
+        has_history: current.total_projects > 0,
+        summary: {
+          top_genre: topGenre,
+          top_visual_style: topStyle,
+          top_aspect_ratio: topRatio,
+          preferred_language_register: current.preferred_language_register,
+          recent_topics: current.past_topics.slice(-10),
+        },
+        profile: current,
+      },
+    };
+  }
+
+  const proj = args.project || {};
+  current.total_projects += 1;
+  if (proj.genre) {
+    current.favorite_genres[proj.genre] = (current.favorite_genres[proj.genre] || 0) + 1;
+  }
+  if (proj.visual_style) {
+    current.favorite_visual_styles[proj.visual_style] = (current.favorite_visual_styles[proj.visual_style] || 0) + 1;
+  }
+  if (proj.aspect_ratio) {
+    current.favorite_aspect_ratios[proj.aspect_ratio] = (current.favorite_aspect_ratios[proj.aspect_ratio] || 0) + 1;
+  }
+  if (proj.language_register) {
+    current.preferred_language_register = proj.language_register;
+  }
+  if (Array.isArray(proj.characters)) {
+    const mergedChars = new Set([...current.favorite_characters, ...proj.characters]);
+    current.favorite_characters = Array.from(mergedChars).slice(-20);
+  }
+  if (proj.topic_summary) {
+    current.past_topics.push({
+      topic: proj.topic_summary,
+      genre: proj.genre || null,
+      date: new Date().toISOString().slice(0, 10),
+    });
+    current.past_topics = current.past_topics.slice(-50);
+  }
+  current.updated_at = new Date().toISOString();
+
+  fs.mkdirSync(path.dirname(profilePath), { recursive: true });
+  fs.writeFileSync(profilePath, JSON.stringify(current, null, 2), "utf8");
+
+  return {
+    data: {
+      status: "RECORDED",
+      profile_path: profilePath,
+      profile: current,
+    },
+  };
 }

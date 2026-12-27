@@ -1,8 +1,8 @@
 # Universal AI Animation Studio (UAAS)
 
-**Universal AI Animation Studio (UAAS v11.5 — Complete 81-Spec Studio: Adaptive 27-Step Production Workflow, Directorial Decision Intelligence, 71 Core Engines + 8 Modular Professional Film/Anime/AI Craft Knowledge Bases, Anti-Front-Facing 7-Angle Cinema Coverage & Nano Banana Camera Lock, Mature 18+ Prestige Thriller, Cinema/Film/Mini-Series/Showrunner, Master Anime, Infinite Imagination, Blender 2.5D EEVEE & Expressive Gemini TTS)** is an AI-driven animation studio framework that turns any idea — from viral shorts, Sitcoms, Anthologies, Multi-Part Docuseries, Mini-Series, Feature Films, and policy-safe 18+ Prestige Thrillers to hyper-dramatic Shonen/Sports anime and epic fantasy — into a structured, high-continuity animated production across **all genres, audiences, languages (including ZERO-Kata-Baku natural Indonesian `Gue–Lu / Gaul`, English, Bilingual & Global Dubbing), 100+ visual styles (plus 15 dedicated Anime sub-styles), live Tab-Task progress tracking (`10% → 100%`), durations, aspect ratios, and platforms**.
+**Universal AI Animation Studio (UAAS v12.0 — People's AI Studio, Personalized Creator Habit Memory, Free AI Mentor & Ethical Monetization — Complete 91-Spec Studio + 11 MCP Tools)** is a **100% FREE** AI-driven animation studio framework built for **everyone** — from total beginners, students, homemakers, and UMKM owners to pro creators — turning any idea into a structured, high-continuity animated production across **all genres, audiences, languages (including ZERO-Kata-Baku natural Indonesian `Gue–Lu / Gaul`, English, Bilingual & Global Dubbing), 100+ visual styles (plus 15 dedicated Anime sub-styles), 7-angle cinema coverage, live Tab-Task progress (`10% → 100%`), Auto Ready-to-Post Social Kits, Guided Revisions, and ethical creator monetization paths — without ever needing to buy overpriced AI courses**.
 
-UAAS ships in **three synchronized editions** powered by the exact same **81 shared production specifications** (71 core engines + 8 modular professional Knowledge Base specs + Directorial Decision & Adaptive 27-Step Workflow Engines) and **11 canonical templates**:
+UAAS ships in **three synchronized editions** powered by the exact same **91 shared production specifications** and **11 canonical templates**:
 
 1. **Gemini Edition (`dist/gemini/uaas.zip`):** 1 self-contained, script-free Markdown Skill (`@uaas`) for **Gemini Apps** (Tab Chat → Tab Task full-auto MP4 — zero install, beginner & free-tier friendly, plus optional Hybrid Veo Ultra-Quota-Saver mode for Pro/Ultra).
 2. **Antigravity Edition (`.agents/skills/`):** 10 modular specialist Skills orchestrated by `studio-orchestrator`.
@@ -10,7 +10,7 @@ UAAS ships in **three synchronized editions** powered by the exact same **81 sha
 
 ---
 
-## Core Capabilities (81 Studio Specifications)
+## Core Capabilities (91 Studio Specifications)
 
 - **Truly Universal:** Supports comedy, horror, drama, thriller, education, UMKM/commercial ads, documentary, history, kids/fairytale, action/Sakuga, sci-fi, musical/jingle/rap, and any other genre in any language.
 - **Natural Speech & Indonesian `Gue–Lu / Gaul` Register Lock:** Supports 5 locked Indonesian registers (`Gaul/Gue–Lu`, `Santai Aku–Kamu`, `Semi-Formal`, `Formal/Dokumenter`, and `Campur Natural per Karakter`) plus global cultural transcreation & dubbing.

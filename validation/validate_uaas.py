@@ -133,6 +133,16 @@ EXPECTED_SPECS = [
     "79-kb-film-distribution-delivery-and-production-qa.md",
     "80-directorial-decision-and-creative-intelligence-engine.md",
     "81-adaptive-27-step-production-workflow-engine.md",
+    "82-zero-overthinking-calm-guided-mode.md",
+    "83-learn-as-you-create-ai-mentor-engine.md",
+    "84-guided-revision-coach-and-fix-like-a-pro-engine.md",
+    "85-real-ethical-monetization-and-creator-income-blueprint.md",
+    "86-niche-finder-and-30-day-content-calendar-engine.md",
+    "87-umkm-and-freelance-client-brief-to-video-engine.md",
+    "88-zero-burnout-batch-production-and-channel-kit-engine.md",
+    "89-anti-demonetization-and-original-value-guard.md",
+    "90-open-ai-learning-hub-and-anti-paid-course-shield.md",
+    "91-creator-taste-habit-memory-and-personalized-idea-engine.md",
 ]
 
 EXPECTED_DOCS = [
@@ -434,12 +444,22 @@ def main() -> int:
             and (gemini_dir / "references" / "79-kb-film-distribution-delivery-and-production-qa.md").exists()
             and (gemini_dir / "references" / "80-directorial-decision-and-creative-intelligence-engine.md").exists()
             and (gemini_dir / "references" / "81-adaptive-27-step-production-workflow-engine.md").exists()
+            and (gemini_dir / "references" / "82-zero-overthinking-calm-guided-mode.md").exists()
+            and (gemini_dir / "references" / "83-learn-as-you-create-ai-mentor-engine.md").exists()
+            and (gemini_dir / "references" / "84-guided-revision-coach-and-fix-like-a-pro-engine.md").exists()
+            and (gemini_dir / "references" / "85-real-ethical-monetization-and-creator-income-blueprint.md").exists()
+            and (gemini_dir / "references" / "86-niche-finder-and-30-day-content-calendar-engine.md").exists()
+            and (gemini_dir / "references" / "87-umkm-and-freelance-client-brief-to-video-engine.md").exists()
+            and (gemini_dir / "references" / "88-zero-burnout-batch-production-and-channel-kit-engine.md").exists()
+            and (gemini_dir / "references" / "89-anti-demonetization-and-original-value-guard.md").exists()
+            and (gemini_dir / "references" / "90-open-ai-learning-hub-and-anti-paid-course-shield.md").exists()
+            and (gemini_dir / "references" / "91-creator-taste-habit-memory-and-personalized-idea-engine.md").exists()
             and (gemini_dir / "templates" / "master-task-prompt.md").exists()
         )
         record(
-            "Gemini v11.5 Complete 81-Spec Studio (71 Core + 8 KB + Directorial Decision + Adaptive 27-Step Workflow)",
+            "Gemini v12.0 Complete 91-Spec People's AI Studio (Creator Habit Memory + Mentor + Monetization + 81 Core/KB)",
             honesty_ok,
-            "Verified v11.5 Complete 81-Spec Studio across Gemini Edition, Antigravity Edition & MCP Server",
+            "Verified v12.0 Complete 91-Spec Studio across Gemini Edition, Antigravity Edition & MCP Server",
         )
 
     # Check zero executable scripts in Gemini Edition

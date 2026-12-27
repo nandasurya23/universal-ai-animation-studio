@@ -1,7 +1,7 @@
 {
   "name": "uaas-mcp",
-  "version": "11.5.0",
-  "description": "Universal AI Animation Studio (UAAS v11.5 — Complete 81-Spec Studio: Adaptive 27-Step Production Workflow, Directorial Decision Intelligence, 71 Core Engines + 8 Modular Film/Anime/AI Knowledge Bases, Blender 2.5D EEVEE & Expressive Gemini TTS) MCP Server.",
+  "version": "12.0.0",
+  "description": "Universal AI Animation Studio (UAAS v12.0 — People's AI Studio, Personalized Creator Habit Memory, Free AI Mentor & Ethical Monetization — Complete 91-Spec Studio + 11 MCP Tools).",
   "type": "module",
   "license": "SEE LICENSE IN LICENSE",
   "author": "nandasurya23",
