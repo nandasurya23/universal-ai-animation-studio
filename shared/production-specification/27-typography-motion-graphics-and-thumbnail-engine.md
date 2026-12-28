@@ -33,13 +33,18 @@ Pair at most **2 complementary fonts** per project (1 Display/Title + 1 Clean Bo
 - For Education, Documentary, History, Business, and Ads, turn dry numbers or steps into scannable animated motion graphics:
   - Animated bar/line progressions, horizontal chronological timelines with glowing active nodes, `Before vs. After` or `Myth ❌ vs. Fact ✅` split-cards, and curved callout arrows pointing directly to on-screen details.
 
-## 6. Smart Subtitle Styling & Reading-Speed Lock
+## 6. Smart Subtitle Styling, 6 Broadcast `.ass` Presets & Anti-Ugly Rules
 - Enforce effortless human readability across the entire timeline:
-  - **Line Cap:** Maximum **2 lines** on screen simultaneously.
-  - **Character Cap:** Max **38–42 chars/line** (`16:9`) or **22–28 chars/line** (`9:16`).
-  - **Reading Speed:** Target **14–17 characters/second** (never flash a long sentence for 0.6s).
-  - **Contrast Backing:** Crisp dark translucent pill/box or clean soft drop-shadow + thin outline so text stays 100% legible over bright or busy scenes.
-  - **Optional Active-Word Highlight:** For short-form/social videos, highlight the currently spoken word (`<= 50ms` audio-locked) without jittering line positions.
+  - **Line & Speed Caps:** Max **2 lines**, max **38–42 chars/line** (`16:9`) or **22–28 chars/line** (`9:16`), target **14–17 chars/s**.
+  - **6 Locked Cinematic Subtitle Presets (Render via UTF-8 `.ass` / Pillow — NEVER plain default white text or ugly raw black boxes):**
+    1. **Viral Pop Karaoke (`9:16` Social):** Bold geometric/rounded font, active spoken word highlights `#FFD60A` (or brand accent) with `108%` pop-scale (`<= 50ms`), remaining words crisp `#FFFFFF`, sharp `3px #111111` outline + soft shadow (no boxy background).
+    2. **Netflix / Cinema Clean (`16:9` Film/Drama/Thriller):** Sleek humanist sans-serif, warm off-white `#F4F4F4`, subtle `1.5px` outline + soft shadow, anchored cleanly at bottom `10%`, zero bouncy effects.
+    3. **Anime TV Broadcast:** Crisp semi-bold `#FFFFFF` + bold `2.5px` dark outline + cool/warm drop shadow; technique callouts & episode titles use distinct display typography.
+    4. **Speaker-Color Coded (Multi-Character Comedy/Sitcom):** Subtle distinct accent tint or tiny speaker tag per character so muted viewers instantly track who is speaking.
+    5. **Rounded Pill Card (Kids / Storybook / UMKM):** Soft rounded translucent pill badge with theme-color border + optional letter/speaker icon, mobile-friendly padding.
+    6. **Edu / News Lower-Third:** Frosted dark translucent card (`rgba(15,15,20,0.75)`) + left vertical accent bar + 1–2 highlighted keywords.
+  - **Smart Line-Break (Anti-Orphan Word):** Balance 2-line wraps evenly — NEVER leave a single short orphan word alone on line 2.
+  - **Auto-Contrast Scrim:** Over very bright backgrounds (sky/snow), apply a subtle `25%` dark bottom gradient scrim behind subtitles so contrast always stays `>= 4.5:1`.
 
 ## 7. Safe-Zone Platform Overlay Guard
 - Keep all titles, subtitles, lower-thirds, and callouts strictly outside platform UI obstruction zones:

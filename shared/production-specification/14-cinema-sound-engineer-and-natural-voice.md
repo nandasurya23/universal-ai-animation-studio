@@ -9,8 +9,9 @@
 
 Voiceovers and character dialogue must sound **indistinguishable from real human actors speaking naturally** — NEVER stiff, robotic, or mispronounced:
 
-1. **Human Breathing & Non-Verbal Acting:**
-   - Include natural micro-breaths before long phrases, expressive sighs (`[hela napas]`), soft chuckles (`[ketawa kecil]`), throat clears, hesitations (`"eh..."`, `"hmm..."`), and natural pitch inflection matching emotion.
+1. **Human Breathing, Non-Verbal Acting & Bold Emotional Projection:**
+   - Include natural micro-breaths before long phrases, expressive sighs (`[hela napas]`), soft chuckles (`[ketawa kecil]`), throat clears, hesitations (`"eh..."`, `"hmm..."`), and **unmistakably bold emotional delivery** (NEVER polite/flat TTS during anger, panic, grief, or anime hype).
+   - Write **explicit directorial acting cues per line** (e.g., `[ACTING: Suara tegas penuh amarah, tarik napas tajam, tempo cepat, tekan keras di kata "CUKUP!"]`) and use expressive punctuation (`CAPS` on stressed words, `!` for firm attack, `...` for breath/hesitation, `—` for sharp cutoffs).
    - Never run sentences back-to-back with zero breathing space like a machine.
 2. **Zero-Mispronunciation & Crystal-Clear Articulation (ID & EN):**
    - Explicitly guide pronunciation for abbreviations, acronyms, foreign loanwords, brand names, and numbers in the screenplay (e.g., write phonetic/spoken cues when needed so words are never garbled or misread).

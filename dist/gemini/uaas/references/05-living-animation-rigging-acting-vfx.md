@@ -64,6 +64,19 @@ Characters act with their **whole body**, not only swapped facial mouths/eyes:
 Even during quiet emotional beats or pauses, keep the surrounding world softly breathing:
 - Gently swaying window curtains, rustling leaves outside, curling steam rising from hot drinks, softly drifting dust motes in sunbeams, blinking monitor cursors, or slow-moving clouds — keeping viewers effortlessly glued to the screen without distracting from the lead performance.
 
+---
+
+## 7. Master Animator Principles (8 High-Impact 2.5D Craft Rules)
+
+1. **Blink-on-Turn & Eye-Lead (`2–4f`):** Eyes shift to the target `2–4 frames` BEFORE the head/shoulders turn. Insert a **2–3 frame closed-eye blink right across any sprite pose or expression swap** to seamlessly hide 2.5D cut transitions so changes feel hand-drawn.
+2. **Anti-Twinning (Zero Mirror Symmetry):** FORBID symmetric mirror poses (level shoulders, identical hand heights, rigid straight spine). Always tilt shoulders `3–7°`, vary hand heights, add a slight head tilt, and keep brows subtly asymmetric.
+3. **Line of Action (`C-Curve` / `S-Curve` + Contrapposto):** Every character pose MUST ride a clear curved spine (`C-Curve` or `S-Curve`) with hip/shoulder weight shift — never stiff vertical "telephone pole" posture.
+4. **3-Beat Motion Formula (`Anticipation → Action → Overshoot & Settle`):** Every enter-frame, point, jump, or shock beat uses: `2–3f` pullback (*Anticipation*) → fast move (*Action*) → `5–8%` *Overshoot* → damped *Settle* (eliminates PowerPoint slide-in feel).
+5. **Moving Holds (Anti-Statue Pauses):** Never freeze a character 100% static between beats. During `0.8–2.0s` holds, keep a subtle `1–2%` micro-drift in the emotion's direction (slow chest swell, `3px` forward lean on tension, `4px` shoulder drop on defeat).
+6. **4-Viseme Lip-Sync + `1–2f` Audio Lead:** Upgrade basic open/close RMS to **4 core mouth shapes** (`Closed M/B/P`, `Wide A/E/I`, `Round O/U`, `Teeth/Smile S/F`) leading the spoken audio by **`1–2 frames`** (~33–66ms) so speech reads naturally synchronized.
+7. **Weight & Gravity Spacing:** Light objects (leaves, paper, balloons) float with long slow-out curves; heavy objects (falling people, impacts, giants) accelerate (`t²`) with crisp stop, minimal bounce, floor dust puff, and damped shake.
+8. **Zero Visual Tangents:** Never let character heads, hands, or props touch/kiss horizon lines, doorframes, or screen edges in ways that confuse the silhouette — every pose must read cleanly in `0.3s`.
+
 
 ---
 
@@ -130,8 +143,9 @@ Even during quiet emotional beats or pauses, keep the surrounding world softly b
 2. **Hierarchical Skeletal Rigging:** Split hero characters into 2–4 clean RGBA layers (`Torso+Head`, `Arm+Prop`, `Hair/Cape`) with locked anchor pivots `(px, py)` rotated via **vectorized `cv2.getRotationMatrix2D` + damped sine easing** (`angle = A * sin(2πft) * exp(-dt)`) for natural waving, pointing, facepalms, and prop hand-offs.
 3. **Depth-Map / Multi-Plane 2.5D Parallax Displacement:** Separate scenes into 3–4 depth planes (`BG 0.2x`, `MG 0.6x`, `Hero 1.0x`, `FG 1.4x`) translated proportionally to virtual camera `(dx, dy)` using fast **NumPy array slicing or `cv2.warpAffine`** (zero slow pixel loops).
 4. **Verlet / Pendulum Secondary Physics:** Drive hair tips, scarf/jacket hems, curtains, and hanging lamps with a lightweight **1-line damped pendulum phase lag** (`θ_secondary(t) = 0.65 * θ_parent(t - 0.12s) + wind_sine`) applied to the secondary RGBA layer pivot — silky organic follow-through in < 1ms/frame.
-5. **Independent Procedural Eye-Gaze & Micro-Expression Rig:** Drive randomized blinks (`2.2–5.5s` interval + 15% double-blink chance, `120ms` closed hold) and brow/eye swaps from the pre-sliced `2x3` expression sheet synced to emotional beats.
-6. **Real-Time Dynamic Shadow Casting:** Pre-render 1 soft dark ground-shadow ellipse/silhouette (`alpha 0.25–0.40`, Gaussian blur) locked under character feet, shifting X-offset gently when motivated lights move (passing car, swaying lamp, lightning).
+5. **Anime Cel Locked-Head Face Rig (Eyes, Brows & 4-Viseme Mouths):** To prevent "static face / body-only zoom" or jittering head swaps, lock **1 Base Head Plate** at exact pixel coordinates and composite aligned **Face-Patch Regions** strictly over the eyes (`open / half-lid / closed / wide-shock`), brows (`neutral / sharp-angry / worried-sad / raised-shock`), and **4-Viseme Mouths** (`Closed M/B/P`, `Wide A/E/I`, `Round O/U`, `Smile/Shout S/F`) leading speech by `1–2 frames`. Pair with randomized blinks (`2.2–5.5s`), **Blink-on-Turn** (`2–3f` blink across expression swaps), `2–4f` **Eye-Lead**, and **Per-Line Emotion Switching** (face rig MUST update whenever the voiceover's emotion shifts mid-scene).
+6. **3-Beat Anticipation–Overshoot–Settle & Moving Holds:** Apply `2–3f` pullback → fast action → `5–8%` overshoot → damped settle on pose moves, plus `1–2%` slow *Moving Holds* during dialogue pauses (zero frozen statues).
+7. **Real-Time Dynamic Shadow Casting:** Pre-render 1 soft dark ground-shadow ellipse/silhouette (`alpha 0.25–0.40`, Gaussian blur) locked under character feet, shifting X-offset gently when motivated lights move (passing car, swaying lamp, lightning).
 7. **Hollywood Zoom-Through & Character-Mask Wipe Transitions:** Execute seamless scene transitions via **0.35s ease-in-out scale zoom (`1.0x → 2.4x` + motion blur)** through a doorway/phone screen, or slide an opaque foreground silhouette (`alpha mask`) across the frame to reveal Scene B cleanly.
 8. **True Sub-Frame Directional Shutter Motion Blur:** Apply fast **1D directional kernel `cv2.filter2D`** (kernel length `5–13px` aligned to velocity vector) ONLY on fast-moving layers during whip-pans, punches, or dashes — never blur static dialogue frames.
 9. **Procedural Cloth, Liquid & Surface Shimmer:** Pre-compute a **3–5 second seamless tileable RGBA overlay loop** (drifting dust motes, curling coffee steam, rain streaks, light shimmer) ONCE before render and alpha-composite via modular frame index `loop[f % len(loop)]`.
@@ -178,13 +192,18 @@ Pair at most **2 complementary fonts** per project (1 Display/Title + 1 Clean Bo
 - For Education, Documentary, History, Business, and Ads, turn dry numbers or steps into scannable animated motion graphics:
   - Animated bar/line progressions, horizontal chronological timelines with glowing active nodes, `Before vs. After` or `Myth ❌ vs. Fact ✅` split-cards, and curved callout arrows pointing directly to on-screen details.
 
-## 6. Smart Subtitle Styling & Reading-Speed Lock
+## 6. Smart Subtitle Styling, 6 Broadcast `.ass` Presets & Anti-Ugly Rules
 - Enforce effortless human readability across the entire timeline:
-  - **Line Cap:** Maximum **2 lines** on screen simultaneously.
-  - **Character Cap:** Max **38–42 chars/line** (`16:9`) or **22–28 chars/line** (`9:16`).
-  - **Reading Speed:** Target **14–17 characters/second** (never flash a long sentence for 0.6s).
-  - **Contrast Backing:** Crisp dark translucent pill/box or clean soft drop-shadow + thin outline so text stays 100% legible over bright or busy scenes.
-  - **Optional Active-Word Highlight:** For short-form/social videos, highlight the currently spoken word (`<= 50ms` audio-locked) without jittering line positions.
+  - **Line & Speed Caps:** Max **2 lines**, max **38–42 chars/line** (`16:9`) or **22–28 chars/line** (`9:16`), target **14–17 chars/s**.
+  - **6 Locked Cinematic Subtitle Presets (Render via UTF-8 `.ass` / Pillow — NEVER plain default white text or ugly raw black boxes):**
+    1. **Viral Pop Karaoke (`9:16` Social):** Bold geometric/rounded font, active spoken word highlights `#FFD60A` (or brand accent) with `108%` pop-scale (`<= 50ms`), remaining words crisp `#FFFFFF`, sharp `3px #111111` outline + soft shadow (no boxy background).
+    2. **Netflix / Cinema Clean (`16:9` Film/Drama/Thriller):** Sleek humanist sans-serif, warm off-white `#F4F4F4`, subtle `1.5px` outline + soft shadow, anchored cleanly at bottom `10%`, zero bouncy effects.
+    3. **Anime TV Broadcast:** Crisp semi-bold `#FFFFFF` + bold `2.5px` dark outline + cool/warm drop shadow; technique callouts & episode titles use distinct display typography.
+    4. **Speaker-Color Coded (Multi-Character Comedy/Sitcom):** Subtle distinct accent tint or tiny speaker tag per character so muted viewers instantly track who is speaking.
+    5. **Rounded Pill Card (Kids / Storybook / UMKM):** Soft rounded translucent pill badge with theme-color border + optional letter/speaker icon, mobile-friendly padding.
+    6. **Edu / News Lower-Third:** Frosted dark translucent card (`rgba(15,15,20,0.75)`) + left vertical accent bar + 1–2 highlighted keywords.
+  - **Smart Line-Break (Anti-Orphan Word):** Balance 2-line wraps evenly — NEVER leave a single short orphan word alone on line 2.
+  - **Auto-Contrast Scrim:** Over very bright backgrounds (sky/snow), apply a subtle `25%` dark bottom gradient scrim behind subtitles so contrast always stays `>= 4.5:1`.
 
 ## 7. Safe-Zone Platform Overlay Guard
 - Keep all titles, subtitles, lower-thirds, and callouts strictly outside platform UI obstruction zones:

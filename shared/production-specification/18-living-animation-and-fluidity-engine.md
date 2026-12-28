@@ -53,3 +53,16 @@ Characters act with their **whole body**, not only swapped facial mouths/eyes:
 
 Even during quiet emotional beats or pauses, keep the surrounding world softly breathing:
 - Gently swaying window curtains, rustling leaves outside, curling steam rising from hot drinks, softly drifting dust motes in sunbeams, blinking monitor cursors, or slow-moving clouds — keeping viewers effortlessly glued to the screen without distracting from the lead performance.
+
+---
+
+## 7. Master Animator Principles (8 High-Impact 2.5D Craft Rules)
+
+1. **Blink-on-Turn & Eye-Lead (`2–4f`):** Eyes shift to the target `2–4 frames` BEFORE the head/shoulders turn. Insert a **2–3 frame closed-eye blink right across any sprite pose or expression swap** to seamlessly hide 2.5D cut transitions so changes feel hand-drawn.
+2. **Anti-Twinning (Zero Mirror Symmetry):** FORBID symmetric mirror poses (level shoulders, identical hand heights, rigid straight spine). Always tilt shoulders `3–7°`, vary hand heights, add a slight head tilt, and keep brows subtly asymmetric.
+3. **Line of Action (`C-Curve` / `S-Curve` + Contrapposto):** Every character pose MUST ride a clear curved spine (`C-Curve` or `S-Curve`) with hip/shoulder weight shift — never stiff vertical "telephone pole" posture.
+4. **3-Beat Motion Formula (`Anticipation → Action → Overshoot & Settle`):** Every enter-frame, point, jump, or shock beat uses: `2–3f` pullback (*Anticipation*) → fast move (*Action*) → `5–8%` *Overshoot* → damped *Settle* (eliminates PowerPoint slide-in feel).
+5. **Moving Holds (Anti-Statue Pauses):** Never freeze a character 100% static between beats. During `0.8–2.0s` holds, keep a subtle `1–2%` micro-drift in the emotion's direction (slow chest swell, `3px` forward lean on tension, `4px` shoulder drop on defeat).
+6. **4-Viseme Lip-Sync + `1–2f` Audio Lead:** Upgrade basic open/close RMS to **4 core mouth shapes** (`Closed M/B/P`, `Wide A/E/I`, `Round O/U`, `Teeth/Smile S/F`) leading the spoken audio by **`1–2 frames`** (~33–66ms) so speech reads naturally synchronized.
+7. **Weight & Gravity Spacing:** Light objects (leaves, paper, balloons) float with long slow-out curves; heavy objects (falling people, impacts, giants) accelerate (`t²`) with crisp stop, minimal bounce, floor dust puff, and damped shake.
+8. **Zero Visual Tangents:** Never let character heads, hands, or props touch/kiss horizon lines, doorframes, or screen edges in ways that confuse the silhouette — every pose must read cleanly in `0.3s`.

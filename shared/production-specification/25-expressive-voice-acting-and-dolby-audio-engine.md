@@ -19,7 +19,13 @@
 7. **Physical-Action Vocal Effort:** Reflect physical activity in vocal texture (breathless while running, strained effort when lifting, slight shiver in cold weather, sipping mid-chat).
 8. **Age & Character Vocal Fingerprint Lock:** Distinct locked vocal timbre per character (innocent child, fast energetic teen, warm authoritative adult, slightly raspy elder) maintained 100% consistently across episodes.
 9. **Mid-Sentence Emotional Shift:** Allow realistic emotional pivots *inside a single sentence* (e.g., `[confident] "Relax, it's totally fine..." → [sudden panic] "...wait, why did the lights go out?!"`).
-10. **Anti-Flat Vocal Acting QC Gate:** In Stage 1 Pre-Render QC, verify every emotional line truly conveys crying/anger/joy/fear with natural human breath and **0% flat robotic delivery**.
+10. **Anti-Flat Vocal Acting QC Gate & Concrete Emotion Prosody Table:** Never rely on a vague 1-word tag like `(marah)`. Pair explicit `[ACTING: ...]` direction + `CAPS`/`!`/`...`/`—` emphasis with concrete TTS prosody & FFmpeg acoustic shaping so **even standard TTS sounds boldly emotional**:
+    - **Angry / Firm / Anime Shout:** `rate +10% to +15%`, `pitch +3 to +5Hz`, punchy stress on key words + warm vocal compression & subtle room reflection.
+    - **Sad / Defeated / Tired:** `rate -10% to -15%`, `pitch -2 to -4Hz`, longer breath pauses (`0.5–0.8s`).
+    - **Shocked / Panicked:** `rate +15% to +20%`, `pitch +5 to +7Hz`, preceded by a sharp inhale/gasp.
+    - **Whisper / Tense / Horror:** `rate -8%`, `pitch -2Hz`, boost close-mic presence (`3–6 kHz`).
+    - **Anime Inner Monologue:** Subtle airy reverb separating internal thoughts from spoken dialogue.
+    - **Stage-1 QC Hard Rule:** If any climax line (anger/shock/grief) still sounds flat or polite, **reject & regenerate that line at +1 intensity level** before video assembly.
 
 ---
 

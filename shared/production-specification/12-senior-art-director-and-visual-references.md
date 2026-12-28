@@ -38,10 +38,14 @@ Actively eliminate every hallmark of cheap, generic "AI-looking" imagery:
 
 ---
 
-## 3. Pro Character Designer: Shape Language & Color Harmony
+## 3. Pro Character Designer: Silhouette, Proportions & Appeal
 
-1. **Contrasting Shape Language (Anti Same-Face):** Design every recurring character in the same project with distinct silhouettes, head shapes, eye/nose proportions, heights, and builds (e.g., warm rounded shapes vs. sharp angular lines vs. tall slender vs. compact energetic) so characters are recognizable even as black silhouettes.
-2. **60-30-10 Color Harmony Rule:** Balance every scene with 60% dominant environment tone, 30% supporting midtones, and 10% character/prop accent colors so characters pop naturally without garish clash.
+1. **Shape Psychology (Circle / Square / Triangle):** Anchor every character's head & build to clear shape language — **Circle/Round** (warm, friendly, innocent), **Square/Blocky** (strong, dependable, stubborn), **Triangle/Angular** (sharp, cunning, intense, heroic).
+2. **Big-Medium-Small (`B-M-S`) Proportion Hierarchy:** Break hair clumps, outfit layers, folds, and accessories into distinct Big, Medium, and Small shapes (never uniform equally-sized shapes) so designs feel handcrafted and iconic.
+3. **Cast Height, Head-Ratio & Silhouette Contrast (Anti Same-Face):** Contrast recurring cast members' heights, builds, and head-to-body ratios (`2.5–3 heads` cute/kids, `5–6 heads` stylized/anime, `7–7.5 heads` realistic/seinen) so every character is unmistakable even as a solid black silhouette on a 5.5" phone screen.
+4. **3-Color Wardrobe Cap + 1 Signature Readability Hook:** Limit each character's outfit to **3 harmonious colors** (`60%` base, `30%` secondary, `10%` accent) + **1 unmistakable signature hook** (e.g., teal scarf, round glasses, hair ribbon, cropped jacket) that stays 100% locked across cuts.
+5. **Expressive Eye-Bridge & Zero Visual Tangents:** Keep forehead, brows, and eye-whites uncluttered for instant micro-expression readability; ensure heads/hands never awkwardly kiss horizon lines, doorframes, or prop edges (*Zero Tangents*).
+6. **60-30-10 Scene Color Harmony:** Balance every frame with 60% calmer environment tone, 30% midground support, and 10% character/prop accent so lead characters pop effortlessly.
 
 ---
 

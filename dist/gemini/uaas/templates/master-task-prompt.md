@@ -21,7 +21,7 @@ TIER 1 — HARD BLOCKERS (AUTO-REJECT & FIX IF VIOLATED)
    - Target: [exact duration] | Hard Floor: [>= 90%] | Cap: [<= 15m/render; Multi-Reel for > 15m].
    - NEVER shorten long requests. Pace: Kids ~100–115 wpm, Social ~130–145 wpm, Adults ~125–135 wpm + 0.3–0.8s reaction holds.
 3. AUDIO-FIRST CLOCK (<= 50ms) & ZERO GENDER-SWAP:
-   - Render ALL voice lines FIRST; measure ms duration per line to drive scene timings, RMS lip-sync (`~33ms`, mouth 100% closed on silence), and subtitles (`<= 50ms` max drift).
+   - Render ALL voice lines FIRST with **bold directorial acting cues** (`[ACTING: ...]` + `CAPS`/`!`/`...`/`—` emphasis + emotion prosody: Angry `+12% rate/+4Hz`, Sad `-12% rate/-3Hz`, Shock `+18% rate/+6Hz`, Whisper `-8% rate` + close-mic presence; re-generate any flat climax line!). Measure ms duration per line to drive scene timings, **Anime Cel Locked-Head Face Rig** (locked head + swappable eye/brow + **4-Viseme** mouths `Closed/Wide/Round/Smile` with `1–2f` audio lead, 100% closed on silence, per-line emotion switching), and subtitles (`<= 50ms` max drift).
    - Male characters = Male voices ONLY; Female characters = Female voices ONLY; lock ONE Voice ID per character (zero swaps, zero mispronunciation, zero flat TTS).
 4. NATURAL LANGUAGE (ZERO KATA BAKU):
    - Audio & Subtitles: [language + locked register: Gaul `gue–lu` / Santai `aku–kamu` / Semi-Formal / Bilingual].
@@ -32,7 +32,7 @@ TIER 1 — HARD BLOCKERS (AUTO-REJECT & FIX IF VIOLATED)
    - MICRO-DETAIL LOCK: Hair, outfit (colors/layers/sleeves/shoes), accessories (glasses/watch/hat/bag/jewelry/hijab), and signage/rambu MUST stay 100% consistent across cuts.
    - Start EVERY Nano Banana prompt with `[Shot Size + Angle + Lens (24/50/85mm) + 180° Facing Axis]`; reject & regenerate wrong-angle or inconsistent renders.
    - ZERO PHANTOM PROPS: Everything mentioned in dialogue (`[MUST-SHOW ON SCREEN]`) MUST visibly appear in frame or ECU cutaway.
-   - NO static holds > 4.5s: animate with 2.5D parallax, ease-in-out camera, blinks (2.2–5.5s), breathing/posture shifts, and 2–3 beat living gestures.
+   - PRO ANIMATOR & CHARACTER DESIGN CRAFT: Design every character with **Shape Psychology** (Circle/Square/Triangle), **Big-Medium-Small** proportions, **3-color wardrobe cap + 1 signature silhouette hook**, and **contrasting cast heights** (zero same-face, zero visual tangents). Animate every pose with **Line of Action (C/S-Curve)**, **Anti-Twinning asymmetry**, **Anticipation → Action → Overshoot & Settle**, **Moving Holds (`1–2%` micro-drift)**, **Eye-Lead (`2–4f`)**, and **Blink-on-Turn** (insert 2–3f blink across sprite swaps) — NO static holds > 4.5s!
 6. ZERO MANUAL STEPS, ZERO CODE LEAKS & ZERO PROHIBITED CONTENT:
    - 100% auto inside Gemini Tab Task (no external apps, manual steps, or raw code/folders).
    - Video Mode: [Default Free/Plus: 0 Veo — 100% Nano Banana 2.5D | Pro/Ultra ONLY if chosen: MAX 1–2 Veo clips anchored to Nano Banana First-Frame (`MAX_VEO_RETRIES=0`), sliced + fast `setpts` slow-mo (NO `minterpolate`), Veo audio muted, auto-fallback to 2.5D].
@@ -44,9 +44,9 @@ TIER 1 — HARD BLOCKERS (AUTO-REJECT & FIX IF VIOLATED)
 TIER 2 — FAST CRASH-FREE PIPELINE & CORE CRAFT
 ====================================================================
 - Cloud VM Sync & Memory Guard: Keep generated assets `<= 12` files/run (3–5 `2x3` sprite sheets + 2–4 consolidated audio tracks/in-VM TTS to prevent `File sync error`). Run 1s pre-flight probe (`ffmpeg`, `cv2`→`PIL+numpy` fallback, auto-detect system font `DejaVuSans`/`LiberationSans`/`NotoSans`). Render sequentially or max 2 workers + `gc.collect()`; pipe frames directly to FFmpeg `stdin` (NO frame PNG dumps) + auto-clean temp chunks.
-- Single-Pass FFmpeg Mastering & Post-Grade: Pre-bake lighting/bokeh/halation ONCE on assets. Apply global LUT/grade (`eq`/`colorbalance`), moving grain (`noise=alls=4:allf=t`), and vignette (`vignette=PI/6`) inside ONE encode pass: `H.264 High Profile, yuv420p, 30fps, -threads 0 -preset fast -crf 18, +faststart` (+ `-tune animation` for 2D/anime/3D cartoon, Rec.709 tags). *(If 3D Ultra-Realistic: natural pores, catchlights, feathered mouth-blend/jaw-warp.)*
+- Single-Pass FFmpeg Mastering & Physical-Material Realism: Enforce **authentic material micro-texture** (clay fingerprints / paper grain / woven cloth / analog cel ink), **physical light + ambient occlusion**, **style-matched lens optics**, and **zero plastic AI-slop** across ALL 115 visual styles. Pre-bake lighting/bokeh/halation ONCE on assets; apply global LUT/grade (`eq`/`colorbalance`), moving grain (`noise=alls=4:allf=t`), and vignette (`vignette=PI/6`) inside ONE encode pass: `H.264 High Profile, yuv420p, 30fps, -threads 0 -preset fast -crf 18, +faststart` (+ `-tune animation` for 2D/anime/3D cartoon, Rec.709 tags). *(If 3D Ultra-Realistic: natural pores, catchlights, feathered mouth-blend/jaw-warp.)*
 - Single-Pass FFmpeg 4-Layer Audio (`-14 LUFS`, `-1.0 dBTP`): Normalize all inputs to `48000 Hz Stereo` before `amix`/`concat`. Run 1 native `filter_complex` (`sidechaincompress` BGM ducking `-16..-20 dB` + `equalizer` + `alimiter=limit=0.89` + `loudnorm=I=-14:TP=-1.0:LRA=11` + 5ms `afade`) combining Voice + BGM + Room Ambience (`-26..-32 dB`) + Spatial SFX (`-6..-3 dB`).
-- Safe Subtitles: Burn from UTF-8 `.ass`/`.srt` (`subtitles=...`) or Pillow (NO raw `drawtext` with quotes/colons). [Style: Viral Karaoke / Cinema Clean / Comic / Edu], `14–17 chars/s`, max `42` (`16:9`) / `28` (`9:16`) chars/line, inside safe zones, `<= 3 flashes/s`.
+- Safe Cinematic Subtitles (6 Presets): Burn from UTF-8 `.ass`/`.srt` (`subtitles=...`) or Pillow (NO raw `drawtext` with quotes/colons, NO plain default text boxes). Preset: [Viral Pop Karaoke `#FFD60A` pop / Netflix Clean `#F4F4F4` / Anime TV Broadcast / Speaker-Color Coded / Rounded Pill Card / Edu Lower-Third], `14–17 chars/s`, max `42` (`16:9`) / `28` (`9:16`) chars/line, **balanced Smart Line-Break (zero orphan words)**, auto-contrast scrim on bright frames, inside safe zones, `<= 3 flashes/s`.
 
 ====================================================================
 TIER 3 — ACTIVE GENRE MODULE (ONLY WHAT APPLIES)
@@ -71,7 +71,7 @@ SCENE-BY-SCENE SCREENPLAY (TOTAL: [Target Duration])
 - `[IMAGE ANGLE]`: [Shot size, angle, lens, facing axis, lighting, `ref_char_*`/`ref_loc_*`]
 - `[CAMERA PLAY]`: [Ease-in-out move, parallax, living-still motion, text <= 5 words]
 - `[AUDIO BED]`: `[BGM: ...]` | `[AMB: ...]`
-- **SPEAKER** `(emotion)`: "[Actual natural line — ZERO kata baku]" `(0.4s beat)` `[SFX: ...]`
+- **SPEAKER** `[ACTING: bold emotion, tempo, breath, stressed word]`: "[Actual natural line with CAPS/!/... emphasis — ZERO kata baku]" `(0.4s beat)` `[SFX: ...]`
 
 [...Continue through Escalation, Midpoint, Climax & Ending...]
 

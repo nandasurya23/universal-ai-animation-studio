@@ -173,6 +173,8 @@ Execute every major special move or ultimate attack in 4 unmistakable beats:
 # 15 Dedicated Anime Sub-Styles Library (UAAS v10.0 — On-Demand Specification)
 
 > **Purpose:** Expand the 100 Visual Styles catalog (`42`) with **15 hyper-specific, production-locked Anime sub-styles** so creators can dial in the exact Japanese or Nusantara anime look they envision — with unified linework, shading, color palette, and lighting rules.
+>
+> **Anime Realism & Craft Lock:** Every anime sub-style MUST maintain consistent hand-inked line weight, authentic painted background-to-character light wrap (*Satsuei* compositing), grounded contact shadows, natural cloth/hair flow, and zero generic plastic 3D-gloss or mismatched AI-slop textures.
 
 ---
 

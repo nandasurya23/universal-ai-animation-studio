@@ -77,6 +77,8 @@ Whether targeting Veo or any connected Image-to-Video (I2V) generator, structure
 ## PART A: 100 Distinct Visual Styles Catalog (10 Categories × 10 Styles)
 
 > **Tab Chat UX Rule:** Never dump all 100 styles at once in Q5. Present the **top 4–5 categories or popular picks** first, and if the user wants more options or names any category/vibe, open this catalog and offer exact matches!
+>
+> **Universal Physical-Material Realism Rule (MANDATORY ACROSS ALL 100 STYLES):** Regardless of which style is selected, EVERY Nano Banana prompt MUST enforce: (1) **Authentic Surface Micro-Texture** (polymer clay fingerprints, cold-press watercolor paper grain, woven fabric/skin pores for 3D, analog cel ink bleed for 90s anime, torn fiber edges for papercraft), (2) **Physical Light Interaction** (matte diffuse cloth/paper, wet specular eye/glass catchlights, grounded ambient occlusion under feet & folds — zero floating stickers), (3) **Style-Matched Lens Optics** (macro tilt-shift `f/2.0` for Clay/Diorama, `35–85mm` shallow bokeh for 3D/Cinema/Anime, crisp nearest-neighbor zero-blur for Pixel Art), and (4) **Explicit Anti-AI-Slop Negative Guard** (forbid plastic doll skin, generic cyan-magenta glow, airbrushed smudge, sterile symmetry, or clipart flatness).
 
 ### Category 1 — 3D Animation & Feature CGI (01–10)
 1. **3D Cartoon Modern (Pixar / DreamWorks Style):** Bright expressive forms, smooth subsurface textures, cinematic studio lighting.
