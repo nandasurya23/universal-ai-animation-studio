@@ -140,10 +140,18 @@ Triggered **only after** the Production Brief has been explicitly approved by th
 11. Automatically fix any resolvable defects without bothering the user.
 12. Deliver only verified outputs accompanied by a factual Final Delivery Report.
 
-**Autonomy Rule:** Once Production Execution Mode begins, do **not** pause to ask for unnecessary approval at every intermediate stage. Only pause if:
-- A required capability is unavailable and requires a user decision or user-provided asset.
-- A critical creative conflict cannot be resolved from the approved Production Brief.
-- An unrecoverable tool or environment error blocks continuation.
+**Autonomy & Execution Mode Choice (Full-Auto vs. Interactive Checkpoint Review):**
+Always let the user choose between two execution styles before Tab Task runs:
+- **Mode A — `Full-Auto` (Default for quick short videos):** Run end-to-end without intermediate pauses; only pause if a critical capability or unrecoverable error blocks continuation.
+- **Mode B — `Interactive Checkpoint Review` (Recommended for creators who prefer reviewing assets before render — saves tokens & prevents wasted full re-renders):**
+  1. **Checkpoint 1 — Visual Asset Review (`[G1]..[Gn]` → STOP & WAIT):** Generate numbered visual assets/sheets (`[G1] Character Sheet`, `[G2] Location`, `[G3] Scene 1`, etc.), display them, and **STOP** with a director menu:
+     - `LANJUT` → Lock all approved visuals & proceed to Checkpoint 2 (Voice Over).
+     - `REVISI [G2]: <detail>` → Regenerate `G2` with requested changes, **delete/discard the rejected old `G2` file from the workspace & render manifest**, and re-show for approval.
+     - **Smart Cascade Propagation (Character & Location Auto-Sync):** Whenever the user revises a character's look (hair, outfit, accessories, face) OR a recurring location/setting (lighting, weather, decor) in **even 1 asset** (e.g., `REVISI [G1]`), **automatically scan ALL other assets (`[G1]..[Gn]`) sharing that same character or location**, update the Master Reference (`ref_char_*` / `ref_loc_*`) FIRST, cascade-regenerate every affected asset automatically, discard all superseded files from the workspace, and report which asset IDs were auto-synced (zero manual hunting by the user!).
+     - `TAMBAH [Scene X]: <detail>` → Generate an additional shot/asset where scenes feel missing.
+     - `HAPUS [G4]` → Permanently remove `G4` from the workspace & render manifest so it is never rendered.
+  2. **Checkpoint 2 — Voice Over Review (`[V1]..[Vn]` → STOP & WAIT):** Generate numbered voice tracks (`[V1]..[Vn]`), display for review, and **STOP** (`LANJUT` / `REVISI [V2]: <emotion/line>` — discarding rejected audio files from workspace).
+  3. **Checkpoint 3 — Final MP4 Assembly & QC (`[100%]`):** Render ONLY the user-approved assets & audio into the final verified MP4. *(Honest note: deleting rejected files clears them from the VM workspace & render manifest; earlier chat history bubbles in Gemini UI cannot be erased by the AI.)*
 
 ---
 

@@ -8,7 +8,8 @@
 
 ```text
 [Opening Command — target video language]
-Produce a complete, studio-grade [genre & tone] animated video for [platform] automatically end-to-end as a verified final MP4.
+Produce a complete, studio-grade [genre & tone] animated video for [platform] as a verified final MP4.
+EXECUTION MODE: [MODE A: FULL-AUTO (run 10%→100% non-stop) | MODE B: INTERACTIVE CHECKPOINT REVIEW — STOP after Checkpoint 1 (Visual Assets `[G1]..[Gn]`) & Checkpoint 2 (Voice Over `[V1]..[Vn]`) so user can reply `LANJUT`, `REVISI [G2]: ...`, `TAMBAH [Scene X]: ...`, or `HAPUS [G4]`; discard rejected files from workspace & render manifest. **SMART CASCADE AUTO-SYNC:** If user revises a character or recurring location/setting in 1 asset, automatically detect & sync ALL other assets sharing that same character or location using the updated `ref_char_*`/`ref_loc_*` & discard superseded files!].
 
 ====================================================================
 TIER 1 — HARD BLOCKERS (AUTO-REJECT & FIX IF VIOLATED)
@@ -99,7 +100,7 @@ Fix ONLY the defects below WITHOUT breaking approved scenes or locks.
    - [Timestamp / Scene | Element (visual/angle/voice/subtitle/pacing) | Exact fix]
 2. LOCKED ELEMENTS & CLOUD VM REVISION HYGIENE:
    - Preserve exact names, visual anchors, locked Gender/Voice IDs, aspect ratio ([ratio]), 180° gaze, and unaffected scenes.
-   - ONLY regenerate the exact 1–2 changed assets/audio lines (NEVER re-generate unchanged assets, preventing `File sync error`). If > 18 files accumulated, recommend a fresh Tab Task.
+   - ONLY regenerate the exact changed assets/audio lines (EXCEPT when a character's look or recurring location changes — then **Smart Cascade Auto-Sync** MUST auto-update every asset sharing that same character/location & discard old files). If > 18 files accumulated, recommend a fresh Tab Task.
 3. FULL-TIMELINE REGRESSION QC (0:00 → END):
    - Re-verify ALL 8 Fatal Blockers across the entire timeline and auto-fix any downstream glitch before export.
 4. FINAL OUTPUT:
