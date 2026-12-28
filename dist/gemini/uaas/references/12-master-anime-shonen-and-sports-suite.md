@@ -1,8 +1,8 @@
-# UAAS Bundle 09 — Master Anime, Shonen Battle, Sports Anime, Sakuga, 15 Sub-Styles, Seiyuu & Originality Guard
+# UAAS Bundle 12 — Master Anime, Shonen Battle, Sports Anime, Sakuga, 15 Sub-Styles, Seiyuu & Originality Guard
 
 
 
-> **Bundled Gemini Edition Reference** — Generated cleanly from `shared/production-specification/` so `dist/gemini/uaas.zip` stays compact and well under Gemini Apps' skill file-count limit with ZERO feature loss.
+> **Balanced Gemini Edition Bundle** — Compiled from `shared/production-specification/` (`<= 35 KB` per file for fast, token-efficient on-demand loading).
 
 
 

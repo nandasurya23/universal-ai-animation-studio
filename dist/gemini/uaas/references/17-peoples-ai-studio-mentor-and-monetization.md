@@ -1,8 +1,8 @@
-# UAAS Bundle 12 — Calm Guided Mode, AI Mentor, Revision Coach, Ethical Monetization, UMKM, Batch Kit & Creator Taste Memory
+# UAAS Bundle 17 — Calm Guided Mode, AI Mentor, Revision Coach, Ethical Monetization, UMKM, Batch Kit & Creator Taste Memory
 
 
 
-> **Bundled Gemini Edition Reference** — Generated cleanly from `shared/production-specification/` so `dist/gemini/uaas.zip` stays compact and well under Gemini Apps' skill file-count limit with ZERO feature loss.
+> **Balanced Gemini Edition Bundle** — Compiled from `shared/production-specification/` (`<= 35 KB` per file for fast, token-efficient on-demand loading).
 
 
 

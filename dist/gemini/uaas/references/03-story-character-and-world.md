@@ -1,8 +1,8 @@
-# UAAS Bundle 02 — Screenwriting, Character Consistency, World-Building, Localization & Franchise Bible
+# UAAS Bundle 03 — Screenwriting, Character Consistency, World-Building, Localization & Franchise Bible
 
 
 
-> **Bundled Gemini Edition Reference** — Generated cleanly from `shared/production-specification/` so `dist/gemini/uaas.zip` stays compact and well under Gemini Apps' skill file-count limit with ZERO feature loss.
+> **Balanced Gemini Edition Bundle** — Compiled from `shared/production-specification/` (`<= 35 KB` per file for fast, token-efficient on-demand loading).
 
 
 
@@ -53,12 +53,18 @@ Every recurring environment must define and preserve:
 
 ---
 
-## 4. Cross-Stage Continuity Enforcement
+## 4. Cross-Stage Continuity Enforcement & Micro-Detail Asset Lock
 
-- **Asset Production (Stage 6):** Every character/environment prompt must copy the canonical visual anchor block verbatim from the Character Bible and World Bible.
+- **Master Reference Image Conditioning FIRST (Stage 6 / Tab Task `[25%]`):** Never rely on text prompts alone across scenes. Generate **1 Master Character Reference Sheet** (`ref_char_<name>.png`) per main character and **1 Master Location Plate** (`ref_loc_<place>.png`) per recurring set FIRST, then pass them as **visual reference conditioning (Image-to-Image)** for EVERY subsequent shot/pose.
+- **Strict Background & Prop Reuse (Zero Redraw):** When multiple scenes share a location (e.g., Scenes 1, 3, and 5), **REUSE** the locked `ref_loc_*.png` plate and hero props (adjusting only crop, angle, depth blur, or lighting grade) — NEVER redraw the same room from scratch across cuts.
+- **Micro-Detail Continuity Lock (Hair, Outfit, Accessories & Signage/Rambu):**
+  - **Hair:** Exact style, length, bangs/parting, color, and hair ties stay locked across every shot unless an explicit story beat alters them (e.g., rain/wind).
+  - **Outfit:** Exact colors, collar, patterns, sleeve length, buttons, jacket/hoodie layers, and shoes stay 100% identical within the same story day/scene.
+  - **Accessories:** Glasses, watches, earrings, hats, bags, necklaces, badges, and hijabs MUST NEVER randomly disappear, morph, or switch hands/sides between cuts.
+  - **Signage, Rambu & Micro-Props:** Street signs (*rambu*), shop boards, jersey numbers, wall clocks, mugs, and tabletop item positions MUST stay consistent in color, wording, and placement (use clean vector/FFmpeg overlays for critical text/signs if AI text drifts).
 - **Animation Production (Stage 8):** Motion style and silhouette must match the Character Bible's movement profile.
 - **Audio Production (Stage 9):** Voice casting/TTS profile must stay locked per character across all scenes.
-- **Quality Control (Stage 11):** Reject and flag any shot exhibiting character drift, wardrobe inconsistency, lighting mismatch, or spatial continuity breaks.
+- **Quality Control (Stage 11):** Reject and regenerate any shot exhibiting character drift, hair/outfit/accessory/signage inconsistency, lighting mismatch, or spatial continuity breaks.
 
 
 ---
@@ -318,6 +324,7 @@ Never write flat, aimless, or summary-style scripts. Automatically choose the pr
 
 Write every scene in clean, film-proper screenplay format inside the Master Execution Prompt:
 - **Slugline + Timecode:** `SCENE 01 — INT. LOCATION — TIME OF DAY (0:00–0:25 | Beat: Hook)`
+- **Mandatory `[MUST-SHOW ON SCREEN]` Sync Line (ZERO Phantom Props / Zero Ghost Actions):** List EVERY physical object, prop, weather state, signage/rambu, outfit detail, or action explicitly mentioned in that scene's dialogue/narration. **Strict 1-to-1 Rule ("See What You Say"):** Characters may NEVER point to, describe, or react to an object/event that is NOT visibly rendered in that scene (or shown via a dedicated ECU insert cutaway). If an object cannot be shown clearly on screen, **rewrite the dialogue** before audio generation so speech and visuals match 100%.
 - **Visual Action Lines (Present Tense, Filmable):** Crisp visual descriptions of staging, gestures, and micro-acting.
 - **Dialogue + Acting Parentheticals + Breath/Pause Beats:**
   - `CHARACTER NAME (action / emotional parenthetical): "Natural spoken line..." (0.4s beat / sigh)`

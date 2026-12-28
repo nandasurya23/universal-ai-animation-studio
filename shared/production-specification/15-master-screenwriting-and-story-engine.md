@@ -33,6 +33,7 @@ Never write flat, aimless, or summary-style scripts. Automatically choose the pr
 
 Write every scene in clean, film-proper screenplay format inside the Master Execution Prompt:
 - **Slugline + Timecode:** `SCENE 01 — INT. LOCATION — TIME OF DAY (0:00–0:25 | Beat: Hook)`
+- **Mandatory `[MUST-SHOW ON SCREEN]` Sync Line (ZERO Phantom Props / Zero Ghost Actions):** List EVERY physical object, prop, weather state, signage/rambu, outfit detail, or action explicitly mentioned in that scene's dialogue/narration. **Strict 1-to-1 Rule ("See What You Say"):** Characters may NEVER point to, describe, or react to an object/event that is NOT visibly rendered in that scene (or shown via a dedicated ECU insert cutaway). If an object cannot be shown clearly on screen, **rewrite the dialogue** before audio generation so speech and visuals match 100%.
 - **Visual Action Lines (Present Tense, Filmable):** Crisp visual descriptions of staging, gestures, and micro-acting.
 - **Dialogue + Acting Parentheticals + Breath/Pause Beats:**
   - `CHARACTER NAME (action / emotional parenthetical): "Natural spoken line..." (0.4s beat / sigh)`

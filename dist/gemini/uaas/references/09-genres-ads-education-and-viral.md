@@ -1,8 +1,8 @@
-# UAAS Bundle 06 — Commercial Ads, Education, Short/Long-Form Formats, Genre Playbooks, Viral Retention, Twists & Action
+# UAAS Bundle 09 — Commercial Ads, Education, Short/Long-Form Formats, Genre Playbooks, Viral, Twists & Action
 
 
 
-> **Bundled Gemini Edition Reference** — Generated cleanly from `shared/production-specification/` so `dist/gemini/uaas.zip` stays compact and well under Gemini Apps' skill file-count limit with ZERO feature loss.
+> **Balanced Gemini Edition Bundle** — Compiled from `shared/production-specification/` (`<= 35 KB` per file for fast, token-efficient on-demand loading).
 
 
 

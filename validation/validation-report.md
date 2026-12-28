@@ -1,8 +1,8 @@
 # UAAS Validation Report
 
-- **Generated:** 2026-12-27 11:30:35 UTC
+- **Generated:** 2026-12-28 03:07:00 UTC
 - **Overall Status:** `PASS`
-- **Total Checks:** 156 (`156` passed, `0` failed)
+- **Total Checks:** 158 (`158` passed, `0` failed)
 
 ---
 
@@ -43,8 +43,10 @@
 | Skill Shared Refs (publishing-studio) | `PASS` | Verified 8 shared refs |
 | Gemini Edition Root SKILL.md | `PASS` | dist/gemini/uaas/SKILL.md |
 | Gemini Frontmatter | `PASS` | name='uaas', description_len=486 (<= 550 chars safe for Gemini Apps) |
-| Gemini SKILL.md Links | `PASS` | All 20 relative links resolve |
-| Gemini v12.0 Compact 12-Bundle Studio (All 90 Gemini Specs + Capability Guide) | `PASS` | Verified compact Gemini Edition with 12 thematic reference bundles + master-task-prompt.md |
+| Gemini SKILL.md Links | `PASS` | All 25 relative links resolve |
+| Gemini Balanced 17-Bundle Studio (All 90 Gemini Specs + Capability Guide) | `PASS` | Verified balanced Gemini Edition with 17 thematic bundles + lean Core Kernel master-task-prompt.md |
+| Gemini Bundle Size Budget (<= 36 KB/bundle) | `PASS` | All 17 bundles <= 36 KB (largest: 35.5 KB — safe for Gemini Free 32K context) |
+| Master Task Prompt Size Budget (<= 14 KB) | `PASS` | master-task-prompt.md is 13.7 KB (~3514 tokens — lean Core Kernel) |
 | Gemini Script-Free Check | `PASS` | Zero scripts or executable files found in dist/gemini/uaas/ |
 | Spec Parity (01-modes-and-workflow.md) | `PASS` | Verbatim inside Gemini thematic reference bundles |
 | Spec Parity (02-aspect-ratio-rules.md) | `PASS` | Verbatim inside Gemini thematic reference bundles |
@@ -148,8 +150,8 @@
 | Template Parity (quality-control-report.md) | `PASS` | Exists in shared/ and excluded from compact Gemini bundle |
 | Template Parity (final-delivery-report.md) | `PASS` | Exists in shared/ and excluded from compact Gemini bundle |
 | Template Parity (master-task-prompt.md) | `PASS` | Identical between shared/ and Gemini Edition |
-| Gemini Zip Parity (dist/gemini/uaas.zip) | `PASS` | All 15 files in dist/gemini/uaas.zip match dist/gemini/uaas/ byte-for-byte |
-| Gemini Zip File-Count Ceiling (<= 25 files) | `PASS` | dist/gemini/uaas.zip contains 15 files (safe for Gemini Apps upload) |
+| Gemini Zip Parity (dist/gemini/uaas.zip) | `PASS` | All 20 files in dist/gemini/uaas.zip match dist/gemini/uaas/ byte-for-byte |
+| Gemini Zip File-Count Ceiling (<= 25 files) | `PASS` | dist/gemini/uaas.zip contains 20 files (safe for Gemini Apps upload) |
 | Production Brief Fields (26) | `PASS` | All 26 required fields present |
 | Character Bible Fields (10) | `PASS` | All 10 continuity fields present |
 | Quality Control 4 Pillars | `PASS` | Story, Visual, Audio, Technical sections verified |

@@ -1,8 +1,8 @@
-# UAAS Bundle 05 — Natural Voice Acting, Dolby 4-Layer Audio, Global Dubbing, Musicality & Accessibility
+# UAAS Bundle 08 — Natural Voice Acting, Dolby 4-Layer Audio, Global Dubbing, Musicality & Accessibility
 
 
 
-> **Bundled Gemini Edition Reference** — Generated cleanly from `shared/production-specification/` so `dist/gemini/uaas.zip` stays compact and well under Gemini Apps' skill file-count limit with ZERO feature loss.
+> **Balanced Gemini Edition Bundle** — Compiled from `shared/production-specification/` (`<= 35 KB` per file for fast, token-efficient on-demand loading).
 
 
 

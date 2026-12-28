@@ -368,24 +368,54 @@ def main() -> int:
             and "Master Anime, Shonen & Sports Studio Suite" in g_content
             and "Master Cinema, Feature Film, Mini-Series & Showrunner Suite" in g_content
             and "NEVER" in g_content
-            and (gemini_dir / "references" / "01-core-workflow-and-guardrails.md").exists()
-            and (gemini_dir / "references" / "02-story-character-and-world.md").exists()
-            and (gemini_dir / "references" / "03-art-lighting-vfx-and-living-animation.md").exists()
-            and (gemini_dir / "references" / "04-cinema-camera-color-editing-and-qc.md").exists()
-            and (gemini_dir / "references" / "05-audio-voice-music-and-dubbing.md").exists()
-            and (gemini_dir / "references" / "06-genres-ads-education-and-viral.md").exists()
-            and (gemini_dir / "references" / "07-100-styles-progress-and-hybrid-veo.md").exists()
-            and (gemini_dir / "references" / "08-infinite-imagination-and-fantasy-suite.md").exists()
-            and (gemini_dir / "references" / "09-master-anime-shonen-and-sports-suite.md").exists()
-            and (gemini_dir / "references" / "10-cinema-film-miniseries-and-thriller-suite.md").exists()
-            and (gemini_dir / "references" / "11-professional-craft-knowledge-base.md").exists()
-            and (gemini_dir / "references" / "12-peoples-ai-studio-mentor-and-monetization.md").exists()
+            and (gemini_dir / "references" / "01-core-workflow-and-capabilities.md").exists()
+            and (gemini_dir / "references" / "02-guardrails-qc-and-token-efficiency.md").exists()
+            and (gemini_dir / "references" / "03-story-character-and-world.md").exists()
+            and (gemini_dir / "references" / "04-art-lighting-and-directing-craft.md").exists()
+            and (gemini_dir / "references" / "05-living-animation-rigging-acting-vfx.md").exists()
+            and (gemini_dir / "references" / "06-camera-color-editing-and-shot-coverage.md").exists()
+            and (gemini_dir / "references" / "07-directorial-ai-and-adaptive-workflow.md").exists()
+            and (gemini_dir / "references" / "08-audio-voice-music-and-dubbing.md").exists()
+            and (gemini_dir / "references" / "09-genres-ads-education-and-viral.md").exists()
+            and (gemini_dir / "references" / "10-100-styles-progress-and-hybrid-veo.md").exists()
+            and (gemini_dir / "references" / "11-infinite-imagination-and-fantasy-suite.md").exists()
+            and (gemini_dir / "references" / "12-master-anime-shonen-and-sports-suite.md").exists()
+            and (gemini_dir / "references" / "13-cinema-film-miniseries-and-thriller-suite.md").exists()
+            and (gemini_dir / "references" / "14-kb-camera-lighting-and-color.md").exists()
+            and (gemini_dir / "references" / "15-kb-anime-cgi-visdev-and-ai-video.md").exists()
+            and (gemini_dir / "references" / "16-kb-audio-editing-vfx-and-delivery.md").exists()
+            and (gemini_dir / "references" / "17-peoples-ai-studio-mentor-and-monetization.md").exists()
             and (gemini_dir / "templates" / "master-task-prompt.md").exists()
         )
         record(
-            "Gemini v12.0 Compact 12-Bundle Studio (All 90 Gemini Specs + Capability Guide)",
+            "Gemini Balanced 17-Bundle Studio (All 90 Gemini Specs + Capability Guide)",
             honesty_ok,
-            "Verified compact Gemini Edition with 12 thematic reference bundles + master-task-prompt.md",
+            "Verified balanced Gemini Edition with 17 thematic bundles + lean Core Kernel master-task-prompt.md",
+        )
+
+        # Size & Token-Efficiency Budget Guards (prevent future bloat / instruction dilution)
+        oversized_bundles = [
+            f"{p.name} ({p.stat().st_size / 1024:.1f} KB)"
+            for p in sorted((gemini_dir / "references").glob("*.md"))
+            if p.stat().st_size > 36 * 1024
+        ]
+        max_bundle_kb = max(
+            (p.stat().st_size / 1024 for p in (gemini_dir / "references").glob("*.md")),
+            default=0.0,
+        )
+        record(
+            "Gemini Bundle Size Budget (<= 36 KB/bundle)",
+            not oversized_bundles,
+            f"All 17 bundles <= 36 KB (largest: {max_bundle_kb:.1f} KB — safe for Gemini Free 32K context)"
+            if not oversized_bundles
+            else f"Oversized bundles: {', '.join(oversized_bundles)}",
+        )
+
+        mtp_size = (gemini_dir / "templates" / "master-task-prompt.md").stat().st_size
+        record(
+            "Master Task Prompt Size Budget (<= 14 KB)",
+            mtp_size <= 14 * 1024,
+            f"master-task-prompt.md is {mtp_size / 1024:.1f} KB (~{mtp_size // 4} tokens — lean Core Kernel)",
         )
 
     # Check zero executable scripts in Gemini Edition

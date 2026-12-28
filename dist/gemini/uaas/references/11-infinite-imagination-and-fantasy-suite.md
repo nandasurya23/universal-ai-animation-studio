@@ -1,8 +1,8 @@
-# UAAS Bundle 08 — Infinite Imagination, Creatures, Magic, Megastructures, Surrealism, Sci-Fi & Allegory
+# UAAS Bundle 11 — Infinite Imagination, Creatures, Magic, Megastructures, Surrealism, Sci-Fi & Allegory
 
 
 
-> **Bundled Gemini Edition Reference** — Generated cleanly from `shared/production-specification/` so `dist/gemini/uaas.zip` stays compact and well under Gemini Apps' skill file-count limit with ZERO feature loss.
+> **Balanced Gemini Edition Bundle** — Compiled from `shared/production-specification/` (`<= 35 KB` per file for fast, token-efficient on-demand loading).
 
 
 

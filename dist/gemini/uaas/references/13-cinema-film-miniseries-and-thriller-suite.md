@@ -1,8 +1,8 @@
-# UAAS Bundle 10 — Feature Film, Mini-Series, Anthology, Sitcom, Docuseries, Multi-Reel, Scoring & Mature 18+ Thriller
+# UAAS Bundle 13 — Feature Film, Mini-Series, Anthology, Sitcom, Docuseries, Multi-Reel, Scoring & Mature 18+ Thriller
 
 
 
-> **Bundled Gemini Edition Reference** — Generated cleanly from `shared/production-specification/` so `dist/gemini/uaas.zip` stays compact and well under Gemini Apps' skill file-count limit with ZERO feature loss.
+> **Balanced Gemini Edition Bundle** — Compiled from `shared/production-specification/` (`<= 35 KB` per file for fast, token-efficient on-demand loading).
 
 
 

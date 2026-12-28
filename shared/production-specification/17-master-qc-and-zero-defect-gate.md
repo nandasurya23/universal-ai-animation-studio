@@ -48,9 +48,9 @@ Every deliverable must pass **all 8 departments** before export:
 
 ---
 
-## 5. Seven Fatal Auto-Reject Release Blockers (HARD FAIL — v11.5 MANDATORY)
+## 5. Eight Fatal Auto-Reject Release Blockers (HARD FAIL — MANDATORY)
 
-Even if other metrics look fine, **IMMEDIATELY BLOCK EXPORT (`FAIL_NEEDS_FIX`)** and auto-repair if ANY of these 7 fatal defects occur:
+Even if other metrics look fine, **IMMEDIATELY BLOCK EXPORT (`FAIL_NEEDS_FIX`)** and auto-repair if ANY of these 8 fatal defects occur:
 
 1. **Duration Under-Delivery Blocker (`< 90%` of Requested Target):**
    - If the user requested a `20-minute` video (or `10-minute` reel) and the rendered MP4 is only `5 minutes` (`actual_duration < 0.90 × target_duration` or `> 1.05 × target_duration`), **REJECT IMMEDIATELY**. Never deliver a severely shortened video.
@@ -64,8 +64,11 @@ Even if other metrics look fine, **IMMEDIATELY BLOCK EXPORT (`FAIL_NEEDS_FIX`)**
    - Any unintended black/freeze frame, missing asset, placeholder text, or subtitle/graphic overlapping character eyes/mouths → **REJECT & FIX**.
 6. **Audio Loudness & Masking Blocker:**
    - Master loudness outside `-14 LUFS (±2 LU)`, true peak clipping `> -1.0 dBTP`, dead-air glitches, or BGM drowning out dialogue → **REJECT & RE-MIX**.
-7. **Flat Front-Facing / Wrong Nano Banana Camera-Angle Blocker (v11.5):**
+7. **Flat Front-Facing / Wrong Nano Banana Camera-Angle Blocker:**
    - Target `<= 15%` flat front-facing framing per Spec `71`; **HARD FAIL** if `> 20%` of the video consists of flat front-facing mugshots, OR any Nano Banana generated image violates its requested OTS / Side-Profile / Low-Angle / 180-degree gaze direction, OR a single still image is held static `> 4.5s` without angle rotation / insert cutaway → **REJECT & REGENERATE / RE-CUT**.
+8. **Dialogue-to-Visual Sync (`ZERO PHANTOM REFERENCE`) & Micro-Detail Asset Consistency Blocker:**
+   - Audit every scene 1-to-1 BEFORE render: if dialogue/narration mentions ANY prop, action, weather, or detail (`[MUST-SHOW ON SCREEN]`) that is **missing from or contradicted by** the actual rendered image (e.g., character says *"rain"* while scene is sunny, or mentions a prop not in frame) → **REJECT & REGENERATE** the image (or insert an ECU cutaway).
+   - Audit **micro-details across every cut**: hair style/color, outfit layers/colors, accessories (glasses, watch, hat, bag, jewelry, hijab), and background signage/rambu/props MUST match the locked Master Reference Image (`ref_char_*.png` / `ref_loc_*.png`) — **REJECT & REGENERATE** any frame where an accessory vanishes, clothes shift color, or signage/rambu changes!
 
 ---
 
