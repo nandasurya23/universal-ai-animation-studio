@@ -18,8 +18,8 @@ Ask or detect the user's preferred mode in Tab Chat:
 - Design **ONE continuous 8-second camera-move Veo prompt** containing 3 distinct visual beats (e.g., *0.0–2.5s: wide neon rain street → 2.5–5.5s: smooth push-in through glass cafe window → 5.5–8.0s: dramatic close-up of steaming coffee/glowing screen*).
 - Use FFmpeg to **slice that single 8s clip into 3–4 separate B-roll cuts** distributed across Opening Hook, Mid-Video Transition, and Climax/Outro. **1 Veo quota = 3–4 expensive cinema shots.**
 
-## 4. Slow-Motion Optical-Flow Stretch (`0.6x–0.75x`)
-- Stretch atmospheric, scenic, or emotional Veo B-roll clips to **`0.6x–0.75x` slow motion** using smooth frame interpolation (`minterpolate` / optical flow), turning a single **8-second Veo clip into 11–13 seconds** of silky cinematic footage at zero extra quota cost.
+## 4. Fast Slow-Motion Stretch (`0.6x–0.75x`, Anti-Timeout)
+- Stretch atmospheric, scenic, or emotional Veo B-roll clips to **`0.6x–0.75x` slow motion** using fast CPU-safe FFmpeg filters (`setpts=1.35*PTS,framerate=fps=30` or `tblend=all_mode=average` — **AVOID heavy `minterpolate` optical-flow on Cloud VM CPUs**, which can stall 5–10 minutes and trigger timeouts!), turning a single **8-second Veo clip into 11–13 seconds** in 2–3 seconds at zero extra quota cost.
 
 ## 5. Seamless Living Backdrop Loop (`1 Clip = 3–15 Min Living World`)
 - Generate **1 single 8-second Veo clip** of pure environmental motion (rain streaks on window, moving night traffic, drifting clouds, flickering campfire, swaying sunlit leaves).

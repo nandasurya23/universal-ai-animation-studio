@@ -57,20 +57,32 @@ function findBlenderBinary() {
   return null;
 }
 
+// Lightweight in-memory caches for instant repeated MCP lookups (zero disk/subprocess thrash)
+let _specFilesCache = null;
+let _templateFilesCache = null;
+const _specContentCache = new Map();
+let _capabilitiesCache = null;
+let _capabilitiesCacheAt = 0;
+const CAPABILITIES_TTL_MS = 60_000;
+
 export function listSpecFiles() {
+  if (_specFilesCache) return _specFilesCache;
   if (!fs.existsSync(SPECS_DIR)) return [];
-  return fs
+  _specFilesCache = fs
     .readdirSync(SPECS_DIR)
     .filter((f) => f.endsWith(".md"))
     .sort();
+  return _specFilesCache;
 }
 
 export function listTemplateFiles() {
+  if (_templateFilesCache) return _templateFilesCache;
   if (!fs.existsSync(TEMPLATES_DIR)) return [];
-  return fs
+  _templateFilesCache = fs
     .readdirSync(TEMPLATES_DIR)
     .filter((f) => f.endsWith(".md"))
     .sort();
+  return _templateFilesCache;
 }
 
 function formatSrtTime(seconds) {
@@ -475,6 +487,11 @@ export async function handleToolCall(name, args = {}) {
 }
 
 function checkCapabilities() {
+  const now = Date.now();
+  if (_capabilitiesCache && now - _capabilitiesCacheAt < CAPABILITIES_TTL_MS) {
+    return _capabilitiesCache;
+  }
+
   const ffmpegPath = whichBinary("ffmpeg");
   const ffprobePath = whichBinary("ffprobe");
   const pythonPath = whichBinary("python3") || whichBinary("python");
@@ -485,9 +502,9 @@ function checkCapabilities() {
   const hasOpenAiKey = Boolean(process.env.OPENAI_API_KEY);
   const hasElevenLabsKey = Boolean(process.env.ELEVENLABS_API_KEY);
 
-  return {
+  const result = {
     data: {
-      uaas_version: "11.5.0",
+      uaas_version: "12.0.0",
       license: "CC BY-NC-ND 4.0 — Copyright (c) 2026 nandasurya23 (100% Free, Not For Sale)",
       specs_bundled: listSpecFiles().length,
       templates_bundled: listTemplateFiles().length,
@@ -539,6 +556,9 @@ function checkCapabilities() {
       },
     },
   };
+  _capabilitiesCache = result;
+  _capabilitiesCacheAt = now;
+  return result;
 }
 
 function selectEngines(args) {
@@ -757,7 +777,11 @@ function readSpec(args) {
   }
 
   const fullPath = path.join(dir, match);
-  const content = fs.readFileSync(fullPath, "utf8");
+  let content = _specContentCache.get(fullPath);
+  if (content === undefined) {
+    content = fs.readFileSync(fullPath, "utf8");
+    _specContentCache.set(fullPath, content);
+  }
   return {
     data: {
       kind: args.kind,
@@ -777,7 +801,7 @@ function initProject(args) {
   }
 
   const projectMeta = {
-    uaas_version: "11.5.0",
+    uaas_version: "12.0.0",
     title: args.title,
     genre: args.genre || "General",
     aspect_ratio: args.aspect_ratio || "16:9",

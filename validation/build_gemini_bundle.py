@@ -75,11 +75,12 @@ GEMINI_BUNDLES: list[tuple[str, str, list[str]]] = [
     ),
     (
         "05-living-animation-rigging-acting-vfx.md",
-        "UAAS Bundle 05 — Living Animation, 2.5D Rigging Recipes, Multi-Character Blocking, Acting & VFX",
+        "UAAS Bundle 05 — Living Animation, 2.5D Rigging Recipes, Blocking, Acting, VFX & Typography",
         [
             "18-living-animation-and-fluidity-engine.md",
             "20-cinematic-vfx-and-visual-storytelling-pack.md",
             "23-next-gen-video-motion-engine.md",
+            "27-typography-motion-graphics-and-thumbnail-engine.md",
             "31-multi-character-blocking-and-interaction-engine.md",
             "32-character-acting-micro-expression-and-mannerism-engine.md",
             "37-stylized-art-movement-and-mixed-media-engine.md",
@@ -87,12 +88,11 @@ GEMINI_BUNDLES: list[tuple[str, str, list[str]]] = [
     ),
     (
         "06-camera-color-editing-and-shot-coverage.md",
-        "UAAS Bundle 06 — 7-Angle Cinema Coverage, Virtual 3D Camera, Compositing, Colorist, Typography & Editing",
+        "UAAS Bundle 06 — 7-Angle Cinema Coverage, Virtual 3D Camera, Compositing, Colorist & Editing",
         [
             "13-cinema-compositing-and-video-mastering.md",
             "24-virtual-3d-camera-dop-engine.md",
             "26-colorist-and-film-look-grading-engine.md",
-            "27-typography-motion-graphics-and-thumbnail-engine.md",
             "28-senior-film-editor-and-pacing-rhythm-engine.md",
             "71-cinematic-shot-coverage-and-living-still-engine.md",
         ],

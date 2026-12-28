@@ -11,22 +11,30 @@
    - Bake static visual polish (matte tactile textures, background bokeh, soft light bloom, base color grade, subtle rim-light) **once** onto background and character assets before timeline assembly. During frame rendering, apply only fast affine transforms (`translate/scale/rotate`) and lightweight overlays.
 2. **Expression & Pose Grid Sheets (1 Generation = 4–6 Variants):**
    - Generate character expression/pose variants as clean **2x3 grid sheets** in a single Nano Banana call and auto-slice into separate movable layers — cuts image generation wait by 60–75% while improving facial consistency.
-3. **Multi-Core Parallel Scene Rendering + Instant FFmpeg `concat`:**
-   - Render scenes concurrently across available CPU cores (`multiprocessing`) and stitch instantaneously via `ffmpeg -f concat -c copy` without redundant re-encoding.
+3. **Memory-Safe Chunk Rendering + Uniform FFmpeg `concat` (Zero OOM Crash):**
+   - Avoid spawning heavy multi-process `multiprocessing` pools across HD 1080p arrays inside low-RAM Cloud VMs (prevents `MemoryError` / OOM kill). Render sequentially or with **at most 2 lightweight workers** in 1–2 minute chunks, call `gc.collect()` after each scene, lock uniform stream params (`H.264 yuv420p 30fps`, `AAC 48000 Hz Stereo`) per chunk, and stitch cleanly via `ffmpeg -f concat`.
+   - **1-Second Pre-Flight Environment Probe:** Before starting render, verify `shutil.which("ffmpeg")`, detect available libraries (`cv2` → auto-fallback to `PIL/Pillow + numpy` if unavailable), and auto-resolve an existing system font (`DejaVuSans-Bold.ttf` / `LiberationSans-Bold.ttf` / `NotoSans-Bold.ttf`) so scripts never crash on missing packages or fonts.
 4. **Vectorized Native Pipeline Only (FORBID Python Pixel Loops):**
    - Strictly forbid slow per-pixel Python loops. Use C/C++-accelerated operations (**NumPy vectorized ops**, **OpenCV `cv2.warpAffine`**, **FFmpeg `filter_complex`**) and fast high-clarity encoding (`H.264 High Profile, -preset fast -crf 18, yuv420p, +faststart`).
 5. **Pre-Computed Seamless Overlay Loops (3–5s):**
    - Pre-render film grain, floating sunlit dust, rain, or rising steam once as a **3–5 second seamless loop** and composite lightly across scenes instead of regenerating noise per frame.
 6. **Two-Stage Smart QC (All 8 Departments Intact, Zero Wasted Full Re-Renders):**
-   - **Stage 1 (Pre-Render Gate — Before Full MP4 Encode):** Audit all generated assets, poses, custom name spelling, factual accuracy, subtitle safe margins, audio pronunciation/levels, and 1–2 keyframe renders per scene. Fix any defect immediately in seconds before running full encode.
+   - **Stage 1 (Pre-Render Gate — `0.5x` Draft Scale Preview):** Render quick `0.5x` draft keyframes (`540x960` or `960x540` — **4x faster** than full 1080p) to audit all generated assets, poses, custom name spelling, factual accuracy, subtitle safe margins, and audio pronunciation/levels BEFORE running the single full `1080p` encode (`-threads 0 -preset fast -crf 18`, plus `-tune animation` for 2D/anime/3D cartoon).
    - **Stage 2 (Post-Render Gate — After 1x Final Encode):** Verify `0:00 → End` playback integrity, A/V sync, and `-14 LUFS` loudness.
+
+### 1A. Cloud VM File-Sync Guard & Multi-Revision Session Hygiene (Anti `File sync error`)
+Gemini Tab Task's Cloud VM fails with `File sync error: failed to write a file to the sandbox filesystem` when too many separate generated files (~25–30+) accumulate in a single conversation (especially across multiple revision rounds). Prevent this strictly:
+1. **Strict File-Count Cap (`<= 12` Generated Asset Files Per Run):** Pack character poses, expressions, and scene variations into **3–5 `2x3` Grid Sheets** (auto-sliced in Python) and consolidate spoken audio into **per-act or per-character tracks (2–4 files, or in-VM TTS)** instead of generating 15–30 separate PNG/WAV files.
+2. **Direct FFmpeg `stdin` Pipe + Auto-Cleanup (Zero Disk Bloat):** Stream rendered frames directly into FFmpeg via `stdin` pipe (`-f rawvideo`) — **NEVER write thousands of individual frame PNGs to disk**, and delete temporary chunk files immediately after `concat`.
+3. **Multi-Revision Surgeon Discipline (`v2 → v3 → v4`):** On every revision, **ONLY regenerate the exact 1–2 assets or audio lines that changed** — NEVER re-generate unchanged cast sheets, backgrounds, or unaffected audio clips.
+4. **Fresh-Tab Threshold:** If a single Tab Task conversation accumulates `> 18` generated files across several revisions (or hits `File sync error`), advise opening a **fresh Tab Task** with the updated Master Prompt so Cloud VM sync resets cleanly.
 
 ---
 
 ## 2. Token-Efficiency Protocol (Free-Tier & Paid Friendly)
 
 1. **Strict On-Demand Reference Loading:**
-   - Never load all 81 reference files on every turn. Load only the exact reference file(s) needed for the user's current request (e.g., load `11-v4...` only for factual/history/localization projects; load `10-creator...` only for image/video references or multi-episode curricula; load Knowledge Base specs `72`–`79` strictly on-demand by department).
+   - Never load all 91 specs / 17 balanced bundles on every turn. Load only the 1–3 exact bundle(s) needed for the user's current request (e.g., load `03-story...` for factual/history/localization; load Craft KB bundles `14`–`16` strictly on-demand by department).
 2. **Concise Tab Chat Responses:**
    - Keep discovery turns short, warm, and focused: **1 clear question + compact A/B/C/D options**, zero unnecessary filler paragraphs.
 3. **High-Density Master Execution Prompt:**
@@ -42,7 +50,7 @@ Give the user clear visibility into how light or heavy their session was — whi
 
 1. **Tab Chat Footer Report (Show right below the Master Execution Prompt):**
    - `📊 Estimasi Pemakaian Token (Tab Chat): ~[X.XXX] tokens (~[Y]% dari kuota Free 32K | ~[Z]% dari Plus 128K)`
-   - `📚 Spec Dimuat (On-Demand): [N] dari 81 spec`
+   - `📚 Spec / Bundel Dimuat (On-Demand): [N] dari 17 bundel (91 spec)`
    - `⚡ Status Efisiensi: 🟢 HEMAT (< 15K) / 🟡 SEDANG (15K–28K) / 🔴 BERAT (> 28K)`
 2. **Tab Task Completion Report (Show at `[100%]` alongside the final MP4):**
    - `📊 Estimasi Token & Beban Produksi (Tab Task):`

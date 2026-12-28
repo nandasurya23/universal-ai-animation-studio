@@ -5,36 +5,13 @@
 
 ---
 
-## 1. Four-Pillar Quality Control Framework
+## 1. Four-Pillar Quality Control Framework *(Detailed 8-Department Gate & 8 Fatal Blockers → Spec `17`)*
 
-Before any project is marked complete, `quality-controller` (or the QC phase in Gemini Edition) must audit all four pillars and record findings in `quality-control-report.md`.
-
-### Pillar 1: Story QC
-- **Narrative Consistency:** Plot beats, facts, and character motivations align with the approved Production Brief and Script.
-- **Transitions:** Scene-to-scene visual and narrative flow feels intentional with no jarring logic gaps.
-- **Dialogue & Narration:** Natural phrasing, accurate language/grammar, and clear delivery matching character voice profiles.
-- **Ending:** Satisfying resolution, payoff, or call-to-action matching project goals.
-
-### Pillar 2: Visual QC
-- **Character Consistency:** Appearance, clothing, colors, proportions, and expressions match the Character Bible across all shots.
-- **Environment Continuity:** Locations, props, lighting direction, and time-of-day match the World Bible.
-- **Composition:** Clear focal hierarchy, readable framing, and safe zones respected.
-- **Aspect Ratio:** Exact match to approved ratio; if 16:9 main video, 9:16 teaser is actively recomposed (not naive center-crop).
-- **Visual Artifacts:** Free of severe distortions, extra limbs, corrupted text, flicker, or broken overlays.
-
-### Pillar 3: Audio QC
-- **Voice Clarity:** Narration and dialogue are crisp, intelligible, and free of harsh clipping or distortion.
-- **Synchronization:** Speech, SFX, and subtitles align cleanly with on-screen action and scene timing.
-- **Volume Consistency:** Balanced perceived loudness across all scenes without sudden spikes or drops.
-- **Music & Dialogue Balance:** Background music and ambient beds duck appropriately under speech.
-
-### Pillar 4: Technical QC
-- **Resolution:** Meets target output specification (e.g., `1920x1080` for 16:9, `1080x1920` for 9:16, `1080x1080` for 1:1).
-- **Aspect Ratio:** Verified container and pixel aspect ratio.
-- **Duration:** Matches approved target runtime within acceptable tolerance.
-- **File Format:** Valid MP4 (H.264/AAC or approved codec) for video deliverables.
-- **Playback:** Verified playable stream without corrupted frames, black-frame hangs, or silent dropouts.
-- **File Availability:** Every reported deliverable actually exists at its stated path.
+Before any project is marked complete, `quality-controller` (or Tab Task QC) must audit all four pillars and record findings in `quality-control-report.md`:
+- **Pillar 1 — Story QC:** Narrative/fact consistency, intentional scene transitions, natural dialogue/narration (ZERO kata baku), satisfying ending/CTA.
+- **Pillar 2 — Visual QC:** Character/micro-detail & environment continuity (`ref_char_*`/`ref_loc_*`), clear composition/safe zones, exact aspect ratio (`16:9` → recomposed `9:16` teaser), zero artifacts/phantom props.
+- **Pillar 3 — Audio QC:** Crisp intelligible voice (zero gender-swap), `<= 50ms` A/V & subtitle sync, consistent `-14 LUFS` loudness, transparent BGM/ambience ducking.
+- **Pillar 4 — Technical QC:** Exact resolution/aspect ratio/FPS, duration `>= 90%` target, valid playable H.264/AAC MP4 (`0:00 → End`), and verified real file existence at stated path.
 
 ---
 

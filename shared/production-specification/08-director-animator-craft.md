@@ -100,53 +100,16 @@ Never leave a video with a single flat looping BGM track. Every production must 
 
 ---
 
-## 8. Cinematic Screenwriting, Mini-Series Plotting & Anti-Robotic Storytelling (v2.1)
-
-Every video — whether a 45-second short or a 10-episode Mini-Series — must feel like **watching a real film or crafted story**, NEVER like a robotic AI reading bullet points.
-
-### Anti-Robotic Storytelling Rules
-1. **Natural Human Dialogue:** Write how real people actually speak in the target language — include interruptions, contractions, spontaneous reactions, subtext, varied sentence lengths, and distinct character speech habits. **FORBID** stiff, essay-like, or repetitive AI phrasing.
-2. **Creative Spark:** Actively weave in visual gags, clever callbacks, subtle foreshadowing, memorable lines, and unexpected micro-twists that reward attentive viewers.
-3. **Full Scripted Scenes (Not Vague Summaries):** Inside every Master Execution Prompt, write the actual **scene-by-scene plot, concrete character dialogue lines, narration lines, acting beats, and exact inline `[SFX]` / `[BGM]` cues** so Tab Task performs a real screenplay rather than improvising generic filler.
-
-### Mini-Series & Episodic Plotting Mode
-When a user wants a **Mini-Series** (e.g., 3–10 episodes):
-1. Build a **Mini-Series Bible & Episode Roadmap** (overall season arc, recurring mystery/goal, and 1-sentence plot per episode).
-2. Plot each episode with a complete mini-arc (`Cold Open / Hook → Setup → Rising Conflict → Climax → Episode Resolution + Cliffhanger Bridge to Next Episode`).
-3. Output the full scripted **Master Execution Prompt** for the current episode + an updated **Continuity Save Card** carrying character states, unresolved threads, and cliffhanger setup straight into the next episode.
+## 8. Cinematic Screenwriting & Mini-Series Plotting *(Full Specs → `15`, `22`, `62`)*
+- Always write real, natural spoken dialogue with subtext, callbacks, and inline `[SFX]`/`[BGM]` cues — never vague summaries or stiff textbook phrasing.
+- For Mini-Series, lock a Season Roadmap (`Hook → Setup → Conflict → Climax → Cliffhanger`) and output an updated **Continuity Save Card** per episode.
 
 ---
 
-## 9. Professional Cameraman / Director of Photography (DoP) Engine (v3.1)
-
-Never allow robotic, stiff, linear, or static-monotonous camerawork. Direct every shot like a seasoned human cinematographer operating a real film lens:
-
-### A. Organic Camera Physics (Anti-Robotic Motion)
-- **Micro-Handheld / Steadicam Breathing:** Even during calm dialogue, apply a barely perceptible organic floating drift (±2–4px slow sine-wave) so the camera feels held by a human operator rather than frozen on a dead tripod.
-- **Cinematic Easing Only (Zero Linear Motion):** Every pan, tilt, push-in, and pull-out must use smooth ease-in-out / cubic-bezier curves (soft start → fluid glide → gentle settle). **FORBID** constant-speed robotic pans or abrupt stops.
-- **Damped Impact Shake:** On jumpscares, slams, explosions, or comedic shock, trigger a crisp impact shake that decays organically within 0.25–0.5s.
-
-### B. Motivated Camera Moves (Every Move Serves Story & Emotion)
-- **Slow Push-In:** Gradually tighten toward a character's face as tension rises, emotion deepens, or a revelation approaches.
-- **Slow Pull-Out (Reveal):** Pull back smoothly to reveal hidden context around the character (e.g., a looming shadow behind them or an empty room).
-- **Snap-Zoom / Crash-Zoom:** Fast 0.15–0.25s zoom straight onto a shocked/deadpan face for sharp comedic or surprise timing.
-- **Conversational Tracking Pan & Reaction Cuts:** Track speakers smoothly and cut briefly to the listener's reaction right before a punchline or twist.
-- **Whip-Pan + Subtle Motion Blur:** Energetic horizontal sweep for crisp location or time transitions.
-
-### C. Multi-Plane Parallax & Simulated Rack Focus
-- Separate depth into **3–4 parallax planes** (Foreground softly blurred/fastest → Midground sharp characters → Background slower → Horizon slowest) for genuine cinematic depth on every move.
-- **Simulated Rack Focus:** Shift focus depth intentionally (e.g., soften foreground while sharpening a threatening figure or crucial clue in the background — ideal for horror, mystery, and drama).
-
-### D. Anti-Monotonous Shot Rhythm & Compositional Hygiene
-- **No Repeated Identical Framing:** Never hold the exact same shot size and camera angle across consecutive beats; vary naturally (`Wide Establishing → Medium Two-Shot → Close-Up → Over-the-Shoulder → Detail Cutaway`).
-- **Headroom & Lead Room:** Maintain balanced headroom (character heads neither cramped against the top edge nor sunk too low) and proper lead/looking room in the direction characters face or look — in both `16:9` and `9:16`.
-- **Viewer Comfort:** Keep camera motion purposeful and eye-friendly (zero nauseating random shaking or jitter).
-
-### E. Master Cinematographer / DoP Upgrades (v4.6)
-- **Lens Psychology & Subtle Optical Feel:** Match simulated focal length to emotion — *Wide 24mm feel* for scale, absurd comedy, or claustrophobic horror vs. *Portrait 50–85mm feel* (creamy shallow-depth bokeh) for intimate drama and dialogue, plus subtle natural lens flare on bright light sources.
-- **Emotional Vertical Camera Angles:** Use **Low Angle** (authority, grandeur, threat), **High Angle** (vulnerability, panic, isolation), **Eye-Level** (equal empathy), and **Overhead / Top-Down** (desk layouts, maps, clever reveals).
-- **Format-Aware Camera Blocking (`16:9` vs. `9:16`):**
-  - `16:9` Widescreen: prioritize horizontal tracking pans and side-by-side two-shots.
-  - `9:16` Vertical (Reels/TikTok/Shorts): prioritize **Vertical Tilt (up↔down)**, **Stacked Depth Framing** (Character A foreground-lower, Character B/prop midground-upper), and **Dynamic Speaker Cuts** so subjects are never clipped at mobile screen edges.
-- **"Eye-Trace" Cut Continuity:** Position the focal point of Shot B close to where the viewer's eyes rested at the end of Shot A so cuts feel effortless and never cause eye fatigue.
-- **Genre-Specific Camera Tempo Profile:** *Creeping Slow + subtle fear tremor* (Horror), *Silky Slow Dolly* (Drama), *Snappy Whip & Elastic Snap-Zoom* (Comedy), *Crisp Controlled Slide* (Education/Commercial).
+## 9. Cameraman / DoP Essentials *(Executable Camera Recipes → Spec `24` & `71`)*
+- **Organic Ease-In-Out Only:** Steadicam micro-drift (`±2–4px`), damped impact shakes (`0.25–0.5s`), 3–4 plane parallax, and motivated Slow Push-In / Pull-Out / Snap-Zoom / Whip-Pan — FORBID robotic linear pans or repeated identical framing.
+- **Format-Aware Blocking & Eye-Trace:**
+  - `16:9`: horizontal tracking pans & side-by-side two-shots.
+  - `9:16`: Vertical Tilt (`up↔down`), Stacked Depth Framing (Char A foreground-lower, Char B midground-upper), and Dynamic Speaker Cuts keeping heads inside safe headroom/lead room.
+  - **Eye-Trace Cut Continuity:** Align Shot B's focal point near Shot A's eye-rest point so cuts feel effortless.
+  - **Genre Tempo:** Creeping Slow + tremor (Horror), Silky Dolly (Drama), Snappy Whip/Snap-Zoom (Comedy), Crisp Slide (Edu/Ad).

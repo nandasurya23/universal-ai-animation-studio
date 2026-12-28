@@ -17,6 +17,7 @@ Pair at most **2 complementary fonts** per project (1 Display/Title + 1 Clean Bo
 - **History / Horror / Mystery / Drama:** Classic High-Contrast Serif (titles) + Clean Neutral Sans (subtitles).
 - **Education / Tech / Business / Ads:** Modern Geometric Sans-Serif (bold headings + regular body, crisp numerals).
 - **Comedy / Kids / Sketch:** Playful Rounded Sans or Comic-Styled Display (titles) + High-Legibility Semi-Bold Sans (subtitles).
+- **Crash-Free System Font Fallback:** In automated Linux/Cloud VM environments, auto-detect installed system fonts first (`DejaVuSans-Bold.ttf`, `LiberationSans-Bold.ttf`, `NotoSans-Bold.ttf`, or `FreeSansBold.ttf`) before rendering — NEVER hardcode missing desktop fonts (like `Montserrat.ttf` or `Arial.ttf`) that trigger `OSError: cannot open resource`.
 
 ## 3. Netflix-Style Documentary Lower-Thirds
 - Introduce characters, experts, locations, or historical dates (*e.g., "JAKARTA — 17 AGUSTUS 1945"* or *"Dr. Rina — Ahli Biologi"*) with sleek, minimal lower-thirds:

@@ -1,6 +1,6 @@
 # UAAS Validation Report
 
-- **Generated:** 2026-12-28 03:07:00 UTC
+- **Generated:** 2026-12-28 05:53:46 UTC
 - **Overall Status:** `PASS`
 - **Total Checks:** 158 (`158` passed, `0` failed)
 
@@ -45,8 +45,8 @@
 | Gemini Frontmatter | `PASS` | name='uaas', description_len=486 (<= 550 chars safe for Gemini Apps) |
 | Gemini SKILL.md Links | `PASS` | All 25 relative links resolve |
 | Gemini Balanced 17-Bundle Studio (All 90 Gemini Specs + Capability Guide) | `PASS` | Verified balanced Gemini Edition with 17 thematic bundles + lean Core Kernel master-task-prompt.md |
-| Gemini Bundle Size Budget (<= 36 KB/bundle) | `PASS` | All 17 bundles <= 36 KB (largest: 35.5 KB — safe for Gemini Free 32K context) |
-| Master Task Prompt Size Budget (<= 14 KB) | `PASS` | master-task-prompt.md is 13.7 KB (~3514 tokens — lean Core Kernel) |
+| Gemini Bundle Size Budget (<= 36 KB/bundle) | `PASS` | All 17 bundles <= 36 KB (largest: 34.3 KB — safe for Gemini Free 32K context) |
+| Master Task Prompt Size Budget (<= 14 KB) | `PASS` | master-task-prompt.md is 10.5 KB (~2687 tokens — lean Core Kernel) |
 | Gemini Script-Free Check | `PASS` | Zero scripts or executable files found in dist/gemini/uaas/ |
 | Spec Parity (01-modes-and-workflow.md) | `PASS` | Verbatim inside Gemini thematic reference bundles |
 | Spec Parity (02-aspect-ratio-rules.md) | `PASS` | Verbatim inside Gemini thematic reference bundles |

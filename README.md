@@ -85,7 +85,7 @@ UAAS/
 │   ├── src/                              # MCP server + 10 studio tools
 │   └── test/smoke.test.mjs               # Automated end-to-end MCP smoke test
 ├── shared/
-│   ├── production-specification/         # 81 studio specifications (71 engines + 8 KB + Decision & Workflow)
+│   ├── production-specification/         # 91 studio specifications (full modular source of truth)
 │   └── templates/                        # 11 canonical production templates
 ├── docs/                                 # Architecture, MCP setup, Antigravity & Gemini guides
 ├── validation/                           # Automated repository validator & report

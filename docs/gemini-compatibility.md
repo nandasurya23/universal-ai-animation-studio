@@ -8,7 +8,7 @@ This guide explains how **UAAS — Gemini Edition** (`dist/gemini/uaas/`) is pac
 
 `dist/gemini/uaas/` is engineered specifically for Gemini Apps portability:
 - **Root `SKILL.md`:** Valid YAML frontmatter (`name: uaas` and clear `description`).
-- **Pure Markdown References & Templates:** All 82 reference documents (81 shared specs + `gemini-capability-guide.md`) and all 11 production templates are self-contained relative Markdown files (`./references/...`, `./templates/...`).
+- **Compact Pure-Markdown Package (`20 files` total in `dist/gemini/uaas.zip`):** All 90 Gemini specs + `gemini-capability-guide.md` are compiled into **17 balanced thematic bundles (`<= 36 KB` each)** alongside root `SKILL.md`, `LICENSE.md`, and the lean Core Kernel `templates/master-task-prompt.md` (`<= 14 KB`) — staying well under Gemini Apps' skill file-count limit and safe for Gemini Free `32K` context.
 - **Zero Executable Scripts:** Contains no `.py`, `.sh`, `.js`, `.ts`, or compiled binaries.
 - **No Unbounded External API Dependencies:** Requires no custom servers, API keys, or local shell execution.
 - **Antigravity-Independent:** Works standalone inside Gemini Apps without Antigravity installed.
@@ -29,7 +29,7 @@ This guide explains how **UAAS — Gemini Edition** (`dist/gemini/uaas/`) is pac
 
 ## 3. Beginner, Bilingual, Pro-Director & Free-Tier Workflow in Gemini Apps
 
-UAAS Gemini Edition (`@uaas` v11.5) brings **studio-grade animation directing** to **complete beginners**, **Indonesian/English/bilingual creators**, and **Gemini Free Tier (Gratisan)** users (within available limits) — entirely inside Gemini with **zero third-party apps**, **zero paid external tools**, and **zero manual steps**:
+UAAS Gemini Edition (`@uaas` v12.0) brings **studio-grade animation directing** to **complete beginners**, **Indonesian/English/bilingual creators**, and **Gemini Free Tier (Gratisan)** users (within available limits) — entirely inside Gemini with **zero third-party apps**, **zero paid external tools**, and **zero manual steps**:
 
 | Gemini Tab | Mode | What UAAS Does |
 | :--- | :--- | :--- |
@@ -42,4 +42,4 @@ UAAS Gemini Edition will **never** tell the user to export to CapCut, Premiere P
 
 ## 4. Keeping Gemini Edition in Sync
 
-Whenever `shared/production-specification/` or `shared/templates/` is updated, re-sync them into `dist/gemini/uaas/` and run `python3 validation/validate_uaas.py` to confirm 100% parity and script-free compliance.
+Whenever `shared/production-specification/` or `shared/templates/` is updated, run `python3 validation/build_gemini_bundle.py` to rebuild `dist/gemini/uaas/` and `dist/gemini/uaas.zip`, then run `python3 validation/validate_uaas.py` to confirm 100% parity, size budgets, and script-free compliance.

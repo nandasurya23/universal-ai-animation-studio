@@ -1,4 +1,4 @@
-# UAAS Bundle 06 — 7-Angle Cinema Coverage, Virtual 3D Camera, Compositing, Colorist, Typography & Editing
+# UAAS Bundle 06 — 7-Angle Cinema Coverage, Virtual 3D Camera, Compositing, Colorist & Editing
 
 
 
@@ -58,8 +58,10 @@ Upgrade beyond repetitive cross-fades:
 ## 6. Broadcast & Social-Media MP4 Mastering Spec
 
 Prevent compression blur or quiet mobile playback after uploading to Instagram, TikTok, or YouTube:
-- **Video Codec & Rec.709 Color Tags:** `H.264 (High Profile)`, pixel format `yuv420p`, `30 fps` (or `24 fps` for cinematic films), `+faststart` moov atom, and explicit **Rec.709** color metadata (`-colorspace bt709 -color_trc bt709 -color_primaries bt709`) to prevent browser/mobile gamma shifts.
-- **Audio Mastering:** `AAC 48 kHz Stereo` normalized to **`-14 LUFS`** integrated loudness with a **`-1.0 dBTP`** true-peak safety ceiling (use FFmpeg `loudnorm=I=-14:TP=-1.0:LRA=11` and `acrossfade` micro-fades between stitched reels to prevent edit clicks).
+- **Video Codec & Rec.709 Color Tags:** `H.264 (High Profile)`, pixel format `yuv420p`, `30 fps` (or `24 fps` for cinematic films), `-threads 0 -preset fast -crf 18`, `+faststart` moov atom, optional `-tune animation` for 2D/anime/3D cartoon styles (15–25% smaller files & crisper linework), and explicit **Rec.709** color metadata (`-colorspace bt709 -color_trc bt709 -color_primaries bt709`).
+- **Single-Pass FFmpeg Post-Grade (3x–5x Faster Than Python Per-Frame Loops):** Apply final LUT/color balance (`eq` / `colorbalance` / `curves`), moving film grain (`noise=alls=4:allf=t`), and subtle optical vignette (`vignette=PI/6`) inside ONE FFmpeg encode pass instead of slow Python/NumPy per-frame loops; pre-bake static halation/bokeh once onto assets.
+- **Audio Mastering & Uniform Stream Lock (Anti-Desync):** Before `amix` or `concat`, normalize ALL input audio tracks (TTS, BGM, SFX, ambience) to identical **`48000 Hz Stereo`** (`aresample=48000,aformat=channel_layouts=stereo`) and match chunk video streams (`yuv420p`, `30 fps`, `H.264`) so stitching never desyncs. Master final audio to `AAC 48 kHz Stereo` at **`-14 LUFS`** (`-1.0 dBTP` ceiling via `loudnorm=I=-14:TP=-1.0:LRA=11`) with `acrossfade` micro-fades to prevent edit clicks.
+- **Safe Subtitle & Text Rendering (Anti-Crash):** Always burn subtitles from a UTF-8 **`.ass` / `.srt` file** (`subtitles=...`) or render text via Pillow using a verified system font — NEVER pass raw unescaped dialog containing apostrophes (`'`), colons (`:`), or quotes (`"`) into FFmpeg `drawtext`.
 
 ---
 
@@ -170,76 +172,10 @@ Select ONE primary look matching the project's genre and tone, applied consisten
 - Verify every key frame maintains strong **luminance (brightness) contrast** between foreground subjects, text/subtitles, and backgrounds — never rely purely on red-vs-green hue differences.
 - Ensure shadow details and dark scenes remain clearly visible on standard smartphone screens at 40–60% brightness.
 
-## 11. Technical Color Management (`Rec.709` & Blender `AgX`/`Filmic`)
+## 11. Technical Color Management & Single-Pass FFmpeg Post-Grade
+- **Single-Pass FFmpeg Grading (Zero Python Frame-Loop Bottleneck):** Pre-bake static halation/bokeh/textures ONCE onto assets, and run global LUT/contrast (`eq`/`colorbalance`/`curves`), moving film grain (`noise=alls=4:allf=t`), and subtle vignette (`vignette=PI/6`) inside **ONE final FFmpeg encode pass** — 3x–5x faster with zero RAM spikes.
 - **Delivery Color Space:** Standardize all web/social MP4 masters in **SDR `Rec.709`** (`yuv420p` + explicit `bt709` color space/transfer/primaries tags in FFmpeg) so colors match consistently across macOS, Windows, iOS, and Android players.
 - **3D/2.5D Render View Transform:** When rendering in Blender EEVEE, lock `view_transform` to **`AgX`** (Blender 4.x) or **`Filmic`** (Blender 3.x) rather than `Standard` sRGB so bright lights, magic glows, and rim highlights roll off cinematically without harsh clipping.
-
-
----
-
-
-<!-- SOURCE: 27-typography-motion-graphics-and-thumbnail-engine.md -->
-
-# Typography, Motion Graphics & Thumbnail Psychology Engine (UAAS v7.1 — On-Demand Specification)
-
-> **Purpose:** Transform titles, subtitles, data graphics, end-screens, and cover frames into broadcast- and Netflix-grade visual communication engineered for high click-through rate (CTR), effortless reading, and zero visual clutter.
-
----
-
-## 1. High-CTR Thumbnail / Auto-Cover Psychology (`0:00` Frame)
-- When generating the optional **0.15s Auto-Cover Frame (`0:00`)** or companion thumbnail concept, enforce proven viewer-psychology rules:
-  - **Hero Expression First:** Large, unmistakably expressive character face or dramatic focal object positioned on Rule-of-Thirds (occupying ~35–45% of frame).
-  - **3–5 Word Curiosity Hook Max:** Bold, high-contrast headline creating a *curiosity gap* (never repeating the entire video title verbatim).
-  - **Zero Face Overlap:** Text NEVER covers eyes, mouth, or key emotional gestures.
-  - **3-Element Limit:** Maximum 3 focal elements (e.g., Subject + Key Prop/Visual Proof + Short Text) so it reads in `< 0.5 seconds` even as a tiny mobile thumbnail.
-
-## 2. Genre-Matched Font Pairing System
-Pair at most **2 complementary fonts** per project (1 Display/Title + 1 Clean Body/Subtitle) locked across the entire video:
-- **Documentary / News / Investigative:** Bold Condensed Sans-Serif (titles) + Clean Humanist Sans (body/lower-thirds).
-- **History / Horror / Mystery / Drama:** Classic High-Contrast Serif (titles) + Clean Neutral Sans (subtitles).
-- **Education / Tech / Business / Ads:** Modern Geometric Sans-Serif (bold headings + regular body, crisp numerals).
-- **Comedy / Kids / Sketch:** Playful Rounded Sans or Comic-Styled Display (titles) + High-Legibility Semi-Bold Sans (subtitles).
-
-## 3. Netflix-Style Documentary Lower-Thirds
-- Introduce characters, experts, locations, or historical dates (*e.g., "JAKARTA — 17 AGUSTUS 1945"* or *"Dr. Rina — Ahli Biologi"*) with sleek, minimal lower-thirds:
-  - Subtle animated vertical accent bar or horizontal line reveal (`0.3s` ease-out in, `2.5–3.5s` readable hold, `0.25s` clean fade/slide out).
-  - Positioned cleanly inside bottom-left or bottom-right safe margins without colliding with subtitles.
-
-## 4. Kinetic Typography for Key Beats
-- Animate crucial 1–4 word hooks, punchlines, numbers, or dramatic reveals in sync with the narrator's vocal stress:
-  - Use clean **pop-in with subtle spring overshoot**, **highlighter sweep**, or **mask slide-up** (avoid dizzying random spins or cheap PowerPoint wipes).
-  - Emphasize 1 key word per phrase using the project's 10% accent color.
-
-## 5. Visual Data, Comparison & Timeline Cards
-- For Education, Documentary, History, Business, and Ads, turn dry numbers or steps into scannable animated motion graphics:
-  - Animated bar/line progressions, horizontal chronological timelines with glowing active nodes, `Before vs. After` or `Myth ❌ vs. Fact ✅` split-cards, and curved callout arrows pointing directly to on-screen details.
-
-## 6. Smart Subtitle Styling & Reading-Speed Lock
-- Enforce effortless human readability across the entire timeline:
-  - **Line Cap:** Maximum **2 lines** on screen simultaneously.
-  - **Character Cap:** Max **38–42 chars/line** (`16:9`) or **22–28 chars/line** (`9:16`).
-  - **Reading Speed:** Target **14–17 characters/second** (never flash a long sentence for 0.6s).
-  - **Contrast Backing:** Crisp dark translucent pill/box or clean soft drop-shadow + thin outline so text stays 100% legible over bright or busy scenes.
-  - **Optional Active-Word Highlight:** For short-form/social videos, highlight the currently spoken word (`<= 50ms` audio-locked) without jittering line positions.
-
-## 7. Safe-Zone Platform Overlay Guard
-- Keep all titles, subtitles, lower-thirds, and callouts strictly outside platform UI obstruction zones:
-  - **`9:16` (Reels / TikTok / Shorts):** Keep clear of top `14%`, bottom `22%` (captions/description bar), and right `16%` (like/comment/share buttons).
-  - **`16:9` (YouTube / Landscape):** Keep 8–10% outer title-safe margin clear of player scrub bar, channel watermark, and corner overlays.
-
-## 8. Opening Title Sequence Micro-Design
-- Replace plain centered white text on black with cinema-grade opening title treatments (2–4 seconds max):
-  - **Text-Behind-Subject:** Title tucked cleanly behind the foreground character/building mask using depth layers.
-  - **Architectural / Object Mask Reveal:** Title slides out cleanly from behind a wall edge, doorframe, or horizon line.
-  - **Cinematic Letterbox Fade:** Subtle letter-spacing expansion (`tracking`) over an atmospheric establishing shot.
-
-## 9. Seamless End-Screen & CTA Layout
-- Design the final `5–10 seconds` (for `16:9` YouTube/long-form) or `2–3 seconds` (for `9:16` social) with dedicated visual breathing room:
-  - Clear space for Subscribe / Next-Video cards or clean CTA badge without overlapping character faces, credits, or final subtitles.
-
-## 10. Anti-Clutter Typography QC
-- **One Focal Text Rule:** Never display more than ONE primary on-screen graphic/title/card at the same time (excluding standard bottom subtitles).
-- Audit every text element for zero typos, exact custom character name spelling, consistent alignment, balanced padding, and zero overlap with character eyes/mouths.
 
 
 ---

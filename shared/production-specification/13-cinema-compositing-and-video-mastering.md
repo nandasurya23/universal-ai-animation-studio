@@ -48,8 +48,10 @@ Upgrade beyond repetitive cross-fades:
 ## 6. Broadcast & Social-Media MP4 Mastering Spec
 
 Prevent compression blur or quiet mobile playback after uploading to Instagram, TikTok, or YouTube:
-- **Video Codec & Rec.709 Color Tags:** `H.264 (High Profile)`, pixel format `yuv420p`, `30 fps` (or `24 fps` for cinematic films), `+faststart` moov atom, and explicit **Rec.709** color metadata (`-colorspace bt709 -color_trc bt709 -color_primaries bt709`) to prevent browser/mobile gamma shifts.
-- **Audio Mastering:** `AAC 48 kHz Stereo` normalized to **`-14 LUFS`** integrated loudness with a **`-1.0 dBTP`** true-peak safety ceiling (use FFmpeg `loudnorm=I=-14:TP=-1.0:LRA=11` and `acrossfade` micro-fades between stitched reels to prevent edit clicks).
+- **Video Codec & Rec.709 Color Tags:** `H.264 (High Profile)`, pixel format `yuv420p`, `30 fps` (or `24 fps` for cinematic films), `-threads 0 -preset fast -crf 18`, `+faststart` moov atom, optional `-tune animation` for 2D/anime/3D cartoon styles (15–25% smaller files & crisper linework), and explicit **Rec.709** color metadata (`-colorspace bt709 -color_trc bt709 -color_primaries bt709`).
+- **Single-Pass FFmpeg Post-Grade (3x–5x Faster Than Python Per-Frame Loops):** Apply final LUT/color balance (`eq` / `colorbalance` / `curves`), moving film grain (`noise=alls=4:allf=t`), and subtle optical vignette (`vignette=PI/6`) inside ONE FFmpeg encode pass instead of slow Python/NumPy per-frame loops; pre-bake static halation/bokeh once onto assets.
+- **Audio Mastering & Uniform Stream Lock (Anti-Desync):** Before `amix` or `concat`, normalize ALL input audio tracks (TTS, BGM, SFX, ambience) to identical **`48000 Hz Stereo`** (`aresample=48000,aformat=channel_layouts=stereo`) and match chunk video streams (`yuv420p`, `30 fps`, `H.264`) so stitching never desyncs. Master final audio to `AAC 48 kHz Stereo` at **`-14 LUFS`** (`-1.0 dBTP` ceiling via `loudnorm=I=-14:TP=-1.0:LRA=11`) with `acrossfade` micro-fades to prevent edit clicks.
+- **Safe Subtitle & Text Rendering (Anti-Crash):** Always burn subtitles from a UTF-8 **`.ass` / `.srt` file** (`subtitles=...`) or render text via Pillow using a verified system font — NEVER pass raw unescaped dialog containing apostrophes (`'`), colons (`:`), or quotes (`"`) into FFmpeg `drawtext`.
 
 ---
 

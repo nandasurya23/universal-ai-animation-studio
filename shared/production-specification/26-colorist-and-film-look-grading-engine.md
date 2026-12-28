@@ -59,6 +59,7 @@ Select ONE primary look matching the project's genre and tone, applied consisten
 - Verify every key frame maintains strong **luminance (brightness) contrast** between foreground subjects, text/subtitles, and backgrounds — never rely purely on red-vs-green hue differences.
 - Ensure shadow details and dark scenes remain clearly visible on standard smartphone screens at 40–60% brightness.
 
-## 11. Technical Color Management (`Rec.709` & Blender `AgX`/`Filmic`)
+## 11. Technical Color Management & Single-Pass FFmpeg Post-Grade
+- **Single-Pass FFmpeg Grading (Zero Python Frame-Loop Bottleneck):** Pre-bake static halation/bokeh/textures ONCE onto assets, and run global LUT/contrast (`eq`/`colorbalance`/`curves`), moving film grain (`noise=alls=4:allf=t`), and subtle vignette (`vignette=PI/6`) inside **ONE final FFmpeg encode pass** — 3x–5x faster with zero RAM spikes.
 - **Delivery Color Space:** Standardize all web/social MP4 masters in **SDR `Rec.709`** (`yuv420p` + explicit `bt709` color space/transfer/primaries tags in FFmpeg) so colors match consistently across macOS, Windows, iOS, and Android players.
 - **3D/2.5D Render View Transform:** When rendering in Blender EEVEE, lock `view_transform` to **`AgX`** (Blender 4.x) or **`Filmic`** (Blender 3.x) rather than `Standard` sRGB so bright lights, magic glows, and rim highlights roll off cinematically without harsh clipping.
