@@ -9,8 +9,8 @@
 
 All commercial videos must remain **100% honest** (zero fake medical cures, zero guaranteed-profit financial claims, zero prohibited gambling/scams per `09-scope-and-reality-guardrails.md`).
 
-1. **Product Hero-Shot & Feature Callout Spotlight:**
-   - Showcase the product (or user-uploaded product photo) on a clean illuminated pedestal/stage with crisp animated **feature callout arrows**, zoom highlights, and concise 2–4 word benefit tags synced to narration.
+1. **Product Hero-Shot, 3-Second Visual Proof & Feature Callout Spotlight:**
+   - Show the **real product or tangible result within the first 3 seconds** (Visual Proof before explanation!), then showcase the product (or user-uploaded photo) on a clean illuminated stage with crisp animated **feature callout arrows**, zoom highlights, and concise 2–4 word benefit tags synced to narration.
 2. **Anti-Skip Story-Ad / UGC-Style Narrative:**
    - Open the first 3–6 seconds with a highly relatable everyday problem sketch (never stiff corporate hard-selling), then introduce the product naturally as the turning-point solution.
 3. **Clean Promo, Price-Anchor & CTA Motion Card:**
@@ -24,7 +24,10 @@ All commercial videos must remain **100% honest** (zero fake medical cures, zero
 
 ## Part B: Instructional, E-Learning & Edutainment Engine (#6–#10)
 
-Keep every educational video engaging like a visual story — never a wall-of-text lecture.
+Keep every educational video engaging like a visual story — grounded in **Richard Mayer's Multimedia Learning Principles**:
+- **Coherence:** Cut all decorative clutter, distracting BGM, or flashy transitions that do not directly teach the concept (*"if it doesn't serve the learning goal, delete it"*).
+- **Signaling:** Flash a crisp arrow, spotlight, or glowing border on the exact element right as the narrator mentions it.
+- **Segmenting (`1 Card = 1 Idea`, Max `12–15 Words`):** Break complex topics into short digestible chunks with breathing pauses so working memory never overloads on mobile screens.
 
 6. **Feynman Analogy Engine (Abstract → Everyday Visual Metaphor):**
    - Automatically translate complex or technical concepts (science, coding, finance, law, history) into a concrete **everyday real-world visual analogy cutaway** that clicks immediately for beginners.

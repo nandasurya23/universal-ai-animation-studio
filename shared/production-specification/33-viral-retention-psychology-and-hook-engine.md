@@ -34,8 +34,9 @@
 ## 8. Pacing Energy Curve (Avoid Flat Exhaustion)
 - Alternate high-energy peaks with brief intentional **calm contrast dips** (micro-breathers) so the audience's nervous system resets and subsequent climaxes feel twice as impactful.
 
-## 9. Zero-Fluff Intro & Outro Compression
+## 9. Zero-Fluff Intro, Outro Compression & Seamless Loop-Bridge (`9:16`)
 - Cut throat-clearing intros and bloated 30-second goodbyes. Once the climax lands, deliver the takeaway + CTA briskly within `5–12s` (long-form) or `1–3s` (short-form) so average view duration (AVD) stays high.
+- **Optional Seamless Loop-Bridge (`9:16` Shorts/Reels/TikTok):** Craft the final sentence to grammatically flow directly into the opening word at `0:00` (e.g., ending with *"...makanya alasan kenapa..."* → loops right into *"...orang sering gagal bikin animasi AI!"*) for natural, clickbait-free rewatchability.
 
 ## 10. Retention Ethics Guard
 - Every hook MUST be **100% paid off honestly** by the video content — forbid manipulative fake clickbait, artificial rage-bait, or deceptive alarmism.

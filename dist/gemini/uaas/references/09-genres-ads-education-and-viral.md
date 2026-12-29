@@ -19,8 +19,8 @@
 
 All commercial videos must remain **100% honest** (zero fake medical cures, zero guaranteed-profit financial claims, zero prohibited gambling/scams per `09-scope-and-reality-guardrails.md`).
 
-1. **Product Hero-Shot & Feature Callout Spotlight:**
-   - Showcase the product (or user-uploaded product photo) on a clean illuminated pedestal/stage with crisp animated **feature callout arrows**, zoom highlights, and concise 2–4 word benefit tags synced to narration.
+1. **Product Hero-Shot, 3-Second Visual Proof & Feature Callout Spotlight:**
+   - Show the **real product or tangible result within the first 3 seconds** (Visual Proof before explanation!), then showcase the product (or user-uploaded photo) on a clean illuminated stage with crisp animated **feature callout arrows**, zoom highlights, and concise 2–4 word benefit tags synced to narration.
 2. **Anti-Skip Story-Ad / UGC-Style Narrative:**
    - Open the first 3–6 seconds with a highly relatable everyday problem sketch (never stiff corporate hard-selling), then introduce the product naturally as the turning-point solution.
 3. **Clean Promo, Price-Anchor & CTA Motion Card:**
@@ -34,7 +34,10 @@ All commercial videos must remain **100% honest** (zero fake medical cures, zero
 
 ## Part B: Instructional, E-Learning & Edutainment Engine (#6–#10)
 
-Keep every educational video engaging like a visual story — never a wall-of-text lecture.
+Keep every educational video engaging like a visual story — grounded in **Richard Mayer's Multimedia Learning Principles**:
+- **Coherence:** Cut all decorative clutter, distracting BGM, or flashy transitions that do not directly teach the concept (*"if it doesn't serve the learning goal, delete it"*).
+- **Signaling:** Flash a crisp arrow, spotlight, or glowing border on the exact element right as the narrator mentions it.
+- **Segmenting (`1 Card = 1 Idea`, Max `12–15 Words`):** Break complex topics into short digestible chunks with breathing pauses so working memory never overloads on mobile screens.
 
 6. **Feynman Analogy Engine (Abstract → Everyday Visual Metaphor):**
    - Automatically translate complex or technical concepts (science, coding, finance, law, history) into a concrete **everyday real-world visual analogy cutaway** that clicks immediately for beginners.
@@ -132,7 +135,7 @@ Empower teachers, lecturers, course creators, and edutainment channels to build 
 3. **Rule of Concealment:** What the audience *almost* sees (a silhouette, shadow movement, half-visible figure in a doorway, flickering light) is scarier than over-lit full monster exposure.
 4. **Silence Vacuum Before Peak Shock:** Drop ambient drone/music to near-dead silence for `0.6–1.2s` right before a major scare or mystery twist so the sudden audio sting hits with maximum impact.
 5. **Clue-Planting & Fair-Play Mystery Discipline:** Plant 2–3 subtle visual/dialogue clues in Act 1–2 (highlighted briefly via camera focus or prop detail) that click together cleanly during the climax reveal without cheating the audience.
-6. **Uncanny Spatial Audio:** Use directional stereo panning (footsteps behind-left, knocking from off-screen right, distant muffled whispers, low `40–60Hz` sub-bass tension drone).
+6. **Uncanny Mobile-Audible Spatial Audio:** Use directional stereo panning (footsteps behind-left, knocking off-screen right, distant muffled whispers) and pair `60Hz` sub-bass with **`180–350Hz` eerie bowed-string/metallic harmonics** so dread stays chilling even on phone speakers that cannot output `<200Hz` sub-bass.
 
 ---
 
@@ -158,7 +161,7 @@ Empower teachers, lecturers, course creators, and edutainment channels to build 
 
 ## Playbook D: Kids, Family & Fairytale Engine
 1. **Age-Calibrated Pacing & Vocabulary (`100–115 wpm`):** Use clear, warm, expressive articulation, shorter visual beats with gentle camera motion (zero dizzying whip-pans), and generous visual clarity for young viewers.
-2. **Warm Readability & Friendly Silhouette Language:** Favor rounded, approachable character shapes, joyful `Ghibli Warm Pastel` or bright harmonious `60-30-10` palettes, and crystal-clear facial expressions readable even without sound.
+2. **Warm Readability, 1-Object Focus & Friendly Silhouette Language:** Favor rounded, approachable character shapes, joyful `Ghibli Warm Pastel` or bright harmonious `60-30-10` palettes, **1 clear focal object per shot** for PAUD/toddler clarity, and crystal-clear facial expressions readable even without sound.
 3. **Empathetic Story Spine (Show Moral Naturally):** Center plots on relatable childhood feelings (sharing, curiosity, courage, teamwork, honesty, kindness) resolved through character action — NEVER stiff, preachy adult lecturing at the end.
 4. **Interactive Curiosity Beats:** Include 1–2 playful participatory moments (e.g., *"Can you spot where the little key went?"* with a gentle `2–3s` visual pause) that invite kids to engage actively.
 5. **Whimsical Musicality & Playful Foley:** Use warm acoustic/orchestral-playful BGM (marimba, pizzicato strings, gentle flute/piano) and friendly tactile foley (soft footsteps, sparkle chimes, gentle water splashes).
@@ -206,8 +209,9 @@ Empower teachers, lecturers, course creators, and edutainment channels to build 
 ## 8. Pacing Energy Curve (Avoid Flat Exhaustion)
 - Alternate high-energy peaks with brief intentional **calm contrast dips** (micro-breathers) so the audience's nervous system resets and subsequent climaxes feel twice as impactful.
 
-## 9. Zero-Fluff Intro & Outro Compression
+## 9. Zero-Fluff Intro, Outro Compression & Seamless Loop-Bridge (`9:16`)
 - Cut throat-clearing intros and bloated 30-second goodbyes. Once the climax lands, deliver the takeaway + CTA briskly within `5–12s` (long-form) or `1–3s` (short-form) so average view duration (AVD) stays high.
+- **Optional Seamless Loop-Bridge (`9:16` Shorts/Reels/TikTok):** Craft the final sentence to grammatically flow directly into the opening word at `0:00` (e.g., ending with *"...makanya alasan kenapa..."* → loops right into *"...orang sering gagal bikin animasi AI!"*) for natural, clickbait-free rewatchability.
 
 ## 10. Retention Ethics Guard
 - Every hook MUST be **100% paid off honestly** by the video content — forbid manipulative fake clickbait, artificial rage-bait, or deceptive alarmism.
@@ -271,9 +275,10 @@ Empower teachers, lecturers, course creators, and edutainment channels to build 
 
 ---
 
-## 1. Sakuga Impact Frames & Hit-Stop Choreography
+## 1. 3-Beat Contact Clarity, Sakuga Impact Frames & Hit-Stop Choreography
+- **Mandatory 3-Beat Contact Clarity (Zero "Teleporting" Strikes):** Every major hit MUST show (1) **Opposite-Direction Anticipation** (pulling fist/foot/weapon backward to store kinetic energy and cue the viewer's eye), (2) **High-Velocity Smear Strike** tracing the visible path, and (3) **Impact Freeze + Recoil**.
 - On heavy strikes, collisions, or decisive action impacts:
-  - Trigger a **2–4 frame Hit-Stop** (brief kinetic freeze at peak contact) paired with **1–2 high-contrast stylized Impact Frames** (monochrome black/white negative or chromatic accent flash — strictly obeying photosensitivity safety `<= 3 flashes/sec`), followed by explosive follow-through.
+  - Trigger a **2–4 frame Hit-Stop** (brief kinetic freeze at peak contact) paired with **1–2 high-contrast stylized Geometric Impact Frames** (monochrome black/white negative, radial shockwave burst, or chromatic accent flash — strictly obeying photosensitivity safety `<= 3 flashes/sec`), followed by explosive follow-through.
 
 ## 2. Dynamic Strike Arcs & Smear Motion Trails
 - Render curved **energy/weapon/fist smear arcs** tracing the exact curved path of punches, kicks, sword slashes, or thrown objects so fast motion reads clearly at 24/30 fps instead of looking like teleporting limbs.

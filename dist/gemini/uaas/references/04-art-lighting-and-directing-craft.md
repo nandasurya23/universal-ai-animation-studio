@@ -292,10 +292,10 @@ UAAS fully supports **3D Ultra-Realistic / Photorealistic CGI characters** (for 
 
 Never rely on flat, uniform, shadowless illumination. Light every scene like a feature animated film:
 
-### A. Three-Point Film Lighting System
+### A. Three-Point Film Lighting, Key-to-Fill Ratios & Negative Fill
 1. **Motivated Key Light:** Primary directional light tied to a visible real-world source (sunlight through window, warm desk lamp, overhead fluorescent, streetlight, campfire, monitor glow).
-2. **Tinted Bounce / Fill Light:** Soft ambient fill reflected from the environment so shadows stay rich and colored (e.g., cool blue-violet shadows in a warm sunlit room — NEVER muddy dead gray or pitch-black unless scripted for horror).
-3. **Subtle Rim / Back Light:** Crisp edge highlight tracing hair, shoulders, and silhouettes to separate characters cleanly from the background.
+2. **Key-to-Fill Ratio & Negative Fill:** Match contrast ratio to genre — **`1:1`** (High-Key: bright comedy, ads, kids), **`2:1–3:1`** (Natural Narrative: drama, edu, documentary), or **`4:1–8:1+`** (Low-Key: thriller, horror, noir). Apply **Negative Fill** (blocking bounce light on the shadow side) in dramatic/cinema shots so faces have sculpted 3D depth instead of flat illumination, keeping fill shadows rich and tinted (never muddy gray).
+3. **Subtle Rim / Back Light & Scene Lighting Lock:** Trace hair/shoulders to separate silhouettes cleanly, and lock ONE lighting tag per recurring location (`[KEY: direction + Kelvin | RATIO: 1:1/3:1/6:1 | NEGATIVE FILL | RIM]`) so light never jumps across cuts.
 
 ### B. Color Temperature Contrast (Warm vs. Cool)
 - Create cinematic depth by pairing contrasting light temperatures where natural (e.g., warm `3200K` tungsten indoor desk lamp against cool `6500K` twilight/moonlight outside the window, or soft cyan monitor glow against a dim warm bedroom).

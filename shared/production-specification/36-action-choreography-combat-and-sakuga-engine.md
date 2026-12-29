@@ -4,9 +4,10 @@
 
 ---
 
-## 1. Sakuga Impact Frames & Hit-Stop Choreography
+## 1. 3-Beat Contact Clarity, Sakuga Impact Frames & Hit-Stop Choreography
+- **Mandatory 3-Beat Contact Clarity (Zero "Teleporting" Strikes):** Every major hit MUST show (1) **Opposite-Direction Anticipation** (pulling fist/foot/weapon backward to store kinetic energy and cue the viewer's eye), (2) **High-Velocity Smear Strike** tracing the visible path, and (3) **Impact Freeze + Recoil**.
 - On heavy strikes, collisions, or decisive action impacts:
-  - Trigger a **2–4 frame Hit-Stop** (brief kinetic freeze at peak contact) paired with **1–2 high-contrast stylized Impact Frames** (monochrome black/white negative or chromatic accent flash — strictly obeying photosensitivity safety `<= 3 flashes/sec`), followed by explosive follow-through.
+  - Trigger a **2–4 frame Hit-Stop** (brief kinetic freeze at peak contact) paired with **1–2 high-contrast stylized Geometric Impact Frames** (monochrome black/white negative, radial shockwave burst, or chromatic accent flash — strictly obeying photosensitivity safety `<= 3 flashes/sec`), followed by explosive follow-through.
 
 ## 2. Dynamic Strike Arcs & Smear Motion Trails
 - Render curved **energy/weapon/fist smear arcs** tracing the exact curved path of punches, kicks, sword slashes, or thrown objects so fast motion reads clearly at 24/30 fps instead of looking like teleporting limbs.

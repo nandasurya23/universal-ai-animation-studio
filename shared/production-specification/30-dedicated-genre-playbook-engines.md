@@ -10,7 +10,7 @@
 3. **Rule of Concealment:** What the audience *almost* sees (a silhouette, shadow movement, half-visible figure in a doorway, flickering light) is scarier than over-lit full monster exposure.
 4. **Silence Vacuum Before Peak Shock:** Drop ambient drone/music to near-dead silence for `0.6–1.2s` right before a major scare or mystery twist so the sudden audio sting hits with maximum impact.
 5. **Clue-Planting & Fair-Play Mystery Discipline:** Plant 2–3 subtle visual/dialogue clues in Act 1–2 (highlighted briefly via camera focus or prop detail) that click together cleanly during the climax reveal without cheating the audience.
-6. **Uncanny Spatial Audio:** Use directional stereo panning (footsteps behind-left, knocking from off-screen right, distant muffled whispers, low `40–60Hz` sub-bass tension drone).
+6. **Uncanny Mobile-Audible Spatial Audio:** Use directional stereo panning (footsteps behind-left, knocking off-screen right, distant muffled whispers) and pair `60Hz` sub-bass with **`180–350Hz` eerie bowed-string/metallic harmonics** so dread stays chilling even on phone speakers that cannot output `<200Hz` sub-bass.
 
 ---
 
@@ -36,7 +36,7 @@
 
 ## Playbook D: Kids, Family & Fairytale Engine
 1. **Age-Calibrated Pacing & Vocabulary (`100–115 wpm`):** Use clear, warm, expressive articulation, shorter visual beats with gentle camera motion (zero dizzying whip-pans), and generous visual clarity for young viewers.
-2. **Warm Readability & Friendly Silhouette Language:** Favor rounded, approachable character shapes, joyful `Ghibli Warm Pastel` or bright harmonious `60-30-10` palettes, and crystal-clear facial expressions readable even without sound.
+2. **Warm Readability, 1-Object Focus & Friendly Silhouette Language:** Favor rounded, approachable character shapes, joyful `Ghibli Warm Pastel` or bright harmonious `60-30-10` palettes, **1 clear focal object per shot** for PAUD/toddler clarity, and crystal-clear facial expressions readable even without sound.
 3. **Empathetic Story Spine (Show Moral Naturally):** Center plots on relatable childhood feelings (sharing, curiosity, courage, teamwork, honesty, kindness) resolved through character action — NEVER stiff, preachy adult lecturing at the end.
 4. **Interactive Curiosity Beats:** Include 1–2 playful participatory moments (e.g., *"Can you spot where the little key went?"* with a gentle `2–3s` visual pause) that invite kids to engage actively.
 5. **Whimsical Musicality & Playful Foley:** Use warm acoustic/orchestral-playful BGM (marimba, pizzicato strings, gentle flute/piano) and friendly tactile foley (soft footsteps, sparkle chimes, gentle water splashes).

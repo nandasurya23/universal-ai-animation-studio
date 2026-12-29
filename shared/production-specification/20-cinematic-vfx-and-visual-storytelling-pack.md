@@ -1,7 +1,7 @@
 # UAAS Cinematic VFX & Visual Storytelling Pack (v6.0 — 20 Modular Techniques)
 
 **Version:** 6.0.0  
-**Token & Speed Rule:** Load on-demand and select **only the 2–5 techniques** that genuinely serve the active story (never cram all 20 into one video). Pre-compute repeating weather/atmosphere layers as **3–5s seamless loops** per `19-zero-compromise-performance-and-token-efficiency.md`.
+**Token & Speed Rule:** Load on-demand and select **only the 2–5 techniques** that genuinely serve the active story (never cram all 20 into one video). Enforce **VFX Restraint: max 2 active VFX layers per shot** (e.g., rain + subtle vignette, never rain + flare + glitch + speed-lines stacked together), lock correct **blend modes** (`Screen`/`Add` for fire, glow, rain over black; `Multiply` for shadows, paper grain, vignette), and pre-compute repeating weather/atmosphere layers as **3–5s seamless loops** per `19-zero-compromise-performance-and-token-efficiency.md`.
 
 ---
 
