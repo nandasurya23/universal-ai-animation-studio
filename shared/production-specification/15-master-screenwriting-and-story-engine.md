@@ -24,6 +24,7 @@ Never write flat, aimless, or summary-style scripts. Automatically choose the pr
 
 ## 3. Classic Film Writing Craft (Plant/Payoff & Rule of Three)
 
+- **Pixar *"Therefore, But"* Causality Rule (Anti-"And Then" Flat Plots):** NEVER link consecutive scenes with random *"and then... and then..."*. Every scene beat MUST connect via **"THEREFORE"** (logical consequence → accelerate edit pace) or **"BUT"** (new friction/obstacle/twist → slow beat, punch-in on reaction, drop music) to maintain relentless narrative momentum.
 - **Plant & Payoff (Chekhov's Gun):** Casually introduce a small prop, habit, or line in Act 1 that returns unexpectedly as the key solution, twist, or punchline in the Climax.
 - **Rule of Three:** Build comedic or dramatic escalation in threes — `Beat 1 (establish pattern) → Beat 2 (reinforce/raise stakes) → Beat 3 (subvert expectations / break the pattern)`.
 

@@ -150,6 +150,8 @@ Even during quiet emotional beats or pauses, keep the surrounding world softly b
 8. **True Sub-Frame Directional Shutter Motion Blur:** Apply fast **1D directional kernel `cv2.filter2D`** (kernel length `5–13px` aligned to velocity vector) ONLY on fast-moving layers during whip-pans, punches, or dashes — never blur static dialogue frames.
 9. **Procedural Cloth, Liquid & Surface Shimmer:** Pre-compute a **3–5 second seamless tileable RGBA overlay loop** (drifting dust motes, curling coffee steam, rain streaks, light shimmer) ONCE before render and alpha-composite via modular frame index `loop[f % len(loop)]`.
 10. **Adaptive Frame-Pacing (On-Ones vs. On-Twos):** Render camera moves and 3D Ultra-Realistic CGI smoothly *on-ones* (`30 fps`), and optionally hold character pose swaps *on-twos* (`15 fps` pose updates over `30 fps` camera) for punchy 2D anime/Spider-Verse energy.
+11. **Deterministic Frame-Math (`t = frame / fps`, `spring()` & `interpolate()`):** Drive ALL transforms, opacity fades, cards, and motion curves purely from deterministic frame index `t = frame / fps` (never loose wall-clock timers) using clean `interpolate(t, [t0, t1], [v0, v1])` and damped `spring(t, stiffness, damping)` helpers so every beat is 100% frame-accurate at `30 fps`.
+12. **Whiteboard Progressive Stroke-by-Stroke Reveal (SVG/Pillow Path Draw):** For Whiteboard/Explainer projects, progressively reveal hand-drawn monoline strokes along SVG/polyline vertex paths synced to `.srt` speech timing — optionally tracking a marker-tip PNG at the active stroke coordinate `(x(t), y(t))` so drawings appear genuinely hand-sketched rather than static slides.
 
 
 ---
@@ -188,9 +190,10 @@ Pair at most **2 complementary fonts** per project (1 Display/Title + 1 Clean Bo
   - Use clean **pop-in with subtle spring overshoot**, **highlighter sweep**, or **mask slide-up** (avoid dizzying random spins or cheap PowerPoint wipes).
   - Emphasize 1 key word per phrase using the project's 10% accent color.
 
-## 5. Visual Data, Comparison & Timeline Cards
-- For Education, Documentary, History, Business, and Ads, turn dry numbers or steps into scannable animated motion graphics:
-  - Animated bar/line progressions, horizontal chronological timelines with glowing active nodes, `Before vs. After` or `Myth ❌ vs. Fact ✅` split-cards, and curved callout arrows pointing directly to on-screen details.
+## 5. Visual Data, Vector Charts, Map-Routes & Timeline Cards
+- For Education, Documentary, History, Business, and Ads, turn dry numbers or steps into crisp **vector-rendered motion graphics** (`matplotlib` / Pillow / SVG — ZERO garbled AI chart text!):
+  - **Animated Growth Charts & Math Diagrams:** Progressive growing bar/line charts, animated math formulas/flowcharts, `Before vs. After` or `Myth ❌ vs. Fact ✅` split-cards, and curved callout arrows pointing to on-screen details.
+  - **Animated Map-Route & Historical Timelines:** Smoothly draw glowing dashed route lines between cities/landmarks on a clean stylized map with pulsing pin markers and chronological year counters.
 
 ## 6. Smart Subtitle Styling, 6 Broadcast `.ass` Presets & Anti-Ugly Rules
 - Enforce effortless human readability across the entire timeline:
@@ -366,6 +369,12 @@ Pair at most **2 complementary fonts** per project (1 Display/Title + 1 Clean Bo
 
 ## 10. Readability Over Visual Noise Guard
 - Ensure stylized textures (halftones, brush strokes, CRT scanlines, paper grain) NEVER obscure character eyes, lip-sync clarity, or subtitle legibility on mobile screens.
+
+## 11. Motion-Comic Panel Pan/Zoom & Novel/Thread Adaptor
+- When adapting novels, short stories, or viral threads into **Motion-Comic / Short-Drama**, stage crisp bordered comic panels with dynamic ease-in-out panel-to-panel camera pans, layered depth pop-outs, and punchy onomatopoeia graphics (*"BAM!" / "DEG!" / "WHOOSH!"*).
+
+## 12. Ultra-Quota-Saver Stickman Vector/Sprite Explainer Preset
+- For Free-Tier users or fast comedy/educational explainers (Casually Explained / Sam O'Nella vibe), render clean expressive **Stickman characters** via crisp Python Pillow/vector strokes or 1 ultra-lean `2x3` expression sheet — cutting image generation usage by up to **10x** while preserving sharp comedic timing and lip-sync.
 
 
 ---

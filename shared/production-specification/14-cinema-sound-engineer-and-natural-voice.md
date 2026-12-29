@@ -51,8 +51,8 @@ Match vocal acoustics to the physical scene rather than leaving every line in on
 ## 4. Precision Mixing Hierarchy & Frequency Separation
 
 Maintain strict broadcast-grade balance across all 4 audio layers:
-1. **Layer 1 — Lead Vocals (Narration & Dialogue):** Primary focus, crystal clear, normalized toward **`-14 LUFS`** master (`-1.0 dBTP` ceiling) with gentle de-essing (no harsh sibilance).
-2. **Layer 4 — Key Spot SFX:** Crisp accents around **`-6 to -3 dB`** relative to vocal peak (timed precisely to hits/reactions).
+1. **Layer 1 — Lead Vocals (Narration & Dialogue):** Primary focus, **center-locked mono-safe** (stereo pan max `±15%`, no heavy stereo wideners that thin out on phone speakers), apply **`highpass=f=80`** rumble cleanup before compression/mixing, normalized toward **`-14 LUFS`** master (`-1.0 dBTP` ceiling) with gentle de-essing.
+2. **Layer 4 — Key Spot SFX & Mobile-Speaker Psychoacoustics:** Crisp accents around **`-6 to -3 dB`** relative to vocal peak. Apply **`highpass=f=100..120`** on secondary foley, and layer **upper-mid harmonics (`1–3 kHz`)** on impacts/explosions + **`2–5 kHz` presence texture** on foley (footsteps, paper, clicks) so heavy SFX still punch clearly on small phone speakers that cannot reproduce `<200Hz` sub-bass.
 3. **Layer 2 — Dynamic BGM (Score):** Smoothly ducked to **`-18 to -22 dB`** under speech (with subtle mid-frequency carve around `300Hz–3kHz` so music never masks vocals), rising gracefully to **`-10 to -12 dB`** during music-only transitions.
 4. **Layer 3 — Continuous Environmental Ambience:** Gentle spatial bed at **`-26 to -30 dB`** with smooth crossfades across cuts (J-Cut/L-Cut).
 

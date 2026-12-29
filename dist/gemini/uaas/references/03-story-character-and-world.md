@@ -55,7 +55,7 @@ Every recurring environment must define and preserve:
 
 ## 4. Cross-Stage Continuity Enforcement & Micro-Detail Asset Lock
 
-- **Master Reference Image Conditioning FIRST (Stage 6 / Tab Task `[25%]`):** Never rely on text prompts alone across scenes. Generate **1 Master Character Reference Sheet** (`ref_char_<name>.png`) per main character and **1 Master Location Plate** (`ref_loc_<place>.png`) per recurring set FIRST, then pass them as **visual reference conditioning (Image-to-Image)** for EVERY subsequent shot/pose.
+- **Master Reference Image Conditioning FIRST + Anti-Over-Prompting Rule (Stage 6 / Tab Task `[25%]`):** Never rely on text prompts alone across scenes. Generate **1 Master Character Reference Sheet** (`ref_char_<name>.png`) per main character and **1 Master Location Plate** (`ref_loc_<place>.png`) per recurring set FIRST, then pass them as **visual reference conditioning (Image-to-Image)** for EVERY subsequent shot/pose. **Anti-Over-Prompting Rule (*Lock-Then-Animate*):** Once `ref_char_*.png` is attached, **let the image carry facial identity** — do NOT re-describe facial features at length in text (which causes image-vs-text conflict and identity drift!); let the text specify ONLY the new pose, expression, camera angle, lighting, and background.
 - **Strict Background & Prop Reuse (Zero Redraw):** When multiple scenes share a location (e.g., Scenes 1, 3, and 5), **REUSE** the locked `ref_loc_*.png` plate and hero props (adjusting only crop, angle, depth blur, or lighting grade) — NEVER redraw the same room from scratch across cuts.
 - **Micro-Detail Continuity Lock (Hair, Outfit, Accessories & Signage/Rambu):**
   - **Hair:** Exact style, length, bangs/parting, color, and hair ties stay locked across every shot unless an explicit story beat alters them (e.g., rain/wind).
@@ -315,6 +315,7 @@ Never write flat, aimless, or summary-style scripts. Automatically choose the pr
 
 ## 3. Classic Film Writing Craft (Plant/Payoff & Rule of Three)
 
+- **Pixar *"Therefore, But"* Causality Rule (Anti-"And Then" Flat Plots):** NEVER link consecutive scenes with random *"and then... and then..."*. Every scene beat MUST connect via **"THEREFORE"** (logical consequence → accelerate edit pace) or **"BUT"** (new friction/obstacle/twist → slow beat, punch-in on reaction, drop music) to maintain relentless narrative momentum.
 - **Plant & Payoff (Chekhov's Gun):** Casually introduce a small prop, habit, or line in Act 1 that returns unexpectedly as the key solution, twist, or punchline in the Climax.
 - **Rule of Three:** Build comedic or dramatic escalation in threes — `Beat 1 (establish pattern) → Beat 2 (reinforce/raise stakes) → Beat 3 (subvert expectations / break the pattern)`.
 

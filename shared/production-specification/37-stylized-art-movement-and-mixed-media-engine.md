@@ -33,3 +33,9 @@
 
 ## 10. Readability Over Visual Noise Guard
 - Ensure stylized textures (halftones, brush strokes, CRT scanlines, paper grain) NEVER obscure character eyes, lip-sync clarity, or subtitle legibility on mobile screens.
+
+## 11. Motion-Comic Panel Pan/Zoom & Novel/Thread Adaptor
+- When adapting novels, short stories, or viral threads into **Motion-Comic / Short-Drama**, stage crisp bordered comic panels with dynamic ease-in-out panel-to-panel camera pans, layered depth pop-outs, and punchy onomatopoeia graphics (*"BAM!" / "DEG!" / "WHOOSH!"*).
+
+## 12. Ultra-Quota-Saver Stickman Vector/Sprite Explainer Preset
+- For Free-Tier users or fast comedy/educational explainers (Casually Explained / Sam O'Nella vibe), render clean expressive **Stickman characters** via crisp Python Pillow/vector strokes or 1 ultra-lean `2x3` expression sheet — cutting image generation usage by up to **10x** while preserving sharp comedic timing and lip-sync.

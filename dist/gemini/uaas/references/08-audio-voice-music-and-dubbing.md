@@ -61,8 +61,8 @@ Match vocal acoustics to the physical scene rather than leaving every line in on
 ## 4. Precision Mixing Hierarchy & Frequency Separation
 
 Maintain strict broadcast-grade balance across all 4 audio layers:
-1. **Layer 1 — Lead Vocals (Narration & Dialogue):** Primary focus, crystal clear, normalized toward **`-14 LUFS`** master (`-1.0 dBTP` ceiling) with gentle de-essing (no harsh sibilance).
-2. **Layer 4 — Key Spot SFX:** Crisp accents around **`-6 to -3 dB`** relative to vocal peak (timed precisely to hits/reactions).
+1. **Layer 1 — Lead Vocals (Narration & Dialogue):** Primary focus, **center-locked mono-safe** (stereo pan max `±15%`, no heavy stereo wideners that thin out on phone speakers), apply **`highpass=f=80`** rumble cleanup before compression/mixing, normalized toward **`-14 LUFS`** master (`-1.0 dBTP` ceiling) with gentle de-essing.
+2. **Layer 4 — Key Spot SFX & Mobile-Speaker Psychoacoustics:** Crisp accents around **`-6 to -3 dB`** relative to vocal peak. Apply **`highpass=f=100..120`** on secondary foley, and layer **upper-mid harmonics (`1–3 kHz`)** on impacts/explosions + **`2–5 kHz` presence texture** on foley (footsteps, paper, clicks) so heavy SFX still punch clearly on small phone speakers that cannot reproduce `<200Hz` sub-bass.
 3. **Layer 2 — Dynamic BGM (Score):** Smoothly ducked to **`-18 to -22 dB`** under speech (with subtle mid-frequency carve around `300Hz–3kHz` so music never masks vocals), rising gracefully to **`-10 to -12 dB`** during music-only transitions.
 4. **Layer 3 — Continuous Environmental Ambience:** Gentle spatial bed at **`-26 to -30 dB`** with smooth crossfades across cuts (J-Cut/L-Cut).
 
@@ -123,7 +123,7 @@ Before MP4 export in Tab Task, Full-Scope QC must verify across `0:00 → End`:
 17. **Voice-Acting Micro-Texture Layer:** Match mic proximity to acting (intimate close-mic for whispers/secrets vs. slightly distant room-reflected voice when shouting across a room).
 18. **FFT Beat & Transient Auto-Sync Marker:** Extract exact millisecond beat/drop timestamps from BGM so Engine Video & Camera lock cuts and micro-pulses right onto musical beats.
 19. **Warm Analog Vocal Saturation & True-Peak Limiter:** Subtle warm vocal saturation + brickwall true-peak limiter at `-1.0 dBTP` (`-14 LUFS` master) for rich, distortion-free playback on any phone speaker.
-20. **Automated Audio Defect Scanner & Single-Pass FFmpeg Audio Graph (3–5s Mix):** Execute the entire 4-layer mix inside **ONE native FFmpeg `filter_complex` graph** (`aresample=48000,aformat=channel_layouts=stereo` → `sidechaincompress` vocal ducking → `equalizer` → `alimiter=limit=0.89` → `loudnorm=I=-14:TP=-1.0:LRA=11`) with 5ms micro-fades (`afade`) — avoiding slow Python `pydub`/`scipy` sample loops while keeping 100% Dolby-style polish. Stage 1 QC scans for DC offset, clipping, clicks, and dialogue collisions.
+20. **Automated Audio Defect Scanner & Single-Pass FFmpeg Audio Graph (3–5s Mix, Mobile-Speaker Ready):** Execute the entire 4-layer mix inside **ONE native FFmpeg `filter_complex` graph** (`highpass=f=80` on vocals, `highpass=f=110` on secondary foley, `aresample=48000,aformat=channel_layouts=stereo` → `sidechaincompress` vocal ducking → `equalizer` presence/mobile harmonics `1–5 kHz` → `alimiter=limit=0.89` → `loudnorm=I=-14:TP=-1.0:LRA=11`) with 5ms `afade` micro-fades and mono-safe center-locked dialogue. Stage 1 QC scans for DC offset, clipping, clicks, and dialogue collisions.
 
 
 ---

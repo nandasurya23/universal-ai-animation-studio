@@ -29,9 +29,10 @@ Pair at most **2 complementary fonts** per project (1 Display/Title + 1 Clean Bo
   - Use clean **pop-in with subtle spring overshoot**, **highlighter sweep**, or **mask slide-up** (avoid dizzying random spins or cheap PowerPoint wipes).
   - Emphasize 1 key word per phrase using the project's 10% accent color.
 
-## 5. Visual Data, Comparison & Timeline Cards
-- For Education, Documentary, History, Business, and Ads, turn dry numbers or steps into scannable animated motion graphics:
-  - Animated bar/line progressions, horizontal chronological timelines with glowing active nodes, `Before vs. After` or `Myth ❌ vs. Fact ✅` split-cards, and curved callout arrows pointing directly to on-screen details.
+## 5. Visual Data, Vector Charts, Map-Routes & Timeline Cards
+- For Education, Documentary, History, Business, and Ads, turn dry numbers or steps into crisp **vector-rendered motion graphics** (`matplotlib` / Pillow / SVG — ZERO garbled AI chart text!):
+  - **Animated Growth Charts & Math Diagrams:** Progressive growing bar/line charts, animated math formulas/flowcharts, `Before vs. After` or `Myth ❌ vs. Fact ✅` split-cards, and curved callout arrows pointing to on-screen details.
+  - **Animated Map-Route & Historical Timelines:** Smoothly draw glowing dashed route lines between cities/landmarks on a clean stylized map with pulsing pin markers and chronological year counters.
 
 ## 6. Smart Subtitle Styling, 6 Broadcast `.ass` Presets & Anti-Ugly Rules
 - Enforce effortless human readability across the entire timeline:
