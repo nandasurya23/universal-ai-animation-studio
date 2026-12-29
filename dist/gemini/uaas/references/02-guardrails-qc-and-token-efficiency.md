@@ -255,12 +255,13 @@ Explicitly scan all generated still assets, 2.5D/3D renders, and AI video (I2V/T
    - **Stage 1 (Pre-Render Gate — `0.5x` Draft Scale Preview):** Render quick `0.5x` draft keyframes (`540x960` or `960x540` — **4x faster** than full 1080p) to audit all generated assets, poses, custom name spelling, factual accuracy, subtitle safe margins, and audio pronunciation/levels BEFORE running the single full `1080p` encode (`-threads 0 -preset fast -crf 18`, plus `-tune animation` for 2D/anime/3D cartoon).
    - **Stage 2 (Post-Render Gate — After 1x Final Encode):** Verify `0:00 → End` playback integrity, A/V sync, and `-14 LUFS` loudness.
 
-### 1A. Cloud VM File-Sync Guard & Multi-Revision Session Hygiene (Anti `File sync error`)
-Gemini Tab Task's Cloud VM fails with `File sync error: failed to write a file to the sandbox filesystem` when too many separate generated files (~25–30+) accumulate in a single conversation (especially across multiple revision rounds). Prevent this strictly:
-1. **Strict File-Count Cap (`<= 12` Generated Asset Files Per Run):** Pack character poses, expressions, and scene variations into **3–5 `2x3` Grid Sheets** (auto-sliced in Python) and consolidate spoken audio into **per-act or per-character tracks (2–4 files, or in-VM TTS)** instead of generating 15–30 separate PNG/WAV files.
-2. **Direct FFmpeg `stdin` Pipe + Auto-Cleanup (Zero Disk Bloat):** Stream rendered frames directly into FFmpeg via `stdin` pipe (`-f rawvideo`) — **NEVER write thousands of individual frame PNGs to disk**, and delete temporary chunk files immediately after `concat`.
-3. **Multi-Revision Surgeon Discipline (`v2 → v3 → v4`):** On every revision, **ONLY regenerate the exact 1–2 assets or audio lines that changed** — NEVER re-generate unchanged cast sheets, backgrounds, or unaffected audio clips.
-4. **Fresh-Tab Threshold:** If a single Tab Task conversation accumulates `> 18` generated files across several revisions (or hits `File sync error`), advise opening a **fresh Tab Task** with the updated Master Prompt so Cloud VM sync resets cleanly.
+### 1A. Cloud VM Zero-Error Guard & Multi-Revision Session Hygiene (Anti `File sync error`)
+Gemini Tab Task's Cloud VM fails with `File sync error: failed to write a file to the sandbox filesystem` when too many separate generated or temporary files accumulate in the workspace. Prevent this strictly:
+1. **Max 6 Active Files Rule:** Keep **at most 6 active files** in the VM working directory at any single time (e.g., 2–3 grid sheets, 1 single master audio track, 1 BGM/SFX bed, 1 output MP4).
+2. **Zero-Intermediate-File Policy (RAM / Pipe-Only):** STRICTLY FORBID writing per-frame PNG dumps (`frame_001.png`, etc.) or separate per-line dialogue WAV/MP3 files to disk. Pipe ALL OpenCV/NumPy frames directly into FFmpeg via `stdin` (`-f rawvideo -pix_fmt rgb24`) and merge TTS dialogue into **1 single master audio track in RAM** before muxing.
+3. **Grid Sheet Slicing in RAM:** Slice every `2x3` or `3x3` character/expression/scene grid sheet **directly in RAM** during rendering — NEVER save the 6–9 sliced crops back to disk as separate PNG files!
+4. **Aggressive In-Place Cleanup (`try/finally`):** Delete every temporary file immediately after processing via `os.remove()` inside a `try/finally` block (plus `gc.collect()` between chunks) so disk usage never grows.
+5. **Surgeon Mode Hard Cap:** On revisions, regenerate ONLY changed assets (or Cascade-Sync affected character/location assets while discarding old files). If a single Tab Task session exceeds **2 revision rounds** OR total accumulated files approach **15 files**, automatically instruct the user to open a **fresh Tab Task** carrying a compact manifest so Cloud VM sync resets cleanly.
 
 ---
 
